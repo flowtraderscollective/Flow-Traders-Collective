@@ -1148,6 +1148,13 @@ footer a:focus-visible { outline: 2px solid var(--accent-green); outline-offset:
 @keyframes fadeInDown { from { opacity:0; transform:translateY(-10px); } to { opacity:1; transform:translateY(0); } }
 @keyframes pulse      { 0%,100% { opacity:1; transform:scale(1);   } 50% { opacity:0.45; transform:scale(0.85); } }
 
+/* ─── Hero free-guide link ─── */
+.hero-guide-link { font-size: 14px; color: var(--text-secondary); text-decoration: none; margin-top: -8px; animation: fadeInUp 0.6s ease 0.35s both; }
+.hero-guide-link strong { color: var(--text-primary); font-weight: 600; border-bottom: 1px solid currentColor; }
+.hero-guide-link:hover strong { color: #047857; }
+body.dark .hero-guide-link:hover strong { color: #34D399; }
+.cta-guide-link { display: inline-block; position: relative; margin-top: 24px; animation: none; }
+
 /* ─── Scroll Reveal ─── */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s cubic-bezier(0.22,1,0.36,1), transform 0.6s cubic-bezier(0.22,1,0.36,1); }
 .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -1300,6 +1307,7 @@ footer a:focus-visible { outline: 2px solid var(--accent-green); outline-offset:
           <svg class="flow-arr flow-arr-r" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
         </a>
       </div>
+      <a href="free-guide.html" class="hero-guide-link">Not ready to join? <strong>Get the free strategy guide</strong> →</a>
       <div class="social-proof">
         <div class="social-proof-inner">
           <div class="avatars">
@@ -1944,6 +1952,7 @@ footer a:focus-visible { outline: 2px solid var(--accent-green); outline-offset:
       </a>
       <a href="mailto:toskovcapital@gmail.com" class="cta-contact">Contact</a>
       </div>
+      <a href="free-guide.html" class="hero-guide-link cta-guide-link">Not ready to join? <strong>Get the free strategy guide</strong> →</a>
     </div>
   </div>
 </section>
