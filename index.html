@@ -11,2339 +11,670 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-T74WWHT7');</script>
 <!-- End Google Tag Manager -->
-<title>Flow Traders Collective</title>
-<meta name="description" content="A bespoke trading community built around one thing: helping traders reach consistency. Live weekly calls, daily morning outlooks on NAS100, SPX500 and DAX, and real trade breakdowns.">
+<title>Flow Traders Collective — Learn to day trade around your 9-to-5</title>
+<meta name="description" content="Trading mentorship for people with full-time jobs. One simple strategy on 4-hour levels for the NASDAQ, S&amp;P 500 and DAX, daily market prep, two live calls a week and a small Discord community.">
 <link rel="canonical" href="https://www.flowtraderscollective.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Flow Traders Collective">
-<meta property="og:title" content="Flow Traders Collective — Markets Reward Consistency">
-<meta property="og:description" content="A bespoke trading community built around one thing: helping traders reach consistency. Live weekly calls, daily morning outlooks on NAS100, SPX500 and DAX, and real trade breakdowns.">
+<meta property="og:title" content="Learn to day trade the NASDAQ, S&amp;P 500 &amp; DAX around your 9-to-5">
+<meta property="og:description" content="Trading mentorship for people with full-time jobs: daily market prep, two live calls a week and a small Discord community.">
 <meta property="og:url" content="https://www.flowtraderscollective.com/">
 <meta property="og:image" content="https://www.flowtraderscollective.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Flow Traders Collective — Markets Reward Consistency">
-<meta name="twitter:description" content="A bespoke trading community built around one thing: helping traders reach consistency. Live weekly calls, daily morning outlooks and real trade breakdowns.">
+<meta name="twitter:title" content="Learn to day trade the NASDAQ, S&amp;P 500 &amp; DAX around your 9-to-5">
+<meta name="twitter:description" content="Trading mentorship for people with full-time jobs: daily market prep, two live calls a week and a small Discord community.">
 <meta name="twitter:image" content="https://www.flowtraderscollective.com/og-image.jpg">
 <link rel="icon" type="image/png" href="logo-blue.png">
 <link rel="apple-touch-icon" href="logo-blue.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
 :root {
-  --bg-deep: #EDE9E3;
-  --bg-primary: #F7F4EF;
-  --bg-card: rgba(255,255,255,0.85);
-  --bg-card-hover: rgba(255,255,255,0.99);
-  --accent-green: #00DC82;
-  --accent-blue: #3B82F6;
-  --accent-cyan: #22D3EE;
-  --accent-gold: #F5B732;
-  --text-primary: #1C1917;
-  --text-secondary: #78716C;
-  --text-muted: #A8A29E;
-  --gradient-main: linear-gradient(135deg, #059669 0%, #2563EB 55%, #0891B2 100%);
-  --gradient-subtle: linear-gradient(135deg, rgba(5,150,105,0.07), rgba(37,99,235,0.07));
-  --border: rgba(0,0,0,0.09);
-  --radius: 20px;
-  --radius-sm: 12px;
-  --font-display: 'Inter', sans-serif;
-  --font-heading: 'DM Serif Display', serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --bg: #F6F3EE; --sand: #EDE8DF;
+  --ink: #1A1A17; --muted: #4A4740; --muted-2: #5E5A52;
+  --green: #1F6F50; --green-hover: #195C42; --green-tint: #E3F0EA;
+  --line: #E4DED3; --line-2: #D5CEC1; --line-3: #EEE9E0; --input: #C9C1B3;
+  --dark-text: #C9C3B8; --dark-muted: #A8A297; --dark-line: #3A3833;
+  --serif: 'DM Serif Display', Georgia, serif;
+  --sans: Inter, system-ui, -apple-system, sans-serif;
 }
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+a { color: var(--ink); }
+a:hover { color: var(--green); }
+input, button { font: inherit; }
+h1, h2, h3, p, figure, blockquote, ol, ul { margin: 0; }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.eyebrow { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); font-weight: 600; }
+.h2 { font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1.1; }
+section[id] { scroll-margin-top: 84px; }
+.nowrap { white-space: nowrap; }
 
-html { scroll-behavior: smooth; overflow-x: hidden; }
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; border: 0; cursor: pointer; text-decoration: none; font-weight: 600; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease-out; touch-action: manipulation; }
+.btn:active { transform: scale(0.98); }
+.btn:disabled { opacity: 0.7; cursor: default; }
+.btn-green { background: var(--green); color: #FFFFFF; }
+.btn-green:hover { background: var(--green-hover); color: #FFFFFF; }
+.btn-ink { background: var(--ink); color: var(--bg); }
+.btn-ink:hover { background: #000; color: var(--bg); }
+.btn-cream { background: var(--bg); color: var(--ink); }
+.btn-cream:hover { background: #FFFFFF; color: var(--ink); }
 
-/* Extra bottom padding on mobile so content doesn't hide behind fixed nav pill */
-@media (max-width: 767px) {
-  body { padding-bottom: 80px; }
-}
+/* Guide email forms */
+.guide-form { display: flex; flex-wrap: wrap; gap: 10px; }
+.guide-form input { flex: 1 1 240px; min-width: 0; padding: 16px 18px; border: 1px solid var(--input); border-radius: 12px; background: #FFFFFF; font-size: 16px; color: var(--ink); }
+.guide-form input:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(31,111,80,0.18); }
+.guide-form .btn { flex: 0 0 auto; padding: 16px 22px; border-radius: 12px; font-size: 16px; }
+.guide-form .consent { flex-basis: 100%; font-size: 12px; line-height: 1.5; color: var(--muted-2); }
+.guide-form .consent a { color: inherit; }
+.band .guide-form .consent { color: var(--green-tint); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.guide-form .form-error { flex-basis: 100%; font-size: 14px; color: #A3302A; display: none; }
+.guide-form.has-error .form-error { display: block; }
+.guide-form.is-stacked { flex-direction: column; }
+.guide-form.is-stacked input, .guide-form.is-stacked .btn { flex: 0 0 auto; width: 100%; padding: 15px 16px; }
 
-body {
-  font-family: var(--font-display);
-  background: var(--bg-primary);
-  color: var(--text-primary);
-  -webkit-font-smoothing: antialiased;
-}
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 40; background: var(--bg); border-bottom: 1px solid var(--line); }
+.site-header .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+.logo { display: flex; align-items: center; text-decoration: none; }
+.logo img { height: 34px; width: auto; display: block; filter: brightness(0); }
+.main-nav { display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; }
+.main-nav a { text-decoration: none; }
+.header-actions { display: flex; gap: 10px; }
+.btn-outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 11px 18px; border-radius: 999px; font-size: 15px; }
+.btn-outline:hover { background: var(--ink); color: var(--bg); }
+.header-actions .btn-ink { padding: 12px 20px; border-radius: 999px; font-size: 15px; }
+.mobile-faq { font-size: 14px; font-weight: 600; text-decoration: none; padding: 10px 4px; }
 
-/* Dot grid overlay */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: radial-gradient(rgba(0,0,0,0.05) 1px, transparent 1px);
-  background-size: 28px 28px;
-  pointer-events: none;
-  z-index: 0;
-}
+/* Desktop guide pop-up */
+.popover-anchor { position: relative; }
+.guide-popover { position: absolute; right: 24px; top: 10px; width: 420px; max-width: calc(100% - 48px); background: #FFFFFF; border: 1px solid var(--line); border-radius: 20px; padding: 28px; box-shadow: 0 24px 60px rgba(26,26,23,0.22); display: flex; flex-direction: column; gap: 14px; }
+.guide-popover[hidden] { display: none; }
+.dialog-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.dialog-head h2 { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.15; }
+.dialog-close { flex: 0 0 auto; width: 44px; height: 44px; margin: -10px -12px 0 0; border: 0; background: transparent; font-size: 28px; line-height: 1; color: var(--muted); cursor: pointer; border-radius: 50%; }
+.dialog-close:hover { background: var(--line-3); color: var(--ink); }
+.dialog-text { font-size: 15px; color: var(--muted); }
 
+/* Hero */
+.hero { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 88px; }
+.hero-copy { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.badge { align-self: flex-start; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: var(--muted); }
+.badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex-shrink: 0; }
+.hero h1 { font-family: var(--serif); font-weight: 400; font-size: 52px; line-height: 1.08; letter-spacing: -0.01em; }
+.hero-lead { font-size: 20px; color: var(--muted); max-width: 560px; }
+.hero .guide-form { max-width: 560px; }
+.hero-note { font-size: 14px; color: var(--muted-2); }
+.hero-note a { font-weight: 600; }
+.hero-note b { color: var(--ink); }
+.hero-stats { display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px; color: var(--muted); padding-top: 8px; }
+.hero-stats b { color: var(--ink); }
+.week-card { flex: 1 1 380px; min-width: 0; background: #FFFFFF; border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.week-card .label { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2); font-weight: 600; }
+.week-row { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line-3); }
+.week-row:last-child { border-bottom: 0; }
+.week-row small { display: block; color: var(--muted-2); font-size: 14px; }
+.week-row .when { font-size: 14px; color: var(--green); font-weight: 600; white-space: nowrap; }
+.pills { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.pills-row { display: flex; gap: 8px; }
+.pill { background: #FFFFFF; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 13px; }
 
-/* ─── Utility ─── */
-.container { max-width: 480px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 2; }
-@media (min-width: 768px)  { .container { max-width: 720px;  padding: 0 32px; } }
-@media (min-width: 1024px) { .container { max-width: 960px;  } }
-@media (min-width: 1280px) { .container { max-width: 1040px; padding: 0 40px; } }
+/* Dark sections */
+.dark { background: var(--ink); color: var(--bg); }
+.pain { padding: 88px 0; }
+.pain .wrap { display: flex; flex-direction: column; gap: 40px; }
+.section-head { max-width: 720px; display: flex; flex-direction: column; gap: 14px; }
+.pain .section-head p { font-size: 18px; color: var(--dark-text); }
+.swipe-hint { font-size: 13px; color: var(--muted-2); }
+.dark .swipe-hint { color: var(--dark-muted) !important; font-size: 13px !important; }
+.card-grid { display: grid; gap: 20px; }
+.pain-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.pain-card { border: 1px solid var(--dark-line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.pain-card h3 { font-size: 18px; }
+.pain-card p { color: var(--dark-text); font-size: 15px; }
 
-.gradient-text {
-  background: var(--gradient-main);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
+/* Reviews */
+.reviews { padding: 88px 0; }
+.reviews .wrap { display: flex; flex-direction: column; gap: 32px; }
+.reviews .section-head { max-width: none; gap: 10px; }
+.disclaimer { font-size: 14px; color: var(--muted-2); }
+.tp-link { align-self: flex-start; font-size: 15px; font-weight: 600; color: var(--green); }
+.tp-link:hover { color: var(--green-hover); }
+.review-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.review { background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+.review blockquote { font-size: 17px; }
+.review figcaption { font-size: 14px; color: var(--muted-2); }
+.review figcaption b { color: var(--ink); }
 
-/* ─── Buttons ─── */
-/* btn-dark = filled flow-btn variant (dark bg, white blob) */
-.btn-dark { font-size: 15px; padding: 15px 34px; }
-.btn-dark .flow-arr-l { left: -25%; width: 16px; height: 16px; stroke-width: 2; }
-.btn-dark:hover .flow-arr-l { left: 16px; }
-.btn-dark .flow-arr-r { right: 16px; width: 16px; height: 16px; stroke-width: 2; }
-.btn-dark:hover .flow-arr-r { right: -25%; }
+/* What's inside / How it fits */
+.sand { background: var(--sand); }
+.inside, .fit { padding: 88px 0; }
+.inside .wrap, .fit .wrap { display: flex; flex-direction: column; gap: 40px; }
+.inside-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.inside-item { background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+.inside-item b { font-size: 18px; }
+.inside-item span { color: var(--muted); font-size: 15px; }
 
-/* btn-primary = flow-btn sizing */
-.btn-primary { font-size: 15px; padding: 14px 36px; }
-.btn-primary .flow-arr-l { left: -25%; width: 16px; height: 16px; stroke-width: 2; }
-.btn-primary:hover .flow-arr-l { left: 16px; }
-.btn-primary .flow-arr-r { right: 16px; width: 16px; height: 16px; stroke-width: 2; }
-.btn-primary:hover .flow-arr-r { right: -25%; }
+.fit-list { list-style: none; padding: 0; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.fit-step { background: #FFFFFF; border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.fit-step .num { font-family: var(--serif); font-size: 32px; color: var(--green); line-height: 1.2; }
+.fit-step .body { display: flex; flex-direction: column; gap: 10px; }
+.fit-step b { font-size: 18px; }
+.fit-step .desc { color: var(--muted); font-size: 15px; }
 
-/* btn-secondary = ghost flow-btn sizing */
-.btn-secondary { font-size: 15px; padding: 15px 34px; }
-.btn-secondary .flow-arr-l { left: -25%; width: 16px; height: 16px; stroke-width: 2; }
-.btn-secondary:hover .flow-arr-l { left: 16px; }
-.btn-secondary .flow-arr-r { right: 16px; width: 16px; height: 16px; stroke-width: 2; }
-.btn-secondary:hover .flow-arr-r { right: -25%; }
+/* Price */
+.price { padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch; }
+.price-copy { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; justify-content: center; }
+.price-copy p { font-size: 18px; color: var(--muted); }
+.price-card { flex: 1 1 420px; min-width: 0; border-radius: 20px; padding: 36px; display: flex; flex-direction: column; gap: 20px; }
+.price-amount { display: flex; align-items: baseline; gap: 8px; }
+.price-amount .num { font-family: var(--serif); font-size: 64px; line-height: 1; }
+.price-amount .per { color: var(--dark-text); }
+.price-list { padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; }
+.price-card .btn { padding: 16px; border-radius: 12px; font-weight: 700; font-size: 17px; }
+.price-small { font-size: 13px; color: var(--dark-text); text-align: center; }
 
+/* Guide band */
+.band { background: var(--green); color: #FFFFFF; padding: 64px 0; }
+.band .wrap { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; }
+.band-copy { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.band-copy h2 { font-family: var(--serif); font-weight: 400; font-size: 36px; line-height: 1.15; }
+.band-copy p { font-size: 17px; color: var(--green-tint); }
+.band .guide-form { flex: 1 1 420px; min-width: 0; }
+.band .guide-form input { border: 0; flex-basis: 220px; }
+.band .guide-form .form-error { color: #FFE3DF; }
 
-/* ─── Background FX ─── */
-.bg-glow {
-  position: fixed;
-  top: -250px; left: 50%;
-  transform: translateX(-50%);
-  width: 700px; height: 700px;
-  background: radial-gradient(circle, rgba(5,150,105,0.06) 0%, rgba(37,99,235,0.03) 40%, transparent 70%);
-  pointer-events: none;
-  z-index: 0;
-}
-#particles-canvas {
-  position: fixed;
-  top: 0; left: 0;
-  width: 100%; height: 100%;
-  pointer-events: none;
-  z-index: 0;
-  transition: opacity 0.6s ease;
-}
-body.dark #particles-canvas {
-  opacity: 0;
-}
-.mouse-glow {
-  position: fixed;
-  width: 500px; height: 500px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(5,150,105,0.05) 0%, rgba(37,99,235,0.025) 40%, transparent 70%);
-  pointer-events: none;
-  z-index: 0;
-  transform: translate(-50%, -50%);
-  transition: left 0.4s ease, top 0.4s ease, opacity 0.4s ease;
-  opacity: 0;
-}
-.mouse-glow.active { opacity: 1; }
-
-/* ─── Navigation ─── */
-
-/* Logo + toggle — fixed top-left */
-.site-top-left {
-  position: fixed;
-  top: 14px; left: 24px;
-  z-index: 101;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.site-logo { display: flex; align-items: center; text-decoration: none; }
-.site-logo img { height: 34px; width: auto; }
-
-/* ─── Theme toggle — pill slider ─── */
-.theme-toggle {
-  width: 64px; height: 32px;
-  border-radius: 100px;
-  position: relative;
-  cursor: pointer;
-  background: #09090B;
-  border: 1.5px solid #27272A;
-  transition: background 0.3s ease, border-color 0.3s ease;
-  flex-shrink: 0;
-  overflow: hidden;
-  padding: 0;
-}
-.toggle-thumb {
-  position: absolute;
-  top: 4px; left: 4px;
-  width: 24px; height: 24px;
-  border-radius: 50%;
-  background: #27272A;
-  display: flex; align-items: center; justify-content: center;
-  transition: transform 0.35s cubic-bezier(0.34,1.56,0.64,1), background 0.3s ease;
-}
-.toggle-idle {
-  position: absolute;
-  top: 4px; right: 4px;
-  width: 24px; height: 24px;
-  display: flex; align-items: center; justify-content: center;
-  transition: transform 0.35s cubic-bezier(0.34,1.56,0.64,1);
-}
-/* Dark = default pill state */
-.tog-moon      { display: flex; color: #fff; }
-.tog-sun       { display: none; color: #374151; }
-.tog-sun-idle  { display: flex; color: #6B7280; }
-.tog-moon-idle { display: none; color: #000; }
-/* Light mode pill state */
-body:not(.dark) .theme-toggle        { background: #fff; border-color: #E4E4E7; }
-body:not(.dark) .toggle-thumb        { transform: translateX(32px); background: #E5E7EB; }
-body:not(.dark) .toggle-idle         { transform: translateX(-32px); }
-body:not(.dark) .tog-moon            { display: none; }
-body:not(.dark) .tog-sun             { display: flex; }
-body:not(.dark) .tog-sun-idle        { display: none; }
-body:not(.dark) .tog-moon-idle       { display: flex; }
-
-/* ─── Flow Button ─── */
-.flow-btn {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  overflow: hidden;
-  border-radius: 100px;
-  border: 1.5px solid rgba(51,51,51,0.4);
-  background: transparent;
-  font-family: var(--font-display);
-  font-weight: 600;
-  color: #111111;
-  cursor: pointer;
-  text-decoration: none;
-  transition: border-color 600ms cubic-bezier(0.23,1,0.32,1),
-              color 600ms cubic-bezier(0.23,1,0.32,1),
-              border-radius 600ms cubic-bezier(0.23,1,0.32,1);
-  letter-spacing: 0.01em;
-  touch-action: manipulation;
-  white-space: nowrap;
-}
-.flow-btn:hover { border-color: transparent; color: #fff; border-radius: 12px; }
-.flow-btn:active { transform: scale(0.95); }
-.flow-btn-text {
-  position: relative; z-index: 1;
-  transform: translateX(-12px);
-  transition: transform 800ms ease-out;
-}
-.flow-btn:hover .flow-btn-text { transform: translateX(12px); }
-.flow-btn-blob {
-  position: absolute; top: 50%; left: 50%;
-  transform: translate(-50%,-50%);
-  width: 16px; height: 16px;
-  background: #111111; border-radius: 50%; opacity: 0;
-  transition: width 800ms cubic-bezier(0.19,1,0.22,1),
-              height 800ms cubic-bezier(0.19,1,0.22,1),
-              opacity 600ms;
-  z-index: 0;
-  pointer-events: none;
-}
-.flow-btn:hover .flow-btn-blob { width: 220px; height: 220px; opacity: 1; }
-.flow-arr {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 9;
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.flow-arr-l { stroke: #111; transition: left 800ms cubic-bezier(0.34,1.56,0.64,1), stroke 500ms; }
-.flow-arr-r { stroke: #111; transition: right 800ms cubic-bezier(0.34,1.56,0.64,1), stroke 500ms; }
-.flow-btn:hover .flow-arr-l { stroke: #fff; }
-.flow-btn:hover .flow-arr-r { stroke: #fff; }
-/* Dark mode flow button */
-body.dark .flow-btn         { color: #F8FAFC; border-color: rgba(248,250,252,0.28); }
-body.dark .flow-btn:hover   { color: #111; }
-body.dark .flow-btn-blob    { background: #F8FAFC; }
-body.dark .flow-arr-l       { stroke: #F8FAFC; }
-body.dark .flow-arr-r       { stroke: #F8FAFC; }
-body.dark .flow-btn:hover .flow-arr-l { stroke: #111; }
-body.dark .flow-btn:hover .flow-arr-r { stroke: #111; }
-
-/* ── Filled variant — must come AFTER .flow-btn to win the cascade ── */
-.flow-btn.flow-btn-filled {
-  background: #1C1917;
-  border-color: transparent;
-  color: #F7F4EF;
-}
-.flow-btn.flow-btn-filled .flow-arr-l,
-.flow-btn.flow-btn-filled .flow-arr-r  { stroke: #F7F4EF; }
-.flow-btn.flow-btn-filled .flow-btn-blob { background: #F7F4EF; }
-.flow-btn.flow-btn-filled:hover { color: #1C1917; border-color: transparent; border-radius: 12px; }
-.flow-btn.flow-btn-filled:hover .flow-arr-l,
-.flow-btn.flow-btn-filled:hover .flow-arr-r { stroke: #1C1917; }
-/* Dark mode filled: start light, dark blob on hover */
-body.dark .flow-btn.flow-btn-filled                 { background: #F8FAFC; color: #111; border-color: transparent; }
-body.dark .flow-btn.flow-btn-filled .flow-arr-l,
-body.dark .flow-btn.flow-btn-filled .flow-arr-r     { stroke: #111; }
-body.dark .flow-btn.flow-btn-filled .flow-btn-blob  { background: #111; }
-body.dark .flow-btn.flow-btn-filled:hover           { color: #F8FAFC; }
-body.dark .flow-btn.flow-btn-filled:hover .flow-arr-l,
-body.dark .flow-btn.flow-btn-filled:hover .flow-arr-r { stroke: #F8FAFC; }
-
-/* "Join community" hero button — stays black, only arrows animate */
-.btn-dark.flow-btn.flow-btn-filled .flow-btn-blob              { background: #1C1917; }
-.btn-dark.flow-btn.flow-btn-filled:hover                       { color: #F7F4EF; }
-.btn-dark.flow-btn.flow-btn-filled:hover .flow-arr-l,
-.btn-dark.flow-btn.flow-btn-filled:hover .flow-arr-r           { stroke: #F7F4EF; }
-body.dark .btn-dark.flow-btn.flow-btn-filled .flow-btn-blob    { background: #F8FAFC; }
-body.dark .btn-dark.flow-btn.flow-btn-filled:hover             { color: #111; }
-body.dark .btn-dark.flow-btn.flow-btn-filled:hover .flow-arr-l,
-body.dark .btn-dark.flow-btn.flow-btn-filled:hover .flow-arr-r { stroke: #111; }
-
-/* CTA — fixed top-right */
-.site-nav-cta {
-  position: fixed;
-  top: 14px; right: 24px;
-  z-index: 101;
-  display: none;
-  font-size: 13px;
-  padding: 9px 24px;
-}
-.site-nav-cta .flow-arr-l { left: -25%; width: 14px; height: 14px; stroke-width: 2; }
-.site-nav-cta:hover .flow-arr-l { left: 14px; }
-.site-nav-cta .flow-arr-r { right: 14px; width: 14px; height: 14px; stroke-width: 2; }
-.site-nav-cta:hover .flow-arr-r { right: -25%; }
-@media (min-width: 768px) { .site-nav-cta { display: inline-flex; align-items: center; } }
-
-/* Tubelight pill — centered, bottom on mobile / top on desktop */
-nav {
-  position: fixed;
-  bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 100;
-}
-@media (min-width: 768px) { nav { bottom: auto; top: 16px; } }
-
-.tubelight-pill {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: 2px;
-  background: rgba(255,255,255,0.55);
-  border: 1px solid rgba(0,0,0,0.09);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  padding: 4px;
-  border-radius: 100px;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.09), 0 1px 4px rgba(0,0,0,0.05);
-  overflow: visible;
-}
-
-/* Sliding highlight */
-.tubelight-bg {
-  position: absolute;
-  top: 4px;
-  height: calc(100% - 8px);
-  background: rgba(255,255,255,0.95);
-  border-radius: 100px;
-  box-shadow: 0 1px 6px rgba(0,0,0,0.09);
-  transition: left 0.38s cubic-bezier(0.34,1.56,0.64,1), width 0.38s cubic-bezier(0.34,1.56,0.64,1);
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* Tube-light bar — above pill on desktop, below on mobile */
-.tubelight-bg::before {
-  content: '';
-  position: absolute;
-  left: 50%; top: -7px;
-  transform: translateX(-50%);
-  width: 28px; height: 3px;
-  background: #1C1917;
-  border-radius: 0 0 4px 4px;
-}
-.tubelight-bg::after {
-  content: '';
-  position: absolute;
-  left: 50%; top: -20px;
-  transform: translateX(-50%);
-  width: 56px; height: 18px;
-  background: rgba(28,25,23,0.13);
-  border-radius: 50%;
-  filter: blur(10px);
-}
-@media (max-width: 767px) {
-  .tubelight-bg::before { top: auto; bottom: -7px; border-radius: 4px 4px 0 0; }
-  .tubelight-bg::after  { top: auto; bottom: -20px; }
-}
-
-/* Nav items */
-.nav-item {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 9px 20px;
-  border-radius: 100px;
-  font-family: var(--font-display);
-  font-size: 14px;
-  font-weight: 600;
-  color: rgba(28,25,23,0.55);
-  text-decoration: none;
-  transition: color 0.2s ease;
-  white-space: nowrap;
-  cursor: pointer;
-  user-select: none;
-}
-.nav-item:hover  { color: #1C1917; }
-.nav-item.active { color: #1C1917; }
-.nav-icon { display: flex; align-items: center; }
-@media (min-width: 768px) { .nav-icon { display: none; } }
-.nav-label { display: none; }
-@media (min-width: 768px) { .nav-label { display: inline; } }
-
-/* ─── Dark Mode ─── */
-body.dark {
-  --bg-deep: #04070D;
-  --bg-primary: #06090F;
-  --bg-card: rgba(255,255,255,0.04);
-  --bg-card-hover: rgba(255,255,255,0.07);
-  --text-primary: #F8FAFC;
-  --text-secondary: #94A3B8;
-  --text-muted: #64748B;
-  --gradient-main: linear-gradient(135deg, #00DC82 0%, #3B82F6 55%, #22D3EE 100%);
-  --gradient-subtle: linear-gradient(135deg, rgba(0,220,130,0.08), rgba(59,130,246,0.08));
-  --border: rgba(255,255,255,0.07);
-}
-body.dark::before {
-  background-image: radial-gradient(rgba(148,163,184,0.04) 1px, transparent 1px);
-}
-/* Dark mode pill toggle */
-body.dark .theme-toggle   { background: #09090B; border-color: #27272A; }
-body.dark .toggle-thumb   { transform: translateX(0); background: #27272A; }
-body.dark .toggle-idle    { transform: translateX(0); }
-body.dark .tog-moon       { display: flex; }
-body.dark .tog-sun        { display: none; }
-body.dark .tog-sun-idle   { display: flex; }
-body.dark .tog-moon-idle  { display: none; }
-/* Logo swap for dark mode */
-body.dark .site-logo img { content: url('logo-blue.png'); filter: none; clip-path: none; }
-/* Nav pill */
-body.dark .tubelight-pill { background: rgba(6,9,15,0.65); border-color: rgba(255,255,255,0.09); }
-body.dark .tubelight-bg   { background: rgba(255,255,255,0.09); box-shadow: 0 1px 6px rgba(0,0,0,0.5); }
-body.dark .tubelight-bg::before { background: #F8FAFC; }
-body.dark .tubelight-bg::after  { background: rgba(248,250,252,0.15); }
-body.dark .nav-item             { color: rgba(248,250,252,0.45); }
-body.dark .nav-item:hover       { color: #F8FAFC; }
-body.dark .nav-item.active      { color: #F8FAFC; }
-/* Section labels */
-body.dark .section-label { color: #34D399; background: rgba(0,220,130,0.07); border-color: rgba(0,220,130,0.15); }
-/* Cards — drop light shadows, use dark hovers */
-body.dark .feature-card { box-shadow: none; }
-body.dark .feature-card:hover  { border-color: rgba(255,255,255,0.1);  box-shadow: 0 12px 40px rgba(0,0,0,0.55); }
-body.dark .review-card:hover   { border-color: rgba(255,255,255,0.1);  box-shadow: 0 8px 32px  rgba(0,0,0,0.45); }
-body.dark .coming-soon-card:hover { border-color: rgba(255,255,255,0.1); box-shadow: 0 12px 40px rgba(0,0,0,0.45); }
 /* FAQ */
-body.dark .faq-item:hover { border-color: rgba(255,255,255,0.12); }
-body.dark .faq-item.open  { border-color: rgba(255,255,255,0.16); }
-body.dark .faq-answer-inner { border-top-color: rgba(255,255,255,0.06); }
-body.dark .faq-item.open .faq-question .chevron { color: #34D399; }
-/* CTA card */
-body.dark .cta-card { background: rgba(255,255,255,0.03); box-shadow: none; }
-/* Feature icon colours stay vibrant on dark — already use rgba with var() */
-/* Hero badge */
-body.dark .hero-badge { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.08); }
-/* Social proof */
-body.dark .social-proof-inner { background: rgba(255,255,255,0.03); border-color: rgba(255,255,255,0.07); }
-/* Step numbers */
-body.dark .step-num { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.08); color: #34D399; font-weight: 500; }
-/* Glows */
-body.dark .bg-glow   { background: radial-gradient(circle, rgba(0,220,130,0.055) 0%, rgba(59,130,246,0.03) 40%, transparent 70%); }
-body.dark .mouse-glow{ background: radial-gradient(circle, rgba(0,220,130,0.045) 0%, rgba(59,130,246,0.02) 40%, transparent 70%); }
-/* Steps timeline */
-body.dark .steps::before { opacity: 0.2; }
+.faq { padding-top: 72px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 48px; }
+.faq > h2 { flex: 1 1 300px; }
+.faq-list { flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; border-bottom: 1px solid var(--line-2); }
+.faq-list details { border-top: 1px solid var(--line-2); padding: 20px 0; }
+.faq-list summary { list-style: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; font-weight: 700; font-size: 17px; cursor: pointer; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary:hover { color: var(--green); }
+.faq-list .plus { color: var(--green); font-size: 20px; line-height: 1; font-weight: 400; transition: transform 0.2s ease; flex-shrink: 0; }
+.faq-list details[open] .plus { transform: rotate(45deg); }
+.faq-list p { margin-top: 6px; color: var(--muted); }
 
-/* ─── Hero ─── */
-.hero {
-  position: relative;
-  padding: 80px 0 48px;
-  text-align: center;
-  overflow: hidden;
-  min-height: 30vh;
-  display: flex;
-  align-items: center;
-}
-@media (min-width: 768px) { .hero { padding: 120px 0 56px; } }
-#chart-canvas {
-  position: fixed;
-  top: 0; left: 0;
-  width: 100%; height: 100%;
-  pointer-events: none;
-  z-index: 0;
-}
-.hero .container { width: 100%; }
-.hero-inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 28px;
-}
-.hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 16px;
-  background: rgba(0,0,0,0.04);
-  border: 1px solid rgba(0,0,0,0.09);
-  border-radius: 50px;
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--text-secondary);
-  animation: fadeInDown 0.6s ease;
-  letter-spacing: 0.01em;
-}
-.hero-badge .pulse {
-  width: 7px; height: 7px;
-  background: #059669;
-  border-radius: 50%;
-  animation: pulse 2s infinite;
-  flex-shrink: 0;
-}
-.hero h1 {
-  font-family: var(--font-heading);
-  font-size: clamp(36px, 5.5vw, 70px);
-  font-weight: 400;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
-  margin: 0;
-  text-align: center;
-  animation: fadeInUp 0.6s ease 0.1s both;
-}
+/* Final CTA + footer */
+.final { padding: 80px 0 48px; }
+.final .wrap { display: flex; flex-direction: column; gap: 48px; }
+.final-cta { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+.final-cta h2 { font-family: var(--serif); font-weight: 400; font-size: 48px; line-height: 1.1; max-width: 760px; }
+.final-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.final-actions .btn-cream { padding: 16px 26px; border-radius: 999px; font-weight: 700; font-size: 16px; }
+.btn-ghost-dark { background: transparent; border: 1px solid var(--muted-2); color: var(--bg); padding: 16px 26px; border-radius: 999px; font-size: 16px; }
+.btn-ghost-dark:hover { border-color: var(--bg); }
+.site-footer { border-top: 1px solid var(--dark-line); padding-top: 28px; display: flex; flex-direction: column; gap: 12px; font-size: 13px; color: var(--dark-muted); }
+.site-footer b { color: var(--bg); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
+.footer-links a { color: var(--dark-text); }
+.footer-links a:hover { color: var(--bg); }
 
-/* ─── Rotating animated word ─── */
-.hero h1 {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0;
-  white-space: nowrap;
-}
+/* Mobile bottom bar + sheet */
+.bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--bg); border-top: 1px solid var(--line); box-shadow: 0 -8px 28px rgba(26,26,23,0.16); padding-bottom: env(safe-area-inset-bottom); }
+.bottom-bar.is-open { border-radius: 20px 20px 0 0; }
+.sheet { padding: 10px 20px 4px; display: flex; flex-direction: column; gap: 12px; }
+.sheet[hidden] { display: none; }
+.sheet .grip { align-self: center; width: 40px; height: 4px; border-radius: 999px; background: var(--line-2); }
+.sheet .dialog-head h2 { font-size: 24px; }
+.sheet .dialog-close { margin: -8px -10px 0 0; font-size: 26px; }
+.sheet .dialog-text { font-size: 14px; }
+.bar-buttons { padding: 12px 20px; display: flex; gap: 10px; }
+.bar-buttons .btn { flex: 1 1 0; padding: 13px 8px; border-radius: 12px; font-size: 15px; }
+
+/* Visibility helpers: desktop layout from 768px up, mobile below */
+@media (max-width: 767px) { .d-only { display: none !important; } }
+@media (min-width: 768px) { .m-only { display: none !important; } }
+
+/* Mobile layout */
 @media (max-width: 767px) {
-  .hero h1 { font-size: 36px; }
-  .hero-h1-animated { width: 100% !important; align-self: stretch; }
-}
-.hero-h1-static {
-  display: inline-block;
-  flex-shrink: 0;
-  color: var(--text-primary);
-  font-weight: 400;
-  font-size: 0.9em;
-  letter-spacing: -0.03em;
-}
-.hero-h1-animated {
-  display: inline-block;
-  position: relative;
-  height: 1.12em;
-  overflow: hidden;
-}
-.rotating-word {
-  position: absolute;
-  left: 0;
-  right: 0;
-  margin: 0 auto;
-  display: flex;
-  justify-content: center;
-  font-weight: 900;
-  color: var(--text-primary);
-  opacity: 0;
-  transform: translateY(60px);
-  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.rotating-word.active {
-  opacity: 1;
-  transform: translateY(0);
-}
-.rotating-word.exit {
-  opacity: 0;
-  transform: translateY(-60px);
-  transition-duration: 0.3s;
-  transition-timing-function: ease-in;
-}
-.hero p {
-  font-size: 17px;
-  line-height: 1.7;
-  color: var(--text-secondary);
-  max-width: 720px;
-  margin: 0 auto;
-  animation: fadeInUp 0.6s ease 0.2s both;
-}
-@media (min-width: 1024px) { .hero p { font-size: 18px; max-width: 720px; } }
-.hero-buttons {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  align-items: center;
-  animation: fadeInUp 0.6s ease 0.3s both;
-}
-@media (min-width: 480px) { .hero-buttons { flex-direction: row; justify-content: center; } }
+  body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
+  .wrap { padding: 0 20px; }
+  .h2 { font-size: 30px; line-height: 1.12; }
+  .eyebrow { font-size: 12px; }
+  section[id] { scroll-margin-top: 16px; }
 
-/* ─── Social Proof ─── */
-.social-proof {
-  animation: fadeInUp 0.6s ease 0.4s both;
-}
-.social-proof-inner {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  padding: 12px 22px;
-  background: var(--bg-card);
-  backdrop-filter: blur(16px);
-  border: 1px solid var(--border);
-  border-radius: 60px;
-}
-.avatars { display: flex; }
-.avatars .avatar {
-  width: 30px; height: 30px;
-  border-radius: 50%;
-  border: 2px solid var(--bg-primary);
-  margin-left: -8px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 12px; font-weight: 700;
-}
-.avatars .avatar:first-child { margin-left: 0; }
-.avatar-1 { background: linear-gradient(135deg, #00DC82, #059669); }
-.avatar-2 { background: linear-gradient(135deg, #3B82F6, #6366F1); }
-.avatar-3 { background: linear-gradient(135deg, #22D3EE, #0EA5E9); }
-.avatar-4 { background: linear-gradient(135deg, #F59E0B, #EF4444); }
-.social-proof-text { font-size: 13px; color: var(--text-secondary); }
-.social-proof-text strong { color: var(--text-primary); font-weight: 600; }
+  .site-header { position: static; }
+  .site-header .bar { padding-top: 14px; padding-bottom: 14px; }
+  .logo img { height: 24px; }
 
-/* ─── Section Titles ─── */
-.section-label {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: #047857;
-  margin-bottom: 16px;
-  padding: 5px 12px;
-  background: rgba(5,150,105,0.08);
-  border: 1px solid rgba(5,150,105,0.2);
-  border-radius: 4px;
-}
-.section-title {
-  font-family: var(--font-heading);
-  font-size: 32px;
-  font-weight: 400;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  margin-bottom: 20px;
-  color: var(--text-primary);
-}
-.mobile-only { display: none; }
-@media (max-width: 767px) { .mobile-only { display: inline; } }
-.section-title-accent {
-  display: block;
-  font-weight: 800;
-  color: var(--text-primary);
-}
-@media (min-width: 768px)  { .section-title { font-size: 38px; } }
-@media (min-width: 1024px) { .section-title { font-size: 44px; } }
-.section-desc {
-  font-size: 16px;
-  line-height: 1.7;
-  color: var(--text-secondary);
-  max-width: 500px;
+  .hero { padding-top: 28px; padding-bottom: 40px; gap: 18px; }
+  .hero-copy { gap: 18px; }
+  .badge { font-size: 13px; padding: 5px 12px; }
+  .badge::before { width: 7px; height: 7px; }
+  .hero h1 { font-size: 36px; line-height: 1.1; letter-spacing: 0; }
+  .hero-lead { font-size: 16px; }
+  .hero .guide-form, .band .guide-form { flex-direction: column; }
+  .hero .guide-form input, .hero .guide-form .btn, .band .guide-form input, .band .guide-form .btn { flex: 0 0 auto; width: 100%; padding: 15px 16px; }
+  .hero-note { font-size: 13px; text-align: center; }
+  .hero .guide-form .consent { text-align: center; }
+
+  .pain, .reviews { padding: 48px 0; }
+  .pain .wrap, .reviews .wrap { padding: 0; gap: 22px; }
+  .pain .section-head, .reviews .section-head { padding: 0 20px; gap: 8px; }
+  .reviews .disclaimer { font-size: 12px; }
+  .reviews .tp-link { font-size: 14px; }
+  .swipe { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px 8px; scroll-padding: 0 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .swipe::-webkit-scrollbar { display: none; }
+  .swipe > * { flex: 0 0 80%; scroll-snap-align: center; }
+  .pain-card { padding: 20px; gap: 10px; }
+  .review { border: 1px solid var(--line); padding: 20px; }
+  .review blockquote { font-size: 16px; }
+  .review figcaption { font-size: 13px; }
+
+  .inside, .fit { padding: 48px 0; }
+  .inside .wrap, .fit .wrap { gap: 20px; }
+  .section-head { gap: 8px; }
+  .inside-grid { display: flex; flex-direction: column; gap: 0; background: #FFFFFF; border-radius: 16px; padding: 4px 18px; }
+  .inside-item { padding: 14px 0; border-radius: 0; gap: 0; border-bottom: 1px solid var(--line-3); }
+  .inside-item:last-child { border-bottom: 0; }
+  .inside-item b { font-size: 15px; }
+  .inside-item span { font-size: 14px; }
+
+  .fit-list { display: flex; flex-direction: column; gap: 16px; }
+  .fit-step { flex-direction: row; gap: 14px; background: none; border: 0; padding: 0; border-radius: 0; }
+  .fit-step .num { font-size: 22px; flex: 0 0 30px; line-height: 1.3; }
+  .fit-step .body { gap: 0; }
+  .fit-step b { font-size: 15px; }
+  .fit-step .desc { font-size: 14px; }
+
+  .price { padding-top: 48px; padding-bottom: 48px; gap: 20px; flex-direction: column; }
+  .price-copy { gap: 8px; flex-basis: auto; }
+  .price-card { padding: 24px; gap: 16px; flex-basis: auto; }
+  .price-amount .num { font-size: 48px; }
+  .price-list { font-size: 15px; gap: 8px; }
+  .price-card .btn { padding: 15px; font-size: 16px; }
+  .price-small { font-size: 12px; }
+
+  .band { padding: 40px 0; }
+  .band .wrap { flex-direction: column; align-items: stretch; gap: 16px; }
+  .band-copy { flex-basis: auto; gap: 16px; }
+  .band-copy h2 { font-size: 26px; }
+  .band-copy p { font-size: 15px; }
+  .band .guide-form { flex-basis: auto; }
+
+  .faq { padding-top: 48px; padding-bottom: 48px; flex-direction: column; gap: 16px; }
+  .faq > h2 { flex-basis: auto; }
+  .faq-list { flex-basis: auto; }
+  .faq-list details { padding: 16px 0; }
+  .faq-list summary { font-size: 15px; font-weight: 600; }
+  .faq-list p { margin-top: 8px; font-size: 14px; }
+
+  .final { padding: 40px 0 32px; }
+  .final .wrap { gap: 12px; }
+  .final-cta { align-items: flex-start; text-align: left; gap: 0; }
+  .final-cta h2 { font-size: 28px; line-height: 1.15; margin-bottom: 12px; }
+  .site-footer { border-top: 0; padding-top: 0; font-size: 12px; }
+  .footer-links { gap: 16px; }
 }
 
-/* ─── Features ─── */
-.features { padding: 48px 0; }
-@media (min-width: 1024px) { .features { padding: 56px 0; } }
-.features-header { text-align: center; margin-bottom: 32px; }
-.features-header .section-desc { margin: 0 auto; }
-/* ── Bento Feature Grid ── */
-.features-bento { display: flex; flex-direction: column; gap: 14px; }
-.bento-top { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bento-mid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
-@media (max-width: 767px) {
-  .bento-top, .bento-mid { grid-template-columns: 1fr; gap: 20px; }
-}
-@media (min-width: 768px) and (max-width: 1023px) {
-  .bento-mid { grid-template-columns: repeat(2,1fr); }
-}
-.bento-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.07), 0 8px 28px rgba(0,0,0,0.07);
-  transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), box-shadow 0.3s cubic-bezier(0.22,1,0.36,1), border-color 0.3s cubic-bezier(0.22,1,0.36,1);
-}
-.bento-card:hover { transform: translateY(-3px); border-color: rgba(0,0,0,0.13); box-shadow: 0 12px 48px rgba(0,0,0,0.13); }
-body.dark .bento-card { box-shadow: 0 2px 8px rgba(0,0,0,0.3), 0 8px 28px rgba(0,0,0,0.25); }
-body.dark .bento-card:hover { border-color: rgba(255,255,255,0.1); box-shadow: 0 12px 48px rgba(0,0,0,0.6); }
-.bento-vis {
-  background: rgba(247,244,239,0.6);
-  border-bottom: 1px solid var(--border);
-  overflow: hidden;
-  display: flex; align-items: flex-end; justify-content: center;
-  padding: 24px 24px 0;
-}
-.bento-top .bento-vis { height: 200px; }
-.bento-mid .bento-vis { height: 155px; }
-body.dark .bento-vis { background: rgba(255,255,255,0.025); border-bottom-color: rgba(255,255,255,0.06); }
-.bento-body { padding: 22px 24px 20px; }
-.bento-body h3 { font-size: 16px; font-weight: 600; letter-spacing: 0.01em; margin-bottom: 10px; color: var(--text-primary); font-family: var(--font-mono); }
-.bento-body p { font-size: 13px; line-height: 1.7; color: var(--text-secondary); }
-/* All bento tags match section-label styling */
-.bento-body .feature-tag,
-.bento-body .feature-tag.blue,
-.bento-body .feature-tag.cyan,
-.bento-body .feature-tag.gold,
-.bento-body .feature-tag.purple {
-  color: #047857;
-  background: rgba(5,150,105,0.08);
-  border-color: rgba(5,150,105,0.2);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-body.dark .bento-body h3 { color: var(--text-primary); }
-body.dark .bento-body .feature-tag,
-body.dark .bento-body .feature-tag.blue,
-body.dark .bento-body .feature-tag.cyan,
-body.dark .bento-body .feature-tag.gold,
-body.dark .bento-body .feature-tag.purple {
-  color: #34D399;
-  background: rgba(0,220,130,0.07);
-  border-color: rgba(0,220,130,0.15);
-}
-/* Featured full-width card */
-.bento-card.featured-card { border-color: rgba(245,183,50,0.22); background: linear-gradient(135deg, rgba(245,183,50,0.05) 0%, var(--bg-card) 60%); }
-.featured-inner { display: grid; grid-template-columns: 240px 1fr; }
-.featured-vis { border-right: 1px solid rgba(245,183,50,0.18); background: rgba(245,183,50,0.04); padding: 28px; display: flex; align-items: center; justify-content: center; min-height: 160px; }
-.featured-body { padding: 28px 32px; display: flex; flex-direction: column; justify-content: center; }
-.featured-body h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
-.featured-body p { font-size: 14px; line-height: 1.7; color: var(--text-secondary); }
-@media (max-width: 767px) {
-  .featured-inner { grid-template-columns: 1fr; }
-  .featured-vis { border-right: none; border-bottom: 1px solid rgba(245,183,50,0.18); }
+/* Narrow desktop/tablet: drop the section links so the header stays on one row */
+@media (min-width: 768px) and (max-width: 1079px) {
+  .main-nav { display: none !important; }
 }
 
-/* Feature tags */
-.feature-tag {
-  display: inline-flex; align-items: center;
-  font-family: var(--font-mono); font-size: 11px; font-weight: 500;
-  padding: 4px 10px; border-radius: 6px; margin-top: 14px;
-  background: rgba(0,220,130,0.07); color: var(--accent-green);
-  letter-spacing: 0.04em; border: 1px solid rgba(0,220,130,0.12);
-}
-.feature-tag.blue   { background: rgba(59,130,246,0.07);  color: var(--accent-blue);  border-color: rgba(59,130,246,0.12); }
-.feature-tag.cyan   { background: rgba(34,211,238,0.07);  color: var(--accent-cyan);  border-color: rgba(34,211,238,0.12); }
-.feature-tag.gold   { background: rgba(245,183,50,0.08);  color: var(--accent-gold);  border-color: rgba(245,183,50,0.15); }
-.feature-tag.purple { background: rgba(139,92,246,0.07);  color: #8B5CF6;             border-color: rgba(139,92,246,0.12); }
 
-/* ── Mock Illustrations ── */
-/* All bento graphic elements use display font */
-[class^="bv-"], [class*=" bv-"] { font-family: var(--font-display); }
-
-/* Bar chart */
-.bv-chart { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; }
-.bv-chart-bars { display: flex; align-items: flex-end; gap: 7px; height: 130px; width: 100%; }
-.bv-bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; height: 100%; justify-content: flex-end; }
-.bv-bar-col .bv-bar { width: 100%; background: rgba(0,0,0,0.08); border-radius: 5px 5px 0 0; }
-.bv-bar-col.live .bv-bar { background: var(--accent-green); }
-.bv-bar-col.dim  .bv-bar { background: rgba(0,0,0,0.04); }
-.bv-bar-col span { font-size: 10px; font-family: var(--font-mono); color: var(--text-muted); padding-bottom: 6px; }
-.bv-bar-col.live span { color: var(--accent-green); font-weight: 600; }
-body.dark .bv-bar-col      .bv-bar { background: rgba(255,255,255,0.08); }
-body.dark .bv-bar-col.dim  .bv-bar { background: rgba(255,255,255,0.03); }
-/* Market brief */
-.bv-brief { background: white; border-radius: 14px; overflow: hidden; width: 100%; max-width: 300px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border: 1px solid rgba(0,0,0,0.06); margin-bottom: 4px; }
-body.dark .bv-brief { background: #1E1C1A; border-color: rgba(255,255,255,0.07); }
-.bv-brief-head { padding: 10px 14px; border-bottom: 1px solid rgba(0,0,0,0.06); display: flex; justify-content: space-between; align-items: center; }
-body.dark .bv-brief-head { border-bottom-color: rgba(255,255,255,0.06); }
-.bv-brief-title { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-secondary); }
-.bv-brief-date  { font-size: 10px; font-family: var(--font-mono); color: var(--text-muted); background: rgba(0,0,0,0.04); padding: 3px 8px; border-radius: 5px; }
-.bv-zoom-badge  { display: flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; color: #2D8CFF; font-family: var(--font-mono); }
-body.dark .bv-brief-date { background: rgba(255,255,255,0.06); }
-.bv-brief-row { padding: 9px 14px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid rgba(0,0,0,0.04); }
-body.dark .bv-brief-row { border-bottom-color: rgba(255,255,255,0.04); }
-.bv-brief-row:last-child { border-bottom: none; }
-.bv-ticker { font-size: 11px; font-weight: 700; font-family: var(--font-mono); color: var(--text-primary); min-width: 52px; }
-.bv-bias { font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 5px; flex-shrink: 0; }
-.bv-bias.bull { background: rgba(0,220,130,0.1); color: #059669; }
-.bv-bias.neut { background: rgba(0,0,0,0.05); color: var(--text-secondary); }
-body.dark .bv-bias.neut { background: rgba(255,255,255,0.06); }
-.bv-level { font-size: 11px; font-family: var(--font-mono); color: var(--text-secondary); margin-left: auto; }
-/* Video recap */
-.bv-video { width: 100%; height: 100%; position: relative; background: linear-gradient(135deg, #1A1814 0%, #2A2520 100%); display: flex; align-items: center; justify-content: center; }
-.bv-video::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent, transparent 28px, rgba(255,255,255,0.012) 28px, rgba(255,255,255,0.012) 29px); }
-.bv-play { width: 44px; height: 44px; background: rgba(255,255,255,0.12); border: 1.5px solid rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; position: relative; z-index: 1; padding-left: 3px; }
-.bv-video-tag { position: absolute; bottom: 10px; right: 10px; font-size: 10px; font-family: var(--font-mono); color: rgba(255,255,255,0.6); background: rgba(0,0,0,0.4); padding: 3px 8px; border-radius: 5px; z-index: 1; }
-/* Modules */
-.bv-modules { width: 100%; max-width: 300px; display: flex; flex-direction: column; gap: 5px; }
-.bv-mod { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 500; padding: 7px 10px; border-radius: 8px; background: rgba(255,255,255,0.8); border: 1px solid rgba(0,0,0,0.06); color: var(--text-primary); }
-body.dark .bv-mod { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.06); }
-.bv-mod-icon { font-size: 10px; width: 14px; text-align: center; flex-shrink: 0; }
-.bv-mod.done   .bv-mod-icon { color: var(--accent-green); }
-.bv-mod.active { border-color: rgba(59,130,246,0.25); background: rgba(59,130,246,0.05); }
-.bv-mod.active .bv-mod-icon { color: var(--accent-blue); }
-.bv-mod.locked { opacity: 0.38; }
-/* Community */
-.bv-community { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.bv-avatars { display: flex; }
-.bv-avatar { width: 38px; height: 38px; border-radius: 50%; border: 2.5px solid var(--bg-primary); margin-left: -10px; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; color: white; }
-.bv-avatars .bv-avatar:first-child { margin-left: 0; }
-.bv-online { display: flex; align-items: center; gap: 6px; font-size: 11px; font-family: var(--font-mono); color: var(--text-secondary); background: rgba(0,220,130,0.06); border: 1px solid rgba(0,220,130,0.12); padding: 5px 12px; border-radius: 20px; }
-.bv-online-dot { width: 6px; height: 6px; background: var(--accent-green); border-radius: 50%; flex-shrink: 0; }
-/* Calendar */
-.bv-calendar { background: white; border-radius: 14px; padding: 14px; width: 100%; max-width: 196px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border: 1px solid rgba(245,183,50,0.2); }
-body.dark .bv-calendar { background: #1E1C1A; border-color: rgba(245,183,50,0.15); }
-.bv-cal-head { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--accent-gold); margin-bottom: 12px; }
-.bv-cal-grid { display: grid; grid-template-columns: repeat(7,1fr); gap: 2px; margin-bottom: 10px; }
-.bv-cal-day { height: 26px; display: flex; align-items: center; justify-content: center; font-size: 10px; font-family: var(--font-mono); border-radius: 5px; color: var(--text-secondary); }
-.bv-cal-day.sel { background: var(--accent-gold); color: white; font-weight: 700; }
-.bv-cal-day.dim { opacity: 0.3; }
-.bv-cal-booked { display: flex; align-items: center; gap: 6px; font-size: 10px; font-family: var(--font-mono); color: var(--text-secondary); border-top: 1px solid rgba(0,0,0,0.06); padding-top: 8px; }
-body.dark .bv-cal-booked { border-top-color: rgba(255,255,255,0.06); }
-
-/* Bento pair — 2-col medium row */
-.bento-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-@media (max-width: 767px) { .bento-pair { grid-template-columns: 1fr; gap: 20px; } }
-.bento-pair .bento-vis { height: 170px; }
-
-/* Zoom video call illustration */
-.bv-zoom { width: 100%; height: 100%; background: #1A1814; display: flex; flex-direction: column; }
-.bv-zoom-header { padding: 8px 12px; display: flex; justify-content: space-between; align-items: center; background: rgba(0,0,0,0.25); }
-.bv-zoom-title { font-size: 10px; font-weight: 600; color: rgba(255,255,255,0.65); font-family: var(--font-mono); }
-.bv-zoom-live { display: flex; align-items: center; gap: 5px; font-size: 10px; color: var(--accent-green); font-family: var(--font-mono); font-weight: 600; }
-.bv-zoom-grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; }
-.bv-zoom-tile { background: #2A2520; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 4px; }
-.bv-zoom-tile.host { background: rgba(0,220,130,0.08); outline: 1px solid rgba(0,220,130,0.25); }
-.bv-zoom-tile-init { font-size: 18px; font-weight: 700; color: rgba(255,255,255,0.6); }
-.bv-zoom-tile.host .bv-zoom-tile-init { color: var(--accent-green); }
-.bv-zoom-tile-name { font-size: 8px; color: rgba(255,255,255,0.3); font-family: var(--font-mono); }
-.bv-zoom-controls { padding: 7px 12px; display: flex; justify-content: center; gap: 7px; background: rgba(0,0,0,0.2); }
-.bv-zoom-ctrl { width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.65); }
-.bv-zoom-ctrl.end { background: rgba(239,68,68,0.35); color: white; }
-
-/* Trade recap card illustration */
-.bv-trade-card { width: 100%; max-width: 300px; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border: 1px solid rgba(0,0,0,0.06); }
-body.dark .bv-trade-card { background: #1E1C1A; border-color: rgba(255,255,255,0.07); }
-.bv-trade-head { padding: 9px 14px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid rgba(0,0,0,0.05); }
-body.dark .bv-trade-head { border-bottom-color: rgba(255,255,255,0.05); }
-.bv-trade-inst { font-size: 12px; font-weight: 700; font-family: var(--font-mono); color: var(--text-primary); }
-.bv-trade-dir { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 4px; letter-spacing: 0.04em; }
-.bv-trade-dir.long { background: rgba(0,220,130,0.12); color: #059669; }
-.bv-trade-result { margin-left: auto; font-size: 13px; font-weight: 700; font-family: var(--font-mono); color: #059669; }
-.bv-trade-chart-wrap { padding: 6px 12px; }
-.bv-trade-dir.rec { margin-left: auto; background: rgba(0,0,0,0.05); color: var(--text-secondary); }
-body.dark .bv-trade-dir.rec { background: rgba(255,255,255,0.07); }
-.bv-review-list { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; padding: 9px 8px 10px; }
-.bv-review-item { display: flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 500; padding: 7px 6px; border-radius: 8px; border: 1px solid rgba(0,0,0,0.06); color: var(--text-primary); white-space: nowrap; min-width: 0; }
-body.dark .bv-review-item { border-color: rgba(255,255,255,0.07); }
-.bv-review-check { font-size: 10px; color: var(--accent-green); flex-shrink: 0; }
-.bv-prep-row { padding-top: 7px; padding-bottom: 7px; }
-.bv-prep-num { font-size: 10px; font-family: var(--font-mono); color: var(--text-muted); width: 12px; flex-shrink: 0; }
-.bv-trade-footer { padding: 7px 14px; display: flex; gap: 14px; border-top: 1px solid rgba(0,0,0,0.04); }
-body.dark .bv-trade-footer { border-top-color: rgba(255,255,255,0.04); }
-.bv-trade-footer span { font-size: 10px; font-family: var(--font-mono); color: var(--text-muted); }
-.bv-trade-footer .lbl { color: var(--text-secondary); font-weight: 600; }
-
-/* Calendar v2 illustration */
-.bv-calendar-v2 { background: white; border-radius: 14px; padding: 14px; width: 100%; max-width: 300px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border: 1px solid rgba(245,183,50,0.18); }
-body.dark .bv-calendar-v2 { background: #1E1C1A; border-color: rgba(245,183,50,0.15); }
-.bv-cal-v2-nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
-.bv-cal-v2-month { font-size: 11px; font-weight: 700; color: var(--text-primary); }
-.bv-cal-v2-btn { font-size: 14px; color: var(--text-muted); line-height: 1; }
-.bv-cal-v2-wdays { display: grid; grid-template-columns: repeat(7,1fr); gap: 2px; margin-bottom: 3px; }
-.bv-cal-v2-wday { font-size: 9px; text-align: center; color: var(--text-muted); font-family: var(--font-mono); font-weight: 600; }
-.bv-cal-v2-dates { display: grid; grid-template-columns: repeat(7,1fr); gap: 2px; margin-bottom: 8px; }
-.bv-cal-v2-date { height: 20px; display: flex; align-items: center; justify-content: center; font-size: 9px; font-family: var(--font-mono); border-radius: 4px; color: var(--text-secondary); }
-.bv-cal-v2-date.sel { background: var(--accent-gold); color: white; font-weight: 700; border-radius: 50%; }
-.bv-cal-v2-date.dim { opacity: 0.25; }
-.bv-cal-v2-event { display: flex; align-items: center; gap: 6px; font-size: 10px; font-family: var(--font-mono); color: var(--text-secondary); border-top: 1px solid rgba(0,0,0,0.06); padding-top: 8px; }
-body.dark .bv-cal-v2-event { border-top-color: rgba(255,255,255,0.06); }
-.bv-cal-v2-event-dot { width: 8px; height: 8px; background: var(--accent-gold); border-radius: 2px; flex-shrink: 0; }
-
-/* ─── Coming Soon ─── */
-.coming-soon { padding: 48px 0; }
-@media (min-width: 1024px) { .coming-soon { padding: 56px 0; } }
-.coming-soon-header { text-align: center; margin-bottom: 40px; }
-.coming-soon-grid { display: flex; flex-direction: column; gap: 24px; }
-@media (min-width: 600px) {
-  .coming-soon-grid { flex-direction: row; gap: 20px; }
-  .coming-soon-card { flex: 1; }
-}
-.coming-soon-card {
-  background: var(--bg-card);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(148,163,184,0.12);
-  border-radius: var(--radius);
-  padding: 32px 28px;
-  position: relative;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.07), 0 8px 28px rgba(0,0,0,0.07);
-  transition: all 0.3s cubic-bezier(0.22,1,0.36,1);
-}
-body.dark .coming-soon-card { box-shadow: 0 2px 8px rgba(0,0,0,0.3), 0 8px 28px rgba(0,0,0,0.25); }
-.coming-soon-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(0,0,0,0.12);
-  background: var(--bg-card-hover);
-  box-shadow: 0 12px 48px rgba(0,0,0,0.11);
-}
-.coming-soon-icon {
-  width: 48px; height: 48px;
-  border-radius: 12px;
-  display: flex; align-items: center; justify-content: center;
-  margin-bottom: 16px;
-  background: rgba(148,163,184,0.06);
-  color: var(--text-secondary);
-  border: 1px solid rgba(148,163,184,0.1);
-}
-.coming-soon-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 14px; letter-spacing: -0.02em; }
-.coming-soon-card p  { font-size: 14px; line-height: 1.75; color: var(--text-secondary); }
-.coming-soon-badge {
-  display: inline-flex; align-items: center;
-  font-family: var(--font-mono);
-  font-size: 11px; font-weight: 500;
-  padding: 4px 10px;
-  border-radius: 6px;
-  margin-top: 16px;
-  background: rgba(148,163,184,0.06);
-  color: var(--text-muted);
-  letter-spacing: 0.04em;
-  border: 1px solid rgba(148,163,184,0.1);
-  animation: badgePulse 3s ease-in-out infinite;
-}
-@keyframes badgePulse { 0%,100% { opacity: 1; } 50% { opacity: 0.5; } }
-
-/* ─── How It Works ─── */
-.how-it-works { padding: 48px 0; }
-@media (min-width: 1024px) { .how-it-works { padding: 56px 0; } }
-.how-it-works-header { text-align: center; margin-bottom: 32px; }
-.how-it-works-header .section-desc { margin: 0 auto; }
-
-.steps { display: flex; flex-direction: column; gap: 0; position: relative; }
-.steps::before {
-  content: '';
-  position: absolute;
-  left: 25px; top: 52px; bottom: 52px;
-  width: 1px;
-  background: linear-gradient(to bottom, var(--accent-green), var(--accent-blue), var(--accent-cyan));
-  opacity: 0.15;
-}
-@media (min-width: 1024px) {
-  .steps { flex-direction: row; align-items: flex-start; }
-  .steps::before {
-    left: 44px; right: 44px; top: 25px; bottom: auto;
-    width: auto; height: 1px;
-    background: linear-gradient(to right, var(--accent-green), var(--accent-blue), var(--accent-cyan));
-  }
-  .step { flex: 1; flex-direction: column; align-items: center; text-align: center; padding: 0 16px; gap: 20px; }
-  .step-content h3 { font-size: 15px; }
-  .step-content p  { font-size: 13px; }
-}
-.step { display: flex; gap: 20px; padding: 24px 0; position: relative; }
-.step-num {
-  width: 50px; height: 50px; min-width: 50px;
-  border-radius: 14px;
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-mono);
-  font-weight: 500; font-size: 13px;
-  letter-spacing: 0.14em;
-  background: var(--bg-card);
-  backdrop-filter: blur(16px);
-  border: 1px solid rgba(0,220,130,0.2);
-  color: #047857;
-  z-index: 1;
-}
-.step.visible .step-num { animation: stepGlow 0.8s ease 0.2s both; }
-@keyframes stepGlow {
-  0%   { box-shadow: 0 0 0  0 rgba(0,220,130,0); }
-  50%  { box-shadow: 0 0 24px 4px rgba(0,220,130,0.2); }
-  100% { box-shadow: 0 0 0  0 rgba(0,220,130,0); }
-}
-.step-content h3 { font-size: 17px; font-weight: 700; margin-bottom: 12px; letter-spacing: -0.01em; }
-.step-content p  { font-size: 14px; line-height: 1.7; color: var(--text-secondary); }
-
-/* ─── Reviews ─── */
-.reviews { padding: 48px 0; }
-@media (min-width: 1024px) { .reviews { padding: 56px 0; } }
-.reviews-header { text-align: center; margin-bottom: 40px; }
-.reviews-header .section-desc { margin: 0 auto; font-size: 14px; max-width: 560px; }
-/* Scrolling columns */
-.testimonials-wrap {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  max-height: 680px;
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, black 18%, black 82%, transparent);
-  mask-image: linear-gradient(to bottom, transparent, black 18%, black 82%, transparent);
-}
-.testimonials-col { flex: 0 0 auto; }
-.testimonials-col.col-2,
-.testimonials-col.col-3 { display: none; }
-@media (min-width: 768px)  { .testimonials-col.col-2 { display: block; } }
-@media (min-width: 1024px) { .testimonials-col.col-3 { display: block; } }
-.testimonials-track {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  padding-bottom: 20px;
-  will-change: transform;
-  animation: testimonialsScroll var(--dur, 15s) linear infinite;
-}
-@keyframes testimonialsScroll {
-  0%   { transform: translateY(0); }
-  100% { transform: translateY(-50%); }
-}
-.testimonials-wrap:hover .testimonials-track { animation-play-state: paused; }
-.review-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 24px;
-  width: 280px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-  transition: all 0.25s ease;
-}
-body.dark .review-card { box-shadow: 0 4px 20px rgba(0,0,0,0.25); }
-.review-card:hover {
-  border-color: rgba(5,150,105,0.18);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(0,0,0,0.09);
-}
-.review-avatar-img {
-  width: 38px; height: 38px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
-}
-.review-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-.review-avatar {
-  width: 42px; height: 42px;
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 15px; font-weight: 800;
-  flex-shrink: 0;
-  border: 2px solid rgba(255,255,255,0.08);
-}
-.review-avatar.green  { background: linear-gradient(135deg,rgba(0,220,130,0.2),rgba(0,220,130,0.07)); color: var(--accent-green); }
-.review-avatar.blue   { background: linear-gradient(135deg,rgba(59,130,246,0.2),rgba(59,130,246,0.07)); color: var(--accent-blue); }
-.review-avatar.cyan   { background: linear-gradient(135deg,rgba(34,211,238,0.2),rgba(34,211,238,0.07)); color: var(--accent-cyan); }
-.review-avatar.orange { background: linear-gradient(135deg,rgba(251,146,60,0.2),rgba(251,146,60,0.07)); color: #fb923c; }
-.review-avatar.purple { background: linear-gradient(135deg,rgba(167,139,250,0.2),rgba(167,139,250,0.07)); color: #a78bfa; }
-.review-avatar.teal   { background: linear-gradient(135deg,rgba(20,184,166,0.2),rgba(20,184,166,0.07)); color: #14b8a6; }
-.review-avatar.rose   { background: linear-gradient(135deg,rgba(244,63,94,0.2),rgba(244,63,94,0.07)); color: #f43f5e; }
-.review-avatar.amber  { background: linear-gradient(135deg,rgba(245,158,11,0.2),rgba(245,158,11,0.07)); color: #f59e0b; }
-.review-avatar.indigo { background: linear-gradient(135deg,rgba(99,102,241,0.2),rgba(99,102,241,0.07)); color: #6366f1; }
-.review-avatar.lime   { background: linear-gradient(135deg,rgba(132,204,22,0.2),rgba(132,204,22,0.07)); color: #84cc16; }
-.review-name  { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
-.review-since { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
-.review-stars { color: var(--accent-gold); font-size: 13px; letter-spacing: 2px; margin-bottom: 12px; }
-.review-text  { font-size: 14px; line-height: 1.75; color: var(--text-secondary); font-style: italic; }
-.review-text::before { content: '\201C'; }
-.review-text::after  { content: '\201D'; }
-
-/* ─── CTA ─── */
-.cta { padding: 48px 0; text-align: center; }
-@media (min-width: 1024px) { .cta { padding: 56px 0; } }
-.cta-card {
-  background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(245,250,248,0.95) 100%);
-  backdrop-filter: blur(24px);
-  border: 1px solid rgba(0,0,0,0.08);
-  border-radius: 28px;
-  padding: 56px 32px;
-  position: relative;
-  overflow: hidden;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.06), 0 1px 4px rgba(0,0,0,0.04);
-}
-@media (min-width: 1024px) {
-  .cta-card { padding: 72px 64px; max-width: 820px; margin: 0 auto; }
-  .cta-card h2 { font-size: 44px; }
-  .cta-card p  { font-size: 18px; max-width: 460px; }
-}
-.cta-card h2 {
-  font-family: var(--font-heading);
-  font-size: 32px; font-weight: 400;
-  line-height: 1.1; letter-spacing: -0.02em;
-  margin-bottom: 16px; position: relative;
-}
-.cta-card p {
-  font-size: 16px; line-height: 1.7;
-  color: var(--text-secondary);
-  max-width: 380px;
-  margin: 0 auto 32px;
-  position: relative;
-}
-
-/* ─── FAQ ─── */
-.faq { padding: 48px 0; }
-@media (min-width: 1024px) { .faq { padding: 56px 0; } }
-.faq-header { text-align: center; margin-bottom: 48px; }
-.faq-list { display: flex; flex-direction: column; gap: 8px; max-width: 800px; margin: 0 auto; }
-@media (min-width: 768px) {
-  .faq-list { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; max-width: none; }
-}
-.faq-item {
-  background: var(--bg-card);
-  backdrop-filter: blur(16px);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-  transition: border-color 0.2s ease;
-}
-.faq-item:hover { border-color: rgba(0,0,0,0.14); }
-.faq-item.open  { border-color: rgba(0,0,0,0.18); }
-.faq-question {
-  padding: 20px 24px;
-  display: flex; align-items: center; justify-content: space-between;
-  cursor: pointer; gap: 16px;
-  font-size: 15px; font-weight: 600;
-  user-select: none; letter-spacing: -0.01em;
-}
-.faq-question .chevron {
-  color: var(--text-muted);
-  transition: transform 0.25s ease, color 0.25s ease;
-  flex-shrink: 0; display: flex;
-}
-.faq-item.open .faq-question .chevron { transform: rotate(180deg); color: var(--accent-green); }
-.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
-.faq-answer-inner {
-  padding: 16px 24px 20px;
-  font-size: 14px; line-height: 1.75;
-  color: var(--text-secondary);
-  border-top: 1px solid rgba(255,255,255,0.05);
-}
-
-/* ─── Footer ─── */
-footer {
-  padding: 48px 0;
-  border-top: 1px solid var(--border);
-  text-align: center;
-}
-footer p { font-size: 13px; color: var(--text-muted); }
-footer a { color: var(--text-secondary); text-decoration: none; transition: color 0.2s ease; }
-footer a:hover { color: var(--text-primary); }
-footer a:focus-visible { outline: 2px solid var(--accent-green); outline-offset: 3px; border-radius: 2px; }
-.footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 28px; margin-bottom: 20px; font-size: 13px; }
-.footer-legal { max-width: 760px; margin: 0 auto 28px; text-align: left; }
-.footer-legal p { font-size: 12px; line-height: 1.7; color: var(--text-muted); margin-bottom: 12px; }
-.footer-legal strong { color: var(--text-secondary); font-weight: 600; }
-.cta-actions { position: relative; margin-top: 28px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px 24px; }
-.cta-contact { font-size: 15px; font-weight: 500; color: var(--text-secondary); text-decoration: none; border-bottom: 1px solid transparent; transition: color 0.2s ease, border-color 0.2s ease; }
-.cta-contact:hover { color: var(--text-primary); border-bottom-color: currentColor; }
-.cta-contact:focus-visible { outline: 2px solid var(--accent-green); outline-offset: 3px; border-radius: 2px; }
-
-/* ─── Keyframes ─── */
-@keyframes fadeInUp   { from { opacity:0; transform:translateY(20px);  } to { opacity:1; transform:translateY(0);  } }
-@keyframes fadeInDown { from { opacity:0; transform:translateY(-10px); } to { opacity:1; transform:translateY(0); } }
-@keyframes pulse      { 0%,100% { opacity:1; transform:scale(1);   } 50% { opacity:0.45; transform:scale(0.85); } }
-
-/* ─── Hero free-guide link ─── */
-.hero-guide-link { font-size: 14px; color: var(--text-secondary); text-decoration: none; margin-top: -8px; animation: fadeInUp 0.6s ease 0.35s both; }
-.hero-guide-link strong { color: var(--text-primary); font-weight: 600; border-bottom: 1px solid currentColor; }
-.hero-guide-link:hover strong { color: #047857; }
-body.dark .hero-guide-link:hover strong { color: #34D399; }
-.cta-guide-link { display: inline-block; position: relative; margin-top: 24px; animation: none; }
-
-/* ─── Scroll Reveal ─── */
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s cubic-bezier(0.22,1,0.36,1), transform 0.6s cubic-bezier(0.22,1,0.36,1); }
-.reveal.visible { opacity: 1; transform: translateY(0); }
-
-/* ─── Reduced Motion ─── */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-  .reveal { opacity: 1; transform: none; transition: none; }
-  .testimonials-track { animation: none !important; }
   html { scroll-behavior: auto; }
-}
-
-/* ─── Mobile-specific overrides ─── */
-@media (max-width: 767px) {
-  /* 1. Smaller badge */
-  .hero-badge { font-size: 11px; padding: 5px 12px; gap: 6px; }
-  .hero-badge .pulse { width: 6px; height: 6px; }
-
-  /* 2. Bigger hero heading */
-  .hero h1 { font-size: 44px; }
-
-  /* 3. Smaller hero description */
-  .hero p { font-size: 14px; }
-
-  /* 4. Smaller social proof pill */
-  .social-proof-inner { padding: 8px 14px; gap: 10px; }
-  .avatars .avatar { width: 24px; height: 24px; font-size: 10px; margin-left: -6px; }
-  .social-proof-text { font-size: 11px; }
-
-  /* 5. Tighter section spacing */
-  .features, .how-it-works, .reviews, .coming-soon, .faq, .cta { padding: 32px 0; }
-
-  /* 6. Hide background particles */
-  #particles-canvas { display: none; }
-
-  /* 8. Hide coming soon icons */
-  .coming-soon-icon { display: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 </style>
-  <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T74WWHT7" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<canvas id="chart-canvas"></canvas>
-<div class="bg-glow"></div>
-<canvas id="particles-canvas"></canvas>
-<div class="mouse-glow" id="mouseGlow"></div>
-
-<!-- ─── Logo + theme toggle (fixed top-left) ─── -->
-<div class="site-top-left">
-  <a href="#" class="site-logo">
-    <img src="logo-white.png" alt="Flow Traders Collective">
-  </a>
-  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-    <div class="toggle-thumb">
-      <svg class="tog-moon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-      <svg class="tog-sun"  width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+<!-- ─── Header ─── -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="#top" class="logo"><img src="ftc-wordmark-white.png" alt="Flow Traders Collective" width="179" height="34"></a>
+    <nav class="main-nav d-only" aria-label="Main">
+      <a href="#reviews">Reviews</a>
+      <a href="#inside">What's inside</a>
+      <a href="#fit">How it fits your week</a>
+      <a href="#price">Price</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions d-only">
+      <button type="button" class="btn btn-outline" data-open-guide aria-controls="guidePopover" aria-expanded="false">Free guide</button>
+      <a href="#price" class="btn btn-ink">Join · €150/mo</a>
     </div>
-    <div class="toggle-idle">
-      <svg class="tog-sun-idle"  width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-      <svg class="tog-moon-idle" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-    </div>
-  </button>
-</div>
-
-<!-- ─── CTA (fixed top-right, desktop only) ─── -->
-<a href="https://www.launchpass.com/flow-traders-collective/discord-b" class="site-nav-cta flow-btn">
-  <svg class="flow-arr flow-arr-l" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-  <span class="flow-btn-text">Join Community</span>
-  <span class="flow-btn-blob"></span>
-  <svg class="flow-arr flow-arr-r" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-</a>
-
-<!-- ─── Tubelight Nav ─── -->
-<nav id="navbar">
-  <div class="tubelight-pill" id="tubelightPill">
-    <div class="tubelight-bg" id="tubelightBg"></div>
-
-    <a href="#hero" class="nav-item" data-section="hero">
-      <span class="nav-icon">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-      </span>
-      <span class="nav-label">Home</span>
-    </a>
-
-    <a href="#features" class="nav-item" data-section="features">
-      <span class="nav-icon">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-      </span>
-      <span class="nav-label">Features</span>
-    </a>
-
-    <a href="#how-it-works" class="nav-item" data-section="how-it-works">
-      <span class="nav-icon">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      </span>
-      <span class="nav-label">How It Works</span>
-    </a>
-
-    <a href="#reviews" class="nav-item" data-section="reviews">
-      <span class="nav-icon">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-      </span>
-      <span class="nav-label">Reviews</span>
-    </a>
-
-    <a href="#faq" class="nav-item" data-section="faq">
-      <span class="nav-icon">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r="0.5" fill="currentColor"/></svg>
-      </span>
-      <span class="nav-label">FAQ</span>
-    </a>
+    <a href="#faq" class="mobile-faq m-only">FAQ</a>
   </div>
-</nav>
+  <div class="wrap popover-anchor d-only">
+    <div class="guide-popover" id="guidePopover" role="dialog" aria-labelledby="guidePopoverTitle" hidden>
+      <div class="dialog-head">
+        <h2 id="guidePopoverTitle">Get the free strategy guide</h2>
+        <button type="button" class="dialog-close" data-close-guide aria-label="Close">×</button>
+      </div>
+      <p class="dialog-text">15-page PDF: the FTC strategy, the rules, a weekly routine and two trades broken down step by step.</p>
+      <form class="guide-form is-stacked" data-guide-form="popover" novalidate>
+        <label for="popover-email" class="sr-only">Email address</label>
+        <input id="popover-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+        <button type="submit" class="btn btn-green">Send me the guide</button>
+        <p class="form-error" role="alert">Please enter a valid email address.</p>
+        <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      </form>
+    </div>
+  </div>
+</header>
 
+<main>
 <!-- ─── Hero ─── -->
-<section class="hero" id="hero">
-  <div class="container">
-    <div class="hero-inner">
-      <div class="hero-badge"><span class="pulse"></span> Now accepting new members</div>
-      <h1>
-        <span class="hero-h1-static">Markets reward</span>
-        <span class="hero-h1-animated">
-          <span class="rotating-word active">confidence</span>
-          <span class="rotating-word">structure</span>
-          <span class="rotating-word">discipline</span>
-          <span class="rotating-word">consistency</span>
-          <span class="rotating-word">precision</span>
-        </span>
-      </h1>
-      <p>A small trading education community for people learning to day trade the major stock indices. Live calls, daily market preparation and recorded trade reviews, built around process and risk management.</p>
-      <div class="hero-buttons">
-        <a href="#features" class="btn-secondary flow-btn">
-          <svg class="flow-arr flow-arr-l" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          <span class="flow-btn-text">See what's inside</span>
-          <span class="flow-btn-blob"></span>
-          <svg class="flow-arr flow-arr-r" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-        <a href="https://www.launchpass.com/flow-traders-collective/discord-b" class="btn-dark flow-btn flow-btn-filled">
-          <svg class="flow-arr flow-arr-l" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          <span class="flow-btn-text">Join community</span>
-          <span class="flow-btn-blob"></span>
-          <svg class="flow-arr flow-arr-r" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </div>
-      <a href="/free-guide" class="hero-guide-link">Not ready to join? <strong>Get the free strategy guide</strong> →</a>
-      <div class="social-proof">
-        <div class="social-proof-inner">
-          <div class="avatars">
-            <div class="avatar avatar-1" aria-hidden="true">A</div>
-            <div class="avatar avatar-2" aria-hidden="true">N</div>
-            <div class="avatar avatar-3" aria-hidden="true">T</div>
-            <div class="avatar avatar-4" aria-hidden="true">M</div>
-          </div>
-          <div class="social-proof-text"><strong>A small, active community</strong> of learners</div>
-        </div>
-      </div>
+<section id="top" class="wrap hero">
+  <div class="hero-copy">
+    <div class="badge"><span class="d-only">Trading mentorship for people with full-time jobs</span><span class="m-only">For people with full-time jobs</span></div>
+    <h1>Learn to day trade the NASDAQ, S&amp;P&nbsp;500 &amp; DAX around your <span class="nowrap">9-to-5.</span></h1>
+    <p class="hero-lead d-only">One simple strategy built on 4-hour levels, so you're not glued to the charts at work. Daily market prep, two live calls a week and a small Discord community that keeps you consistent.</p>
+    <p class="hero-lead m-only">One simple strategy on 4-hour levels, so you're not glued to the charts at work.</p>
+    <div class="pills m-only">
+      <div class="pills-row"><span class="pill">15-min daily prep</span><span class="pill">Recordings same night</span></div>
+      <span class="pill">Live calls Tue &amp; Thu, 6pm UK</span>
+      <span class="pill">Questions answered same day</span>
     </div>
+    <form class="guide-form" data-guide-form="hero" novalidate>
+      <label for="hero-email" class="sr-only">Email address</label>
+      <input id="hero-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+      <button type="submit" class="btn btn-green">Send me the free strategy guide</button>
+      <p class="form-error" role="alert">Please enter a valid email address.</p>
+      <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    </form>
+    <p class="hero-note d-only">Free 15-page PDF: the FTC strategy, the rules and a weekly routine. Or <a href="#price">join the mentorship now →</a></p>
+    <p class="hero-note m-only">Free 15-page PDF<br><b>Under 20 members</b>, small on purpose</p>
+    <div class="hero-stats d-only">
+      <span><b>Under 20</b> members, small on purpose</span>
+      <span><b>2</b> live calls a week, recordings same night</span>
+      <span><b>Cancel</b> anytime</span>
+    </div>
+  </div>
+  <div class="week-card d-only">
+    <div class="label">Your week as a member</div>
+    <div class="week-row"><span><b>Daily market prep</b><small>NASDAQ · S&amp;P 500 · DAX, before work</small></span><span class="when">15 min / day</span></div>
+    <div class="week-row"><span><b>Live call on Zoom</b><small>Trade reviews and Q&amp;A, after work</small></span><span class="when">Tue 18:00 UK</span></div>
+    <div class="week-row"><span><b>Live call on Zoom</b><small>Trade reviews and Q&amp;A, after work</small></span><span class="when">Thu 18:00 UK</span></div>
+    <div class="week-row"><span><b>Missed a call?</b><small>Every call is recorded and posted the same night</small></span><span class="when">Watch anytime</span></div>
+    <div class="week-row"><span><b>Got a question?</b><small>Ask in the Discord and get a reply</small></span><span class="when">Same day</span></div>
   </div>
 </section>
 
-<!-- ─── Features ─── -->
-<section class="features" id="features">
-  <div class="container">
-    <div class="features-header reveal">
-      <span class="section-label">What You Get</span>
-      <h2 class="section-title">Everything You Need to<br><span class="section-title-accent">Trade With Confidence</span></h2>
-      <p class="section-desc">A structured approach to learning, preparation and review.</p>
+<!-- ─── Pain points ─── -->
+<section class="dark pain" aria-labelledby="painTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2" id="painTitle">Trading with a full-time job feels impossible. Sound familiar?</h2>
+      <p class="d-only">These are the problems we hear most from people who work 9-to-5, and what we do about each one.</p>
+      <p class="swipe-hint m-only" aria-hidden="true">Swipe →</p>
     </div>
-
-    <div class="features-bento">
-
-      <!-- Row 1: Live Calls + Daily Market Prep (large) -->
-      <div class="bento-top">
-
-        <!-- Live Weekly Calls — schedule card -->
-        <div class="bento-card reveal">
-          <div class="bento-vis" style="align-items:center; padding:20px;" aria-hidden="true">
-            <div class="bv-brief">
-              <div class="bv-brief-head">
-                <span class="bv-brief-title">Weekly Schedule</span>
-                <span class="bv-zoom-badge">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><polygon points="23 7 16 12 23 17 23 7" fill="#2D8CFF"/><rect x="1" y="5" width="15" height="14" rx="2" fill="#2D8CFF"/></svg>
-                  Zoom
-                </span>
-              </div>
-              <div class="bv-brief-row">
-                <span class="bv-ticker">Wednesday</span>
-                <span class="bv-bias bull">Live</span>
-                <span class="bv-level">9:00 PM</span>
-              </div>
-              <div class="bv-brief-row">
-                <span class="bv-ticker">Sunday</span>
-                <span class="bv-bias bull">Live</span>
-                <span class="bv-level">10:00 AM</span>
-              </div>
-              <div class="bv-brief-row">
-                <span class="bv-ticker">Recordings</span>
-                <span class="bv-bias neut">Uploaded</span>
-                <span class="bv-level">Always</span>
-              </div>
-            </div>
-          </div>
-          <div class="bento-body">
-            <h3>Live Weekly Calls</h3>
-            <p>Twice a week on Zoom. We review the week's trades, winners and losers, walk through the reasoning and answer your questions. Every call is recorded.</p>
-            <span class="feature-tag">2x per week</span>
-          </div>
-        </div>
-
-        <!-- Daily Market Prep -->
-        <div class="bento-card reveal">
-          <div class="bento-vis" style="align-items:center; padding:20px;" aria-hidden="true">
-            <div class="bv-brief">
-              <div class="bv-brief-head">
-                <span class="bv-brief-title">Daily Prep</span>
-                <span class="bv-brief-date" style="color:#2D8CFF; background:rgba(45,140,255,0.08); border:1px solid rgba(45,140,255,0.15);">Every morning</span>
-              </div>
-              <div class="bv-brief-row bv-prep-row"><span class="bv-prep-num">1</span><span class="bv-ticker">Structure</span></div>
-              <div class="bv-brief-row bv-prep-row"><span class="bv-prep-num">2</span><span class="bv-ticker">Areas of interest</span></div>
-              <div class="bv-brief-row bv-prep-row"><span class="bv-prep-num">3</span><span class="bv-ticker">Scenarios</span></div>
-              <div class="bv-brief-row bv-prep-row"><span class="bv-prep-num">4</span><span class="bv-ticker">What would change the view</span></div>
-            </div>
-          </div>
-          <div class="bento-body">
-            <h3>Daily Market Prep</h3>
-            <p>Each morning George walks through how he reads the Nasdaq 100, S&amp;P 500 and DAX: market structure, the areas he is watching and why. It is a worked example of a preparation routine for you to learn from, not a trade call.</p>
-            <span class="feature-tag blue">Every trading day</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Row 2: Trade Reviews + Strategy Education -->
-      <div class="bento-pair">
-
-        <!-- Trade Reviews — review checklist card -->
-        <div class="bento-card reveal">
-          <div class="bento-vis" style="align-items:center; padding:20px 14px;" aria-hidden="true">
-            <div class="bv-trade-card">
-              <div class="bv-trade-head">
-                <span class="bv-trade-inst">Trade Review</span>
-                <span class="bv-trade-dir rec">RECORDED</span>
-              </div>
-              <div class="bv-review-list">
-                <div class="bv-review-item"><span class="bv-review-check">✓</span>Market structure</div>
-                <div class="bv-review-item"><span class="bv-review-check">✓</span>Entry criteria</div>
-                <div class="bv-review-item"><span class="bv-review-check">✓</span>Risk management</div>
-                <div class="bv-review-item"><span class="bv-review-check">✓</span>Trade management</div>
-              </div>
-            </div>
-          </div>
-          <div class="bento-body">
-            <h3>Trade Reviews</h3>
-            <p>Recorded walkthroughs of real trades, including the losing ones. Each review covers the same checklist: market structure, entry criteria, risk management and trade management.</p>
-            <span class="feature-tag cyan">Recorded &amp; uploaded</span>
-          </div>
-        </div>
-
-        <!-- Strategy Education -->
-        <div class="bento-card reveal">
-          <div class="bento-vis" style="align-items:flex-start; padding:20px;" aria-hidden="true">
-            <div class="bv-modules">
-              <div class="bv-mod done"><span class="bv-mod-icon">✓</span>Market Structure</div>
-              <div class="bv-mod done"><span class="bv-mod-icon">✓</span>Entry Criteria</div>
-              <div class="bv-mod active"><span class="bv-mod-icon">→</span>Risk Management</div>
-              <div class="bv-mod locked"><span class="bv-mod-icon">○</span>Trade Management</div>
-            </div>
-          </div>
-          <div class="bento-body">
-            <h3>Strategy Education</h3>
-            <p>A foundation video library covering market structure, entry criteria, risk management and trade management. Learn at your own pace.</p>
-            <span class="feature-tag">Foundation videos</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Row 3: Community + Quarterly Review -->
-      <div class="bento-pair">
-
-        <!-- Community & Support — brief-style card -->
-        <div class="bento-card reveal">
-          <div class="bento-vis" style="align-items:center; padding:20px;" aria-hidden="true">
-            <div class="bv-brief">
-              <div class="bv-brief-head">
-                <span class="bv-brief-title">Community</span>
-                <span class="bv-brief-date">Today</span>
-              </div>
-              <div class="bv-brief-row">
-                <span class="bv-ticker">Analysis</span>
-                <span class="bv-bias bull">Discussed</span>
-                <span class="bv-level">Daily</span>
-              </div>
-              <div class="bv-brief-row">
-                <span class="bv-ticker">Q&amp;A</span>
-                <span class="bv-bias bull">Open</span>
-                <span class="bv-level">Always</span>
-              </div>
-              <div class="bv-brief-row">
-                <span class="bv-ticker">Accountability</span>
-                <span class="bv-bias neut">Check-ins</span>
-                <span class="bv-level">Regular</span>
-              </div>
-            </div>
-          </div>
-          <div class="bento-body">
-            <h3>Community &amp; Support</h3>
-            <p>Members discuss their analysis daily · Q&amp;A always open · Accountability check-ins</p>
-            <span class="feature-tag purple">Always active</span>
-          </div>
-        </div>
-
-        <!-- Free 1-1 Quarterly Review — better calendar -->
-        <div class="bento-card reveal" style="border-color: rgba(245,183,50,0.22); background: linear-gradient(135deg, rgba(245,183,50,0.05) 0%, var(--bg-card) 60%);">
-          <div class="bento-vis" style="align-items:center; padding:20px; justify-content:center; background: rgba(245,183,50,0.04); border-bottom-color: rgba(245,183,50,0.15);" aria-hidden="true">
-            <div class="bv-calendar-v2">
-              <div class="bv-cal-v2-nav">
-                <span class="bv-cal-v2-btn">‹</span>
-                <span class="bv-cal-v2-month">April 2026</span>
-                <span class="bv-cal-v2-btn">›</span>
-              </div>
-              <div class="bv-cal-v2-wdays">
-                <span class="bv-cal-v2-wday">M</span><span class="bv-cal-v2-wday">T</span><span class="bv-cal-v2-wday">W</span><span class="bv-cal-v2-wday">T</span><span class="bv-cal-v2-wday">F</span><span class="bv-cal-v2-wday">S</span><span class="bv-cal-v2-wday">S</span>
-              </div>
-              <div class="bv-cal-v2-dates">
-                <span class="bv-cal-v2-date dim">30</span><span class="bv-cal-v2-date dim">31</span><span class="bv-cal-v2-date">1</span><span class="bv-cal-v2-date">2</span><span class="bv-cal-v2-date">3</span><span class="bv-cal-v2-date">4</span><span class="bv-cal-v2-date">5</span>
-                <span class="bv-cal-v2-date">6</span><span class="bv-cal-v2-date">7</span><span class="bv-cal-v2-date">8</span><span class="bv-cal-v2-date sel">9</span><span class="bv-cal-v2-date">10</span><span class="bv-cal-v2-date">11</span><span class="bv-cal-v2-date">12</span>
-                <span class="bv-cal-v2-date">13</span><span class="bv-cal-v2-date">14</span><span class="bv-cal-v2-date">15</span><span class="bv-cal-v2-date">16</span><span class="bv-cal-v2-date">17</span><span class="bv-cal-v2-date">18</span><span class="bv-cal-v2-date">19</span>
-              </div>
-              <div class="bv-cal-v2-event">
-                <span class="bv-cal-v2-event-dot"></span>1-on-1 Review · Apr 9
-              </div>
-            </div>
-          </div>
-          <div class="bento-body">
-            <h3>Free 1-1 Quarterly Review</h3>
-            <p>A one-to-one review of your process and journal with George. Earned through active participation.</p>
-            <span class="feature-tag gold" style="white-space: nowrap;">Worth €200+ · Must be earned</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ─── How It Works ─── -->
-<section class="how-it-works" id="how-it-works">
-  <div class="container">
-    <div class="how-it-works-header reveal">
-      <span class="section-label">How It Works</span>
-      <h2 class="section-title">Your Path to a<br><span class="section-title-accent">Structured Routine</span></h2>
-      <p class="section-desc">A clear structure for learning, practising and reviewing.</p>
-    </div>
-
-    <div class="steps">
-      <div class="step reveal">
-        <div class="step-num">01</div>
-        <div class="step-content">
-          <h3>Learn the Strategy</h3>
-          <p>Start with the video library: market structure, entries and risk management for the major stock indices.</p>
-        </div>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">02</div>
-        <div class="step-content">
-          <h3>Study the Daily Prep</h3>
-          <p>See how a trading day is prepared, and compare it with your own analysis.</p>
-        </div>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">03</div>
-        <div class="step-content">
-          <h3>Watch the Reviews</h3>
-          <p>Learn from real trades, good and bad, and the reasoning behind each decision.</p>
-        </div>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">04</div>
-        <div class="step-content">
-          <h3>Join the Live Calls</h3>
-          <p>Ask questions and get feedback on your own trades.</p>
-        </div>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">05</div>
-        <div class="step-content">
-          <h3>Build Your Routine</h3>
-          <p>Apply what you have learned at your own pace, journal your trades and bring them to the calls.</p>
-        </div>
-      </div>
+    <div class="card-grid pain-grid swipe" tabindex="0" role="region" aria-label="Common problems and how we address them">
+      <div class="pain-card"><h3>"I'm checking charts on my phone at work."</h3><p>The strategy is built on 4-hour levels on three indices. You plan before work and know exactly when to look.</p></div>
+      <div class="pain-card"><h3>"I keep switching strategies."</h3><p>One set of rules, one checklist, every day. Less on the chart, so there's less to second-guess.</p></div>
+      <div class="pain-card"><h3>"One bad trade and I give it all back."</h3><p>Risk rules come first. We review losing trades on the calls too, so you learn to stop before revenge trading.</p></div>
+      <div class="pain-card"><h3>"My last mentor never answered my questions."</h3><p>The group is kept small on purpose, so everyone gets attention and every question gets answered.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ─── Reviews ─── -->
-<section class="reviews" id="reviews">
-  <div class="container">
-    <div class="reviews-header reveal">
-      <span class="section-label">Reviews</span>
-      <h2 class="section-title"><span class="section-title-accent">What Members Say</span></h2>
-      <p class="section-desc">Reviews reflect individual members' experiences. Results are not typical and are not guaranteed. Trading involves risk of loss.</p>
+<section id="reviews" class="reviews" aria-labelledby="reviewsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="h2" id="reviewsTitle">From members who also work full time.</h2>
+      <p class="disclaimer">Individual experiences. Results are not typical and not guaranteed. Trading involves risk of loss.</p>
+      <a href="https://www.trustpilot.com/review/flowtraderscollective.com" class="tp-link m-only" target="_blank" rel="noopener">Read all our reviews on Trustpilot →</a>
+      <p class="swipe-hint m-only" aria-hidden="true">Swipe →</p>
     </div>
-    <div class="testimonials-wrap">
-
-      <!-- Column 1: Alex · Thomas -->
-      <div class="testimonials-col col-1">
-        <div class="testimonials-track" style="--dur:30s">
-          <!-- set 1 -->
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Been a member of Georges community for a month now and have already seen big improvements in my trading. I've had good knowledge of the concepts used for a long while but would always make it more difficult than it needed to be. Being under Georges guidance has made me realise less is more and keeping things simple allows me trade while on job sites removing that chart anxiety of too many unnecessary confluences. The Daily outlooks and weekly live calls on the 3 assets traded give constant clarity on how we should be approaching the markets and allow us to compare to our own analysis to make sure we're on track and again keeping things simple! We're a relatively small community right now which makes everything all that better without the noise of irrelevant conversations throughout the channels. A great group we currently have and are all on the exact same path for success pushing one another and being supportive as it should be. I will not be going anywhere fast as I feel right at home here building relationships with an incredible group.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar amber">A</div>
-              <div><div class="review-name">Alex</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Great ecosystem. Very solid place. This is where you want to be if you want a simple yet very effective strategy with constant market updates and calls to stay accountable and sharp.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar cyan">T</div>
-              <div><div class="review-name">Thomas</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Been a member of Georges community for a month now and have already seen big improvements in my trading. I've had good knowledge of the concepts used for a long while but would always make it more difficult than it needed to be. Being under Georges guidance has made me realise less is more and keeping things simple allows me trade while on job sites removing that chart anxiety of too many unnecessary confluences. The Daily outlooks and weekly live calls on the 3 assets traded give constant clarity on how we should be approaching the markets and allow us to compare to our own analysis to make sure we're on track and again keeping things simple! We're a relatively small community right now which makes everything all that better without the noise of irrelevant conversations throughout the channels. A great group we currently have and are all on the exact same path for success pushing one another and being supportive as it should be. I will not be going anywhere fast as I feel right at home here building relationships with an incredible group.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar amber">A</div>
-              <div><div class="review-name">Alex</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Great ecosystem. Very solid place. This is where you want to be if you want a simple yet very effective strategy with constant market updates and calls to stay accountable and sharp.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar cyan">T</div>
-              <div><div class="review-name">Thomas</div></div>
-            </div>
-          </div>
-          <!-- set 2 (duplicate for seamless loop) -->
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Been a member of Georges community for a month now and have already seen big improvements in my trading. I've had good knowledge of the concepts used for a long while but would always make it more difficult than it needed to be. Being under Georges guidance has made me realise less is more and keeping things simple allows me trade while on job sites removing that chart anxiety of too many unnecessary confluences. The Daily outlooks and weekly live calls on the 3 assets traded give constant clarity on how we should be approaching the markets and allow us to compare to our own analysis to make sure we're on track and again keeping things simple! We're a relatively small community right now which makes everything all that better without the noise of irrelevant conversations throughout the channels. A great group we currently have and are all on the exact same path for success pushing one another and being supportive as it should be. I will not be going anywhere fast as I feel right at home here building relationships with an incredible group.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar amber">A</div>
-              <div><div class="review-name">Alex</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Great ecosystem. Very solid place. This is where you want to be if you want a simple yet very effective strategy with constant market updates and calls to stay accountable and sharp.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar cyan">T</div>
-              <div><div class="review-name">Thomas</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Been a member of Georges community for a month now and have already seen big improvements in my trading. I've had good knowledge of the concepts used for a long while but would always make it more difficult than it needed to be. Being under Georges guidance has made me realise less is more and keeping things simple allows me trade while on job sites removing that chart anxiety of too many unnecessary confluences. The Daily outlooks and weekly live calls on the 3 assets traded give constant clarity on how we should be approaching the markets and allow us to compare to our own analysis to make sure we're on track and again keeping things simple! We're a relatively small community right now which makes everything all that better without the noise of irrelevant conversations throughout the channels. A great group we currently have and are all on the exact same path for success pushing one another and being supportive as it should be. I will not be going anywhere fast as I feel right at home here building relationships with an incredible group.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar amber">A</div>
-              <div><div class="review-name">Alex</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Great ecosystem. Very solid place. This is where you want to be if you want a simple yet very effective strategy with constant market updates and calls to stay accountable and sharp.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar cyan">T</div>
-              <div><div class="review-name">Thomas</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Column 2 (tablet+): Jovan · Noah · Brad -->
-      <div class="testimonials-col col-2">
-        <div class="testimonials-track" style="--dur:26s">
-          <!-- set 1 -->
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">If you're looking for the right direction, structure and day to day path in trading, then this community can offer you that. It is not a signal group, but rather a group to help you elevate yourself and your trading towards the goal of consistency. You will learn how less is more, and how you can combine everyday life with trading. Highly recommend it if you have been struggling with trading, it's worth your money and most importantly your time.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar teal">J</div>
-              <div><div class="review-name">Jovan</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">After trying several communities, I'm convinced this will be the last one. We're a small group with the same goal, becoming successful in trading. The community is great and everyone helps each other move forward. George, the founder, plays a big role in this by providing daily market updates, hosting multiple live calls each week, and offering direct support whenever you need it. It's exactly the kind of environment you need to take your trading to the next level!</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar orange">N</div>
-              <div><div class="review-name">Noah</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Supportive group with a lot of knowledge. The team listens to feedback and provides solutions to improve your trading whether its education, psychology or execution.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar lime">B</div>
-              <div><div class="review-name">Brad</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">If you're looking for the right direction, structure and day to day path in trading, then this community can offer you that. It is not a signal group, but rather a group to help you elevate yourself and your trading towards the goal of consistency. You will learn how less is more, and how you can combine everyday life with trading. Highly recommend it if you have been struggling with trading, it's worth your money and most importantly your time.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar teal">J</div>
-              <div><div class="review-name">Jovan</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">After trying several communities, I'm convinced this will be the last one. We're a small group with the same goal, becoming successful in trading. The community is great and everyone helps each other move forward. George, the founder, plays a big role in this by providing daily market updates, hosting multiple live calls each week, and offering direct support whenever you need it. It's exactly the kind of environment you need to take your trading to the next level!</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar orange">N</div>
-              <div><div class="review-name">Noah</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Supportive group with a lot of knowledge. The team listens to feedback and provides solutions to improve your trading whether its education, psychology or execution.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar lime">B</div>
-              <div><div class="review-name">Brad</div></div>
-            </div>
-          </div>
-          <!-- set 2 (duplicate for seamless loop) -->
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">If you're looking for the right direction, structure and day to day path in trading, then this community can offer you that. It is not a signal group, but rather a group to help you elevate yourself and your trading towards the goal of consistency. You will learn how less is more, and how you can combine everyday life with trading. Highly recommend it if you have been struggling with trading, it's worth your money and most importantly your time.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar teal">J</div>
-              <div><div class="review-name">Jovan</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">After trying several communities, I'm convinced this will be the last one. We're a small group with the same goal, becoming successful in trading. The community is great and everyone helps each other move forward. George, the founder, plays a big role in this by providing daily market updates, hosting multiple live calls each week, and offering direct support whenever you need it. It's exactly the kind of environment you need to take your trading to the next level!</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar orange">N</div>
-              <div><div class="review-name">Noah</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Supportive group with a lot of knowledge. The team listens to feedback and provides solutions to improve your trading whether its education, psychology or execution.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar lime">B</div>
-              <div><div class="review-name">Brad</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">If you're looking for the right direction, structure and day to day path in trading, then this community can offer you that. It is not a signal group, but rather a group to help you elevate yourself and your trading towards the goal of consistency. You will learn how less is more, and how you can combine everyday life with trading. Highly recommend it if you have been struggling with trading, it's worth your money and most importantly your time.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar teal">J</div>
-              <div><div class="review-name">Jovan</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">After trying several communities, I'm convinced this will be the last one. We're a small group with the same goal, becoming successful in trading. The community is great and everyone helps each other move forward. George, the founder, plays a big role in this by providing daily market updates, hosting multiple live calls each week, and offering direct support whenever you need it. It's exactly the kind of environment you need to take your trading to the next level!</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar orange">N</div>
-              <div><div class="review-name">Noah</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Supportive group with a lot of knowledge. The team listens to feedback and provides solutions to improve your trading whether its education, psychology or execution.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar lime">B</div>
-              <div><div class="review-name">Brad</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Column 3 (desktop): Nicolai · Minesh -->
-      <div class="testimonials-col col-3">
-        <div class="testimonials-track" style="--dur:28s">
-          <!-- set 1 -->
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Have been a part of this community for around 2 months now, and it has changed my way of reading the markets. Struggled with understanding the higher timeframe but now I really start to grasp it and convert it into profitable trades. All due to George's teachings! The strategy allows me to work a full time job at the same time which I appreciate a lot. The community also contains nice learning materials and weekly live calls with trade recaps. Definitely recommend it.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar purple">Ni</div>
-              <div><div class="review-name">Nicolai</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Excellent community of like minded people. George explains things with clear simplicity. Two live webinars per week without fail. Has really helped me develop as a trader and made me understand the strategy with clear rules. Highly recommend.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar indigo">Mi</div>
-              <div><div class="review-name">Minesh</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Have been a part of this community for around 2 months now, and it has changed my way of reading the markets. Struggled with understanding the higher timeframe but now I really start to grasp it and convert it into profitable trades. All due to George's teachings! The strategy allows me to work a full time job at the same time which I appreciate a lot. The community also contains nice learning materials and weekly live calls with trade recaps. Definitely recommend it.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar purple">Ni</div>
-              <div><div class="review-name">Nicolai</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Excellent community of like minded people. George explains things with clear simplicity. Two live webinars per week without fail. Has really helped me develop as a trader and made me understand the strategy with clear rules. Highly recommend.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar indigo">Mi</div>
-              <div><div class="review-name">Minesh</div></div>
-            </div>
-          </div>
-          <!-- set 2 (duplicate for seamless loop) -->
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Have been a part of this community for around 2 months now, and it has changed my way of reading the markets. Struggled with understanding the higher timeframe but now I really start to grasp it and convert it into profitable trades. All due to George's teachings! The strategy allows me to work a full time job at the same time which I appreciate a lot. The community also contains nice learning materials and weekly live calls with trade recaps. Definitely recommend it.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar purple">Ni</div>
-              <div><div class="review-name">Nicolai</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Excellent community of like minded people. George explains things with clear simplicity. Two live webinars per week without fail. Has really helped me develop as a trader and made me understand the strategy with clear rules. Highly recommend.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar indigo">Mi</div>
-              <div><div class="review-name">Minesh</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Have been a part of this community for around 2 months now, and it has changed my way of reading the markets. Struggled with understanding the higher timeframe but now I really start to grasp it and convert it into profitable trades. All due to George's teachings! The strategy allows me to work a full time job at the same time which I appreciate a lot. The community also contains nice learning materials and weekly live calls with trade recaps. Definitely recommend it.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar purple">Ni</div>
-              <div><div class="review-name">Nicolai</div></div>
-            </div>
-          </div>
-          <div class="review-card">
-            <div class="review-stars" aria-label="5 stars">★★★★★</div>
-            <div class="review-text">Excellent community of like minded people. George explains things with clear simplicity. Two live webinars per week without fail. Has really helped me develop as a trader and made me understand the strategy with clear rules. Highly recommend.</div>
-            <div class="review-header" style="margin-top:16px;margin-bottom:0;padding-top:14px;border-top:1px solid var(--border);">
-              <div class="review-avatar indigo">Mi</div>
-              <div><div class="review-name">Minesh</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
+    <a href="https://www.trustpilot.com/review/flowtraderscollective.com" class="tp-link d-only" target="_blank" rel="noopener">Read all our reviews on Trustpilot →</a>
+    <div class="card-grid review-grid swipe" tabindex="0" role="region" aria-label="Member reviews">
+      <figure class="review"><blockquote>"The strategy allows me to work a full time job at the same time, which I appreciate a lot."</blockquote><figcaption><b>Nicolai</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>"Keeping things simple allows me to trade while on job sites, removing that chart anxiety of too many unnecessary confluences."</blockquote><figcaption><b>Alex</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>"It is not a signal group. You will learn how less is more, and how you can combine everyday life with trading."</blockquote><figcaption><b>Jovan</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>"After trying several communities, I'm convinced this will be the last one."</blockquote><figcaption><b>Noah</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>"Two live webinars per week without fail. George explains things with clear simplicity."</blockquote><figcaption><b>Minesh</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>"A simple yet very effective strategy, with constant market updates and calls to stay accountable and sharp."</blockquote><figcaption><b>Thomas</b> · Trustpilot review</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ─── Coming Soon ─── -->
-<section class="coming-soon">
-  <div class="container">
-    <div class="coming-soon-header reveal">
-      <span class="section-label">Coming Soon</span>
-      <h2 class="section-title">What's next for<br><span class="section-title-accent">The Collective</span></h2>
+<!-- ─── What's inside ─── -->
+<section id="inside" class="sand inside" aria-labelledby="insideTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What's inside the mentorship</div>
+      <h2 class="h2" id="insideTitle">A trading course, a mentor and a community, in one Discord.</h2>
     </div>
-    <div class="coming-soon-grid">
-      <div class="coming-soon-card reveal">
-        <div class="coming-soon-icon" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        </div>
-        <h3>In-Person Meetups</h3>
-        <p>Connect with fellow traders face to face. Real conversations, real connections — taking the community beyond the screen.</p>
-        <span class="coming-soon-badge">Coming soon</span>
-      </div>
-      <div class="coming-soon-card reveal">
-        <div class="coming-soon-icon" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></svg>
-        </div>
-        <h3>Trading Competitions</h3>
-        <p>Put your skills to the test against other members and push yourself to the next level.</p>
-        <span class="coming-soon-badge">Coming soon</span>
-      </div>
+    <div class="card-grid inside-grid">
+      <div class="inside-item"><b>Strategy video course</b><span class="d-only">Market structure, entry criteria, risk and trade management, from the foundations. Learn at your own pace.</span><span class="m-only">From the foundations, at your own pace.</span></div>
+      <div class="inside-item"><b>Daily market prep</b><span class="d-only">How George reads the Nasdaq 100, S&amp;P 500 and DAX each morning. A worked example, not a trade call.</span><span class="m-only">How George reads the Nasdaq 100, S&amp;P 500 and DAX each morning.</span></div>
+      <div class="inside-item"><b>Two live calls a week</b><span class="d-only">Tuesday and Thursday at 6pm UK time on Zoom. Winners and losers reviewed, questions answered. Recordings posted the same night.</span><span class="m-only">Tue &amp; Thu, 6pm UK on Zoom. Recordings the same night.</span></div>
+      <div class="inside-item"><b>Recorded trade reviews</b><span>Real trades broken down using top-down analysis.</span></div>
+      <div class="inside-item"><b>Accountability community</b><span class="d-only">Daily analysis discussion, open Q&amp;A and regular check-ins with traders on the same path.</span><span class="m-only">Daily discussion, open Q&amp;A and regular check-ins.</span></div>
+      <div class="inside-item"><b>Quarterly 1-to-1 review</b><span class="d-only">A one-to-one review of your journal with George, earned through active participation.</span><span class="m-only">Your journal reviewed with George, earned through participation.</span></div>
     </div>
+  </div>
+</section>
+
+<!-- ─── How it fits your week ─── -->
+<section id="fit" class="fit" aria-labelledby="fitTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">How it fits your week</div>
+      <h2 class="h2" id="fitTitle">A routine that works around your job<span class="d-only">, not instead of it</span>.</h2>
+    </div>
+    <ol class="card-grid fit-list">
+      <li class="fit-step"><span class="num">01</span><span class="body"><b>Before work</b><span class="desc">Read George's annotated market outlook: what he expects price to do and where the opportunities might be.</span></span></li>
+      <li class="fit-step"><span class="num">02</span><span class="body"><b>During the day</b><span class="desc">Focus on your job. Your plan, levels and alerts are set<span class="d-only">, so there's no need to stare at charts</span>.</span></span></li>
+      <li class="fit-step"><span class="num">03</span><span class="body"><b>Your trading window</b><span class="desc">Follow the checklist: structure, entry, risk, management. Journal every trade.</span></span></li>
+      <li class="fit-step"><span class="num">04</span><span class="body"><b>Tuesday &amp; Thursday, 6pm UK</b><span class="desc">Bring your trades to the live calls<span class="d-only"> and get feedback</span>. Can't make it? The recording is up the same night.</span></span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ─── Price ─── -->
+<section id="price" class="sand" aria-labelledby="priceTitle">
+  <div class="wrap price">
+  <div class="price-copy">
+    <div class="eyebrow">One plan, everything included</div>
+    <h2 class="h2" id="priceTitle">Less than a single bad trade a month.</h2>
+    <p class="d-only">No upsells, no signal tiers. Your price is locked in for as long as you stay, and you can cancel anytime.</p>
+  </div>
+  <div class="dark price-card">
+    <div class="price-amount"><span class="num">€150</span><span class="per">/ month</span></div>
+    <ul class="price-list">
+      <li>✓ Strategy video course</li>
+      <li>✓ Daily prep on NASDAQ, S&amp;P 500 &amp; DAX</li>
+      <li>✓ 2 live Zoom calls a week (Tue &amp; Thu, 6pm UK)</li>
+      <li>✓ Recorded trade reviews</li>
+      <li>✓ Private Discord community</li>
+      <li>✓ Quarterly 1-to-1 review (earned)</li>
+    </ul>
+    <a href="https://www.launchpass.com/flow-traders-collective/discord-b" class="btn btn-cream">Join Flow Traders Collective</a>
+    <span class="price-small">Secure checkout via LaunchPass &amp; Stripe · Cancel anytime · Price locked in</span>
+  </div>
+  </div>
+</section>
+
+<!-- ─── Free-guide band ─── -->
+<section class="band" aria-labelledby="bandTitle">
+  <div class="wrap">
+    <div class="band-copy">
+      <h2 id="bandTitle">Not ready to join? Start with the free guide.</h2>
+      <p><span class="d-only">The Basics of the FTC Strategy: 15</span><span class="m-only">15</span> pages on 4-hour liquidity sweeps, the rules, a weekly routine and two trades broken down step by step.</p>
+    </div>
+    <form class="guide-form" data-guide-form="band" novalidate>
+      <label for="band-email" class="sr-only">Email address</label>
+      <input id="band-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+      <button type="submit" class="btn btn-ink">Send me the guide</button>
+      <p class="form-error" role="alert">Please enter a valid email address.</p>
+      <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    </form>
   </div>
 </section>
 
 <!-- ─── FAQ ─── -->
-<section class="faq" id="faq">
-  <div class="container">
-    <div class="faq-header reveal">
-      <span class="section-label">FAQ</span>
-      <h2 class="section-title">Frequently Asked<br><span class="section-title-accent">Questions</span></h2>
-    </div>
+<section id="faq" class="wrap faq" aria-labelledby="faqTitle">
+  <h2 class="h2" id="faqTitle">Questions</h2>
+  <div class="faq-list">
+    <details><summary>How much time do I need?<span class="plus" aria-hidden="true">+</span></summary><p>About 15 minutes each morning for the prep, plus your trading window. The two calls are Tuesday and Thursday at 6pm UK time, and the recordings go up the same night if you can't make it.</p></details>
+    <details><summary>I'm a complete beginner. Is that OK?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. The video course starts from the foundations and the calls are open to questions at any level. Expect it to take time and practice.</p></details>
+    <details><summary>Is this a signal group?<span class="plus" aria-hidden="true">+</span></summary><p>No. We don't tell you what or when to trade. Everything is educational and every decision is yours.</p></details>
+    <details><summary>Will this help me pass a prop firm challenge?<span class="plus" aria-hidden="true">+</span></summary><p>Several members are working toward one. The risk rules and daily discipline we teach are what evaluations test. We're not affiliated with any prop firm, and we can't promise you'll pass.</p></details>
+    <details><summary>What markets do you cover?<span class="plus" aria-hidden="true">+</span></summary><p>Nasdaq 100, S&amp;P 500 and DAX. We don't recommend any broker, product or account type.</p></details>
+    <details><summary>Can I cancel?<span class="plus" aria-hidden="true">+</span></summary><p>Anytime, from LaunchPass. You keep access until the end of the month you've paid for.</p></details>
+    <details><summary>Is trading risky?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. Most retail traders lose money and you can lose all the capital you trade with. Never trade money you can't afford to lose.</p></details>
+  </div>
+</section>
+</main>
 
-    <div class="faq-list">
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>What markets do you cover?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">Three major stock indices: Nasdaq 100, S&amp;P 500 and DAX. We teach how to analyse these markets. We do not recommend any broker, product or account type.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>Is this a signal group?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">No. We do not tell you what or when to trade. Everything we share is educational, and every trading decision is your own.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>Is it suitable for beginners?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">Yes. The video library starts from the foundations, and the calls are open to questions at any level. Expect it to take time and practice.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>What is in the Daily Market Prep?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">A walkthrough of market structure and the areas George is watching on each index, with his reasoning. It shows a preparation process and is not advice to trade.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>Will this help me pass a prop firm challenge?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">Some members are working towards prop firm evaluations, and what we teach about risk and discipline is relevant to that. We are not affiliated with any prop firm, and we cannot promise you will pass.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>How much does it cost?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">Membership is €150 per month. You sign up through LaunchPass, and payments are processed by Stripe. You can cancel at any time.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>How big is the community?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">We keep it small so everyone gets attention. Your price is locked in when you join, so future increases will not affect you.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="toggleFAQ(this)">
-          <span>Is trading risky?</span>
-          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="faq-answer">
-          <div class="faq-answer-inner">Yes. Most retail traders lose money, and you can lose all of the capital you trade with. Never trade money you cannot afford to lose.</div>
-        </div>
+<!-- ─── Final call to action + footer ─── -->
+<section class="dark final" aria-labelledby="finalTitle">
+  <div class="wrap">
+    <div class="final-cta">
+      <h2 id="finalTitle">Keep your job. Build the trading routine alongside it.</h2>
+      <div class="final-actions d-only">
+        <a href="#price" class="btn btn-cream">Join · €150/month</a>
+        <button type="button" class="btn btn-ghost-dark" data-open-guide aria-controls="guidePopover" aria-expanded="false">Get the free guide</button>
       </div>
     </div>
+    <footer class="site-footer">
+      <p><b>Risk warning:</b> Trading carries a high risk of loss and is not suitable for everyone. Leveraged products can result in losses that exceed your expectations, and most retail traders lose money. Past performance does not indicate future results.</p>
+      <p><b>Education only:</b> no investment advice, signals or brokerage services. Not affiliated with any broker or prop firm. Operated by Toskov Capital EOOD, EIK 208361702, Sofia, Bulgaria.</p>
+      <div class="footer-links">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/risk-disclosure">Risk disclosure</a>
+        <a href="/privacy#cookies" onclick="if (window.Cookiebot &amp;&amp; window.Cookiebot.renew) { window.Cookiebot.renew(); return false; }">Cookie settings</a>
+        <a href="mailto:toskovcapital@gmail.com">Contact</a>
+        <span>© 2026 Flow Traders Collective</span>
+      </div>
+    </footer>
   </div>
 </section>
 
-<!-- ─── CTA ─── -->
-<section class="cta" id="join">
-  <div class="container">
-    <div class="cta-card reveal">
-      <h2>Ready to build a<br><span class="section-title-accent">structured trading routine?</span></h2>
-      <div class="cta-actions">
-      <a href="https://www.launchpass.com/flow-traders-collective/discord-b" class="btn-primary flow-btn">
-        <svg class="flow-arr flow-arr-l" viewBox="0 0 24 24" width="15" height="15"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        <span class="flow-btn-text">Join the Discord</span>
-        <span class="flow-btn-blob"></span>
-        <svg class="flow-arr flow-arr-r" viewBox="0 0 24 24" width="15" height="15"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
-      <a href="mailto:toskovcapital@gmail.com" class="cta-contact">Contact</a>
-      </div>
-      <a href="/free-guide" class="hero-guide-link cta-guide-link">Not ready to join? <strong>Get the free strategy guide</strong> →</a>
+<!-- ─── Mobile bottom bar + guide sheet ─── -->
+<div class="bottom-bar m-only" id="bottomBar">
+  <div class="sheet" id="guideSheet" role="dialog" aria-labelledby="guideSheetTitle" hidden>
+    <div class="grip" aria-hidden="true"></div>
+    <div class="dialog-head">
+      <h2 id="guideSheetTitle">Get the free strategy guide</h2>
+      <button type="button" class="dialog-close" data-close-guide aria-label="Close">×</button>
     </div>
+    <p class="dialog-text">15-page PDF: the FTC strategy, the rules, a weekly routine and two trades broken down step by step.</p>
+    <form class="guide-form is-stacked" data-guide-form="sheet" novalidate>
+      <label for="sheet-email" class="sr-only">Email address</label>
+      <input id="sheet-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+      <button type="submit" class="btn btn-green">Send me the guide</button>
+      <p class="form-error" role="alert">Please enter a valid email address.</p>
+      <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    </form>
   </div>
-</section>
-
-<!-- ─── Footer ─── -->
-<footer>
-  <div class="container">
-    <div class="footer-legal">
-      <p><strong>Risk warning:</strong> Trading financial markets carries a high risk of loss and is not suitable for everyone. Leveraged products can result in losses that exceed your expectations, and most retail traders lose money. Past performance does not indicate future results.</p>
-      <p><strong>Education only:</strong> Flow Traders Collective provides educational content and community discussion. We do not provide investment advice, personal recommendations, trading signals or brokerage services, and we are not a licensed financial institution. Nothing on this site or in our community is an offer or solicitation to buy or sell any financial instrument. You are solely responsible for your own trading decisions.</p>
-      <p><strong>No affiliations:</strong> We are not affiliated with, and receive no commission from, any broker or proprietary trading firm.</p>
-      <p>Flow Traders Collective is operated by Toskov Capital EOOD, company no. (EIK) 208361702, 19 Velcho Atanasov, Sofia, Bulgaria. Contact: <a href="mailto:toskovcapital@gmail.com">toskovcapital@gmail.com</a>.</p>
-    </div>
-    <div class="footer-links">
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/terms">Terms of Service</a>
-      <a href="/risk-disclosure">Risk Disclosure</a>
-      <a href="/privacy#cookies" onclick="if (window.Cookiebot &amp;&amp; window.Cookiebot.renew) { window.Cookiebot.renew(); return false; }">Cookie settings</a>
-    </div>
-    <p>&copy; 2026 Flow Traders Collective. All rights reserved.</p>
+  <div class="bar-buttons">
+    <button type="button" class="btn btn-green" data-open-guide aria-controls="guideSheet" aria-expanded="false">Free guide</button>
+    <a href="#price" class="btn btn-ink">Join · €150/mo</a>
   </div>
-</footer>
+</div>
 
 <script>
-// ─── Rotating Words ───
 (function () {
-  const words = Array.from(document.querySelectorAll('.rotating-word'));
-  if (!words.length) return;
+  var desktop = window.matchMedia('(min-width: 768px)');
+  var popover = document.getElementById('guidePopover');
+  var sheet = document.getElementById('guideSheet');
+  var bar = document.getElementById('bottomBar');
+  var openers = document.querySelectorAll('[data-open-guide]');
+  var lastOpener = null;
 
-  const container = document.querySelector('.hero-h1-animated');
+  function panel() { return desktop.matches ? popover : sheet; }
+  function setExpanded(v) { openers.forEach(function (b) { b.setAttribute('aria-expanded', v ? 'true' : 'false'); }); }
 
-  function measureAndStart() {
-    const cs = getComputedStyle(words[0]);
-    const probe = document.createElement('span');
-    probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap;font-weight:' + cs.fontWeight + ';font-size:' + cs.fontSize + ';letter-spacing:' + cs.letterSpacing + ';font-family:' + cs.fontFamily;
-    document.body.appendChild(probe);
-    let maxW = 0;
-    words.forEach(w => { probe.textContent = w.textContent.trim(); maxW = Math.max(maxW, probe.offsetWidth); });
-    document.body.removeChild(probe);
-    container.style.width = (maxW + 56) + 'px';
+  function openGuide(opener) {
+    var p = panel();
+    lastOpener = opener || null;
+    p.hidden = false;
+    if (p === sheet) bar.classList.add('is-open');
+    setExpanded(true);
+    var input = p.querySelector('input');
+    if (input) setTimeout(function () { input.focus(); }, 30);
+  }
+  function closeGuide(restoreFocus) {
+    var wasOpen = !popover.hidden || !sheet.hidden;
+    popover.hidden = true;
+    sheet.hidden = true;
+    bar.classList.remove('is-open');
+    setExpanded(false);
+    if (wasOpen && restoreFocus && lastOpener && lastOpener.offsetParent !== null) lastOpener.focus();
   }
 
-  // Wait for fonts before measuring so DM Serif Display is used, not the fallback
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(measureAndStart);
-  // Re-measure on resize so the container stays correct at all viewport widths
-  window.addEventListener('resize', measureAndStart);
-
-  let current = 0;
-  setInterval(() => {
-    words[current].classList.remove('active');
-    words[current].classList.add('exit');
-    const prev = current;
-    setTimeout(() => words[prev].classList.remove('exit'), 350);
-    current = (current + 1) % words.length;
-    words[current].classList.add('active');
-  }, 2400);
-})();
-
-// ─── FAQ Toggle ───
-function toggleFAQ(el) {
-  const item = el.parentElement;
-  const answer = item.querySelector('.faq-answer');
-  const isOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item.open').forEach(i => {
-    i.classList.remove('open');
-    i.querySelector('.faq-answer').style.maxHeight = '0';
+  openers.forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (!panel().hidden) closeGuide(false); else openGuide(b);
+    });
   });
-  if (!isOpen) {
-    item.classList.add('open');
-    answer.style.maxHeight = answer.scrollHeight + 'px';
-  }
-}
-
-// ─── Scroll Reveal (staggered) ───
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry, i) => {
-    if (entry.isIntersecting) {
-      setTimeout(() => entry.target.classList.add('visible'), i * 80);
-      revealObserver.unobserve(entry.target);
-    }
+  document.querySelectorAll('[data-close-guide]').forEach(function (b) {
+    b.addEventListener('click', function () { closeGuide(true); });
   });
-}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeGuide(true); });
+  document.addEventListener('click', function (e) {
+    if (!popover.hidden && !popover.contains(e.target)) closeGuide(false);
+  });
 
-// ─── Particles ───
-const canvas = document.getElementById('particles-canvas');
-const ctx = canvas.getContext('2d');
-let particles = [];
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  desktop.addEventListener('change', function () { closeGuide(false); });
 
-function resizeCanvas() {
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
-}
-resizeCanvas();
-window.addEventListener('resize', resizeCanvas);
-
-class Particle {
-  constructor() { this.reset(); }
-  reset() {
-    this.x = Math.random() * canvas.width;
-    this.y = Math.random() * canvas.height;
-    this.size = Math.random() * 1.8 + 0.4;
-    this.speedX = (Math.random() - 0.5) * 0.25;
-    this.speedY = (Math.random() - 0.5) * 0.25;
-    this.opacity = Math.random() * 0.35 + 0.08;
-    const dark = document.body.classList.contains('dark');
-    this.color = Math.random() > 0.5 ? (dark ? '0,220,130' : '5,150,105') : (dark ? '59,130,246' : '37,99,235');
+  // Free-guide email forms: saved to Kit through /api/subscribe, then on to the thank-you page
+  function saveGuideEmail(email, form) {
+    return fetch('/api/subscribe', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email,
+        source: form.getAttribute('data-guide-form'),
+        website: (form.querySelector('input[name="website"]') || {}).value || ''
+      })
+    }).then(function (r) { if (!r.ok) throw new Error('subscribe failed'); });
   }
-  update() {
-    this.x += this.speedX;
-    this.y += this.speedY;
-    if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
-  }
-  draw() {
-    ctx.beginPath();
-    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-    ctx.fillStyle = `rgba(${this.color},${this.opacity})`;
-    ctx.fill();
-  }
-}
-
-if (!prefersReducedMotion) {
-  const count = window.innerWidth < 768 ? 25 : 55;
-  for (let i = 0; i < count; i++) particles.push(new Particle());
-
-  function drawLines() {
-    for (let i = 0; i < particles.length; i++) {
-      for (let j = i + 1; j < particles.length; j++) {
-        const dx = particles[i].x - particles[j].x;
-        const dy = particles[i].y - particles[j].y;
-        const dist = Math.sqrt(dx * dx + dy * dy);
-        if (dist < 110) {
-          ctx.beginPath();
-          ctx.moveTo(particles[i].x, particles[i].y);
-          ctx.lineTo(particles[j].x, particles[j].y);
-          const lc = document.body.classList.contains('dark') ? '0,220,130' : '5,150,105';
-          ctx.strokeStyle = `rgba(${lc},${0.06 * (1 - dist / 110)})`;
-          ctx.lineWidth = 0.5;
-          ctx.stroke();
-        }
+  var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  document.querySelectorAll('[data-guide-form]').forEach(function (form) {
+    var input = form.querySelector('input[type="email"]');
+    input.addEventListener('input', function () { form.classList.remove('has-error'); input.removeAttribute('aria-invalid'); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = input.value.trim();
+      var errorEl = form.querySelector('.form-error');
+      if (!EMAIL.test(email)) {
+        errorEl.textContent = 'Please enter a valid email address.';
+        form.classList.add('has-error');
+        input.setAttribute('aria-invalid', 'true');
+        input.focus();
+        return;
       }
-    }
-  }
-
-  function animateParticles() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    particles.forEach(p => { p.update(); p.draw(); });
-    drawLines();
-    requestAnimationFrame(animateParticles);
-  }
-  animateParticles();
-}
-
-// ─── Mouse Glow ───
-const mouseGlow = document.getElementById('mouseGlow');
-let mouseTimeout;
-document.addEventListener('mousemove', (e) => {
-  mouseGlow.style.left = e.clientX + 'px';
-  mouseGlow.style.top  = e.clientY + 'px';
-  mouseGlow.classList.add('active');
-  clearTimeout(mouseTimeout);
-  mouseTimeout = setTimeout(() => mouseGlow.classList.remove('active'), 2500);
-});
-
-// ─── Feature Card Tilt ───
-if (!prefersReducedMotion) {
-  document.querySelectorAll('.bento-card').forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      const rotX = ((y - rect.height / 2) / rect.height) * -5;
-      const rotY = ((x - rect.width  / 2) / rect.width ) *  5;
-      card.style.transform = `perspective(700px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-3px)`;
-    });
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = 'perspective(700px) rotateX(0deg) rotateY(0deg) translateY(0)';
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'guide_form_submit', form_location: form.getAttribute('data-guide-form') });
+      saveGuideEmail(email, form).then(function () {
+        window.location.href = '/thank-you';
+      }, function () {
+        btn.disabled = false;
+        errorEl.textContent = 'Something went wrong. Please try again in a moment.';
+        form.classList.add('has-error');
+      });
     });
   });
-}
-
-// ─── Tubelight Nav ───
-(function () {
-  const pill    = document.getElementById('tubelightPill');
-  const bg      = document.getElementById('tubelightBg');
-  const navItems = document.querySelectorAll('.nav-item[data-section]');
-
-  function moveIndicator(el) {
-    const pillRect = pill.getBoundingClientRect();
-    const elRect   = el.getBoundingClientRect();
-    bg.style.left  = (elRect.left - pillRect.left) + 'px';
-    bg.style.width = elRect.width + 'px';
-  }
-
-  function setActive(section) {
-    navItems.forEach(item => {
-      const active = item.dataset.section === section;
-      item.classList.toggle('active', active);
-      if (active) moveIndicator(item);
-    });
-  }
-
-  // Initialise indicator on first paint
-  requestAnimationFrame(() => {
-    setActive('hero');
-    const first = document.querySelector('.nav-item.active');
-    if (first) moveIndicator(first);
-  });
-
-  // Click: set active immediately
-  navItems.forEach(item => {
-    item.addEventListener('click', () => setActive(item.dataset.section));
-  });
-
-  // Scroll: auto-highlight based on section in view
-  const sectionIds = ['hero', 'features', 'how-it-works', 'reviews', 'faq'];
-  window.addEventListener('scroll', () => {
-    let current = sectionIds[0];
-    sectionIds.forEach(id => {
-      const el = document.getElementById(id);
-      if (el && window.scrollY + window.innerHeight / 2 >= el.offsetTop) current = id;
-    });
-    setActive(current);
-  }, { passive: true });
-
-  // Re-position on resize
-  window.addEventListener('resize', () => {
-    const active = document.querySelector('.nav-item.active');
-    if (active) moveIndicator(active);
-  });
-})();
-
-// ─── Dark Mode Toggle ───
-(function () {
-  const btn  = document.getElementById('themeToggle');
-  const body = document.body;
-
-  function applyTheme(dark) {
-    body.classList.toggle('dark', dark);
-    localStorage.setItem('theme', dark ? 'dark' : 'light');
-    if (window.setShaderDark) window.setShaderDark(dark);
-    // Refresh particle colours
-    particles.forEach(p => {
-      p.color = Math.random() > 0.5 ? (dark ? '0,220,130' : '5,150,105') : (dark ? '59,130,246' : '37,99,235');
-    });
-  }
-
-  // Restore saved preference
-  const saved = localStorage.getItem('theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  if (saved === 'dark' || (!saved && prefersDark)) applyTheme(true);
-
-  btn.addEventListener('click', () => applyTheme(!body.classList.contains('dark')));
-})();
-
-// ─── WebGL Mesh Gradient (Hero Background) ───
-(function () {
-  const heroCanvas = document.getElementById('chart-canvas');
-  const gl = heroCanvas.getContext('webgl') || heroCanvas.getContext('experimental-webgl');
-  if (!gl) return;
-
-  const vsSource = `
-    attribute vec2 aPosition;
-    void main() { gl_Position = vec4(aPosition, 0.0, 1.0); }
-  `;
-
-  const fsSource = `
-    precision highp float;
-    uniform float uTime;
-    uniform vec2  uResolution;
-    uniform float uDark;
-
-    vec2 hash2(vec2 p) {
-      p = vec2(dot(p, vec2(127.1, 311.7)), dot(p, vec2(269.5, 183.3)));
-      return fract(sin(p) * 43758.5453123) * 2.0 - 1.0;
-    }
-    float gnoise(vec2 p) {
-      vec2 i = floor(p), f = fract(p);
-      vec2 u = f * f * (3.0 - 2.0 * f);
-      return mix(
-        mix(dot(hash2(i),           f),           dot(hash2(i+vec2(1,0)), f-vec2(1,0)), u.x),
-        mix(dot(hash2(i+vec2(0,1)), f-vec2(0,1)), dot(hash2(i+vec2(1,1)), f-vec2(1,1)), u.x),
-        u.y
-      );
-    }
-
-    void main() {
-      vec2 uv = gl_FragCoord.xy / uResolution;
-      float t  = uTime * 0.16;
-
-      float n1 = gnoise(uv * 2.4 + vec2(t * 0.55,  t * 0.38));
-      float n2 = gnoise(uv * 3.8 - vec2(t * 0.28,  t * 0.65));
-      float n3 = gnoise(uv * 1.6 + vec2(t * 0.18, -t * 0.45));
-      float blend = n1 * 0.5 + n2 * 0.32 + n3 * 0.18;
-
-      /* ── Light palette ── */
-      vec3 bgL   = vec3(0.969, 0.957, 0.937);
-      vec3 warmL = vec3(0.984, 0.949, 0.922);
-      vec3 coolL = vec3(0.945, 0.957, 0.980);
-      vec3 sageL = vec3(0.937, 0.961, 0.952);
-      vec3 colL  = bgL;
-      colL = mix(colL, warmL, max(0.0, smoothstep(0.22, 0.72, blend))     * 0.55);
-      colL = mix(colL, coolL, max(0.0, smoothstep(0.18, 0.62, n2 + 0.12)) * 0.40);
-      colL = mix(colL, sageL, max(0.0, smoothstep(0.30, 0.68, n3))         * 0.30);
-
-      /* ── Dark palette ── */
-      vec3 bgD   = vec3(0.024, 0.035, 0.059);
-      vec3 greenD = vec3(0.000, 0.863, 0.510);
-      vec3 blueD  = vec3(0.231, 0.510, 0.965);
-      vec3 cyanD  = vec3(0.133, 0.827, 0.933);
-      vec3 colD   = bgD;
-      colD += greenD * max(0.0, smoothstep(0.22, 0.72, blend))     * 0.13;
-      colD += blueD  * max(0.0, smoothstep(0.18, 0.62, n2 + 0.12)) * 0.09;
-      colD += cyanD  * max(0.0, smoothstep(0.30, 0.68, n3))         * 0.06;
-
-      vec3 col = mix(colL, colD, uDark);
-
-      /* Vignette — subtle in light, stronger in dark */
-      vec2 c = uv - 0.5;
-      float vigL = clamp(1.0 - dot(c,c) * 0.35,  0.92, 1.0);
-      float vigD = clamp(1.0 - dot(c,c) * 2.6,   0.0,  1.0);
-      float vig  = mix(vigL, vigD, uDark);
-
-      gl_FragColor = vec4(col, vig);
-    }
-  `;
-
-  function compileShader(type, src) {
-    const s = gl.createShader(type);
-    gl.shaderSource(s, src);
-    gl.compileShader(s);
-    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.error(gl.getShaderInfoLog(s)); return null; }
-    return s;
-  }
-
-  const vs = compileShader(gl.VERTEX_SHADER,   vsSource);
-  const fs = compileShader(gl.FRAGMENT_SHADER, fsSource);
-  if (!vs || !fs) return;
-
-  const prog = gl.createProgram();
-  gl.attachShader(prog, vs); gl.attachShader(prog, fs);
-  gl.linkProgram(prog);
-  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { console.error(gl.getProgramInfoLog(prog)); return; }
-  gl.useProgram(prog);
-
-  const buf = gl.createBuffer();
-  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
-  const aPosLoc = gl.getAttribLocation(prog, 'aPosition');
-  gl.enableVertexAttribArray(aPosLoc);
-  gl.vertexAttribPointer(aPosLoc, 2, gl.FLOAT, false, 0, 0);
-
-  const uTimeLoc = gl.getUniformLocation(prog, 'uTime');
-  const uResLoc  = gl.getUniformLocation(prog, 'uResolution');
-  const uDarkLoc = gl.getUniformLocation(prog, 'uDark');
-
-  gl.enable(gl.BLEND);
-  gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
-
-  function resizeHeroCanvas() {
-    heroCanvas.width  = window.innerWidth;
-    heroCanvas.height = window.innerHeight;
-    gl.viewport(0, 0, heroCanvas.width, heroCanvas.height);
-  }
-  resizeHeroCanvas();
-  window.addEventListener('resize', resizeHeroCanvas);
-
-  let targetDark  = document.body.classList.contains('dark') ? 1.0 : 0.0;
-  let currentDark = targetDark;
-  window.setShaderDark = (d) => { targetDark = d ? 1.0 : 0.0; };
-
-  if (!prefersReducedMotion) {
-    const t0 = performance.now();
-    (function frame() {
-      currentDark += (targetDark - currentDark) * 0.06;
-      const t = (performance.now() - t0) / 1000;
-      gl.uniform1f(uTimeLoc, t);
-      gl.uniform2f(uResLoc, heroCanvas.width, heroCanvas.height);
-      gl.uniform1f(uDarkLoc, currentDark);
-      gl.clear(gl.COLOR_BUFFER_BIT);
-      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-      requestAnimationFrame(frame);
-    })();
-  } else {
-    gl.uniform1f(uTimeLoc, 0.0);
-    gl.uniform2f(uResLoc, heroCanvas.width, heroCanvas.height);
-    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-  }
 })();
 </script>
-
 </body>
 </html>
