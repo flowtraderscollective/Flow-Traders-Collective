@@ -404,7 +404,7 @@ section[id] { scroll-margin-top: 84px; }
     </nav>
     <div class="header-actions d-only">
       <button type="button" class="btn btn-outline" data-open-guide aria-controls="guidePopover" aria-expanded="false">Free guide</button>
-      <a href="#price" class="btn btn-ink" data-ftc-mentorship aria-haspopup="dialog">Join · €150/mo</a>
+      <a href="#price" class="btn btn-ink" data-ftc-mentorship data-cta="header" aria-haspopup="dialog">Join · €150/mo</a>
     </div>
     <a href="#faq" class="mobile-faq m-only">FAQ</a>
   </div>
@@ -439,8 +439,8 @@ section[id] { scroll-margin-top: 84px; }
       <span><b>Learn directly from George</b> · Founder of FTC · 10+ years of trading experience</span>
     </a>
     <div class="hero-actions">
-      <a href="#price" class="btn btn-green btn-lg" data-ftc-mentorship aria-haspopup="dialog">Explore the mentorship</a>
-      <a href="/replay/" class="btn btn-outline btn-lg">Try a free interactive lesson</a>
+      <a href="#price" class="btn btn-green btn-lg" data-ftc-mentorship data-cta="hero" aria-haspopup="dialog">Explore the mentorship</a>
+      <a href="/replay/" class="btn btn-outline btn-lg" data-cta="hero">Try a free interactive lesson</a>
     </div>
     <div class="hero-meta">
       <span class="facts"><b>€150/month</b> · Cancel anytime · Small-group coaching</span>
@@ -484,7 +484,7 @@ section[id] { scroll-margin-top: 84px; }
       <li><b>2</b> live sessions a week</li>
       <li><b>Under 20</b> members</li>
     </ul>
-    <a href="#price" class="btn btn-green btn-lg" data-ftc-mentorship aria-haspopup="dialog">Explore my mentorship</a>
+    <a href="#price" class="btn btn-green btn-lg" data-ftc-mentorship data-cta="meet_george" aria-haspopup="dialog">Explore my mentorship</a>
   </div>
 </section>
 
@@ -610,7 +610,7 @@ section[id] { scroll-margin-top: 84px; }
   <div class="wrap">
     <div class="final-cta">
       <h2 id="finalTitle">Keep your job. Build your trading routine alongside it.</h2>
-      <a href="#price" class="btn btn-cream" data-ftc-mentorship aria-haspopup="dialog">Explore the mentorship</a>
+      <a href="#price" class="btn btn-cream" data-ftc-mentorship data-cta="final" aria-haspopup="dialog">Explore the mentorship</a>
     </div>
     <footer class="site-footer">
       <p><b>Risk warning:</b> Trading carries a high risk of loss and is not suitable for everyone. Leveraged products can result in losses that exceed your expectations, and most retail traders lose money. Past performance does not indicate future results.</p>
@@ -647,7 +647,7 @@ section[id] { scroll-margin-top: 84px; }
   </div>
   <div class="bar-buttons">
     <button type="button" class="btn btn-outline" data-open-guide aria-controls="guideSheet" aria-expanded="false">Free guide</button>
-    <a href="#price" class="btn btn-green" data-ftc-mentorship aria-haspopup="dialog">Join · €150/mo</a>
+    <a href="#price" class="btn btn-green" data-ftc-mentorship data-cta="mobile_bar" aria-haspopup="dialog">Join · €150/mo</a>
   </div>
 </div>
 
@@ -696,6 +696,23 @@ section[id] { scroll-margin-top: 84px; }
   });
 
   desktop.addEventListener('change', function () { closeGuide(false); });
+
+  // Tag Manager events: Join pop-up opened, lesson link clicked, checkout clicked
+  document.addEventListener('click', function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !e.target.closest) return;
+    var t = e.target.closest('[data-ftc-mentorship], a[href^="/replay"], a[href*="launchpass.com"]');
+    if (!t) return;
+    window.dataLayer = window.dataLayer || [];
+    if (t.hasAttribute('data-ftc-mentorship')) {
+      var popup = document.getElementById('ftc-membership');
+      if (popup && popup.open) return;
+      window.dataLayer.push({ event: 'mentorship_popup_open', cta_location: t.getAttribute('data-cta') || '' });
+    } else if (t.getAttribute('href').indexOf('/replay') === 0) {
+      window.dataLayer.push({ event: 'lesson_click', cta_location: t.getAttribute('data-cta') || '' });
+    } else {
+      window.dataLayer.push({ event: 'checkout_click', cta_location: t.closest('#ftc-membership') ? 'popup' : 'price_card' });
+    }
+  }, true);
 
   // Opening the mentorship pop-up closes the guide panel first
   document.addEventListener('click', function (e) {
