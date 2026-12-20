@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ftc-theme="site">
 <head>
 <meta charset="UTF-8">
 <meta name="trustpilot-one-time-domain-verification-id" content="d81c3956-7ed2-40a6-a07b-8e137739aa48"/>
@@ -11,26 +11,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-T74WWHT7');</script>
 <!-- End Google Tag Manager -->
-<title>Flow Traders Collective — Learn to day trade around your 9-to-5</title>
-<meta name="description" content="Trading mentorship for people with full-time jobs. One simple strategy on 4-hour levels for the NASDAQ, S&amp;P 500 and DAX, daily market prep, two live calls a week and a small Discord community.">
+<title>Flow Traders Collective — Learn to trade around your full-time job</title>
+<meta name="description" content="Trading mentorship for people with full-time jobs. Learn one rule-based price action strategy, get daily market preparation and review your trades with George twice a week. €150/month, cancel anytime.">
 <link rel="canonical" href="https://www.flowtraderscollective.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Flow Traders Collective">
-<meta property="og:title" content="Learn to day trade the NASDAQ, S&amp;P 500 &amp; DAX around your 9-to-5">
-<meta property="og:description" content="Trading mentorship for people with full-time jobs: daily market prep, two live calls a week and a small Discord community.">
+<meta property="og:title" content="Learn to trade around your full-time job">
+<meta property="og:description" content="Trading mentorship for people with full-time jobs: one rule-based strategy, daily market preparation and two live calls a week with George.">
 <meta property="og:url" content="https://www.flowtraderscollective.com/">
 <meta property="og:image" content="https://www.flowtraderscollective.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Learn to day trade the NASDAQ, S&amp;P 500 &amp; DAX around your 9-to-5">
-<meta name="twitter:description" content="Trading mentorship for people with full-time jobs: daily market prep, two live calls a week and a small Discord community.">
+<meta name="twitter:title" content="Learn to trade around your full-time job">
+<meta name="twitter:description" content="Trading mentorship for people with full-time jobs: one rule-based strategy, daily market preparation and two live calls a week with George.">
 <meta name="twitter:image" content="https://www.flowtraderscollective.com/og-image.jpg">
 <link rel="icon" type="image/png" href="logo-blue.png">
 <link rel="apple-touch-icon" href="logo-blue.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ftc/mentorship.css">
+<style>
+html[data-ftc-theme="site"] #ftc-membership h2 { font: 400 clamp(34px, 3.6vw, 46px)/1.08 'DM Serif Display', Georgia, serif; letter-spacing: -0.01em; }
+</style>
+<script defer src="/ftc/mentorship.js"></script>
 <style>
 :root {
   --bg: #F6F3EE; --sand: #EDE8DF;
@@ -55,9 +60,15 @@ h1, h2, h3, p, figure, blockquote, ol, ul { margin: 0; }
 .h2 { font-family: var(--serif); font-weight: 400; font-size: 44px; line-height: 1.1; }
 section[id] { scroll-margin-top: 84px; }
 .nowrap { white-space: nowrap; }
+.sand { background: var(--sand); }
+.dark { background: var(--ink); color: var(--bg); }
+.section-head { max-width: 720px; display: flex; flex-direction: column; gap: 14px; }
+.section-head p { font-size: 18px; color: var(--muted); }
+.card-grid { display: grid; gap: 20px; }
+.disclaimer { font-size: 14px; color: var(--muted-2); }
 
 /* Buttons */
-.btn { display: inline-flex; align-items: center; justify-content: center; border: 0; cursor: pointer; text-decoration: none; font-weight: 600; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease-out; touch-action: manipulation; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; cursor: pointer; text-decoration: none; font-weight: 600; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease-out; touch-action: manipulation; }
 .btn:active { transform: scale(0.98); }
 .btn:disabled { opacity: 0.7; cursor: default; }
 .btn-green { background: var(--green); color: #FFFFFF; }
@@ -66,6 +77,12 @@ section[id] { scroll-margin-top: 84px; }
 .btn-ink:hover { background: #000; color: var(--bg); }
 .btn-cream { background: var(--bg); color: var(--ink); }
 .btn-cream:hover { background: #FFFFFF; color: var(--ink); }
+.btn-outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 11px 18px; border-radius: 999px; font-size: 15px; }
+.btn-outline:hover { background: var(--ink); color: var(--bg); }
+.btn-lg { padding: 16px 24px; border-radius: 12px; font-size: 16px; }
+.btn-outline.btn-lg { padding: 15px 23px; border-radius: 12px; }
+.text-link { background: none; border: 0; padding: 0; cursor: pointer; color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; font-size: 15px; }
+.text-link:hover { color: var(--green-hover); }
 
 /* Guide email forms */
 .guide-form { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -74,7 +91,6 @@ section[id] { scroll-margin-top: 84px; }
 .guide-form .btn { flex: 0 0 auto; padding: 16px 22px; border-radius: 12px; font-size: 16px; }
 .guide-form .consent { flex-basis: 100%; font-size: 12px; line-height: 1.5; color: var(--muted-2); }
 .guide-form .consent a { color: inherit; }
-.band .guide-form .consent { color: var(--green-tint); }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .guide-form .form-error { flex-basis: 100%; font-size: 14px; color: #A3302A; display: none; }
 .guide-form.has-error .form-error { display: block; }
@@ -86,11 +102,9 @@ section[id] { scroll-margin-top: 84px; }
 .site-header .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
 .logo { display: flex; align-items: center; text-decoration: none; }
 .logo img { height: 34px; width: auto; display: block; filter: brightness(0); }
-.main-nav { display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; }
+.main-nav { display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; }
 .main-nav a { text-decoration: none; }
 .header-actions { display: flex; gap: 10px; }
-.btn-outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 11px 18px; border-radius: 999px; font-size: 15px; }
-.btn-outline:hover { background: var(--ink); color: var(--bg); }
 .header-actions .btn-ink { padding: 12px 20px; border-radius: 999px; font-size: 15px; }
 .mobile-faq { font-size: 14px; font-weight: 600; text-decoration: none; padding: 10px 4px; }
 
@@ -106,75 +120,74 @@ section[id] { scroll-margin-top: 84px; }
 
 /* Hero */
 .hero { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 88px; }
-.hero-copy { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.hero-copy { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
 .badge { align-self: flex-start; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: var(--muted); }
 .badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex-shrink: 0; }
-.hero h1 { font-family: var(--serif); font-weight: 400; font-size: 52px; line-height: 1.08; letter-spacing: -0.01em; }
+.hero h1 { font-family: var(--serif); font-weight: 400; font-size: 56px; line-height: 1.06; letter-spacing: -0.01em; }
 .hero-lead { font-size: 20px; color: var(--muted); max-width: 560px; }
-.hero .guide-form { max-width: 560px; }
-.hero-note { font-size: 14px; color: var(--muted-2); }
-.hero-note a { font-weight: 600; }
-.hero-note b { color: var(--ink); }
-.hero-stats { display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px; color: var(--muted); padding-top: 8px; }
-.hero-stats b { color: var(--ink); }
+.george-chip { align-self: flex-start; display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--muted); font-size: 15px; line-height: 1.4; }
+.george-chip img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex-shrink: 0; box-shadow: 0 0 0 3px var(--sand); }
+.george-chip b { color: var(--ink); font-weight: 600; }
+.george-chip:hover b { color: var(--green); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+.hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 36px; margin-top: 4px; font-size: 14px; color: var(--muted-2); }
+.hero-meta .facts b { color: var(--ink); font-weight: 600; }
 .week-card { flex: 1 1 380px; min-width: 0; background: #FFFFFF; border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
 .week-card .label { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2); font-weight: 600; }
 .week-row { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line-3); }
 .week-row:last-child { border-bottom: 0; }
 .week-row small { display: block; color: var(--muted-2); font-size: 14px; }
-.week-row .when { font-size: 14px; color: var(--green); font-weight: 600; white-space: nowrap; }
-.pills { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
-.pills-row { display: flex; gap: 8px; }
-.pill { background: #FFFFFF; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+.week-row .when { font-size: 14px; color: var(--green); font-weight: 600; white-space: nowrap; text-align: right; }
 
-/* Dark sections */
-.dark { background: var(--ink); color: var(--bg); }
-.pain { padding: 88px 0; }
-.pain .wrap { display: flex; flex-direction: column; gap: 40px; }
-.section-head { max-width: 720px; display: flex; flex-direction: column; gap: 14px; }
-.pain .section-head p { font-size: 18px; color: var(--dark-text); }
-.swipe-hint { font-size: 13px; color: var(--muted-2); }
-.dark .swipe-hint { color: var(--dark-muted) !important; font-size: 13px !important; }
-.card-grid { display: grid; gap: 20px; }
-.pain-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-.pain-card { border: 1px solid var(--dark-line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
-.pain-card h3 { font-size: 18px; }
-.pain-card p { color: var(--dark-text); font-size: 15px; }
-
-/* Reviews */
-.reviews { padding: 88px 0; }
-.reviews .wrap { display: flex; flex-direction: column; gap: 32px; }
-.reviews .section-head { max-width: none; gap: 10px; }
-.disclaimer { font-size: 14px; color: var(--muted-2); }
-.tp-link { align-self: flex-start; font-size: 15px; font-weight: 600; color: var(--green); }
+/* Early social proof */
+.proof { padding: 80px 0; }
+.proof .wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 32px; }
+.proof blockquote { font-family: var(--serif); font-size: 32px; line-height: 1.25; max-width: 900px; }
+.proof figure { display: flex; flex-direction: column; align-items: center; gap: 24px; }
+.proof figcaption { font-size: 15px; color: var(--muted-2); }
+.proof figcaption b { color: var(--ink); }
+.proof-meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 20px; font-size: 15px; }
+.tp-score { color: var(--muted); }
+.tp-score b { color: var(--ink); }
+.tp-link { font-size: 15px; font-weight: 600; color: var(--green); }
 .tp-link:hover { color: var(--green-hover); }
-.review-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-.review { background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
-.review blockquote { font-size: 17px; }
-.review figcaption { font-size: 14px; color: var(--muted-2); }
-.review figcaption b { color: var(--ink); }
+.proof .disclaimer { font-size: 13px; }
 
-/* What's inside / How it fits */
-.sand { background: var(--sand); }
+/* Meet George */
+.founder { padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
+.founder-photo { flex: 0 0 300px; width: 300px; height: 300px; border-radius: 50%; object-fit: cover; display: block; box-shadow: 0 0 0 8px var(--sand); }
+.founder-copy { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.founder-copy > p { font-size: 18px; color: var(--muted); max-width: 640px; }
+.founder-facts { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+.founder-facts li { background: #FFFFFF; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 14px; color: var(--muted); }
+.founder-facts b { color: var(--ink); }
+.founder-copy .btn { align-self: flex-start; margin-top: 14px; }
+
+/* What's included / weekly routine */
 .inside, .fit { padding: 88px 0; }
 .inside .wrap, .fit .wrap { display: flex; flex-direction: column; gap: 40px; }
 .inside-grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .inside-item { background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
 .inside-item b { font-size: 18px; }
 .inside-item span { color: var(--muted); font-size: 15px; }
-
 .fit-list { list-style: none; padding: 0; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 .fit-step { background: #FFFFFF; border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
 .fit-step .num { font-family: var(--serif); font-size: 32px; color: var(--green); line-height: 1.2; }
 .fit-step .body { display: flex; flex-direction: column; gap: 10px; }
 .fit-step b { font-size: 18px; }
+.fit-step .when { display: block; font-size: 13px; font-weight: 600; color: var(--green); margin-top: -4px; }
 .fit-step .desc { color: var(--muted); font-size: 15px; }
 
-/* Your mentor */
-.founder { padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
-.founder-photo { flex: 0 0 300px; width: 300px; height: 300px; border-radius: 50%; object-fit: cover; display: block; box-shadow: 0 0 0 8px var(--sand); }
-.founder-copy { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
-.founder-copy p { font-size: 18px; color: var(--muted); max-width: 640px; }
+/* Member reviews */
+.reviews { padding: 88px 0; }
+.reviews .wrap { display: flex; flex-direction: column; gap: 32px; }
+.reviews .section-head { max-width: none; gap: 10px; }
+.reviews .tp-link { align-self: flex-start; }
+.review-grid { display: block; columns: 3 300px; column-gap: 20px; }
+.review { background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px; break-inside: avoid; margin-bottom: 20px; }
+.review blockquote { font-size: 17px; }
+.review figcaption { font-size: 14px; color: var(--muted-2); }
+.review figcaption b { color: var(--ink); }
 
 /* Price */
 .price { padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch; }
@@ -185,23 +198,14 @@ section[id] { scroll-margin-top: 84px; }
 .price-amount .num { font-family: var(--serif); font-size: 64px; line-height: 1; }
 .price-amount .per { color: var(--dark-text); }
 .price-list { padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px; }
+.price-note { font-size: 14px; color: var(--dark-text); border-top: 1px solid var(--dark-line); padding-top: 16px; }
 .price-card .btn { padding: 16px; border-radius: 12px; font-weight: 700; font-size: 17px; }
 .price-small { font-size: 13px; color: var(--dark-text); text-align: center; }
 
-/* Guide band */
-.band { background: var(--green); color: #FFFFFF; padding: 64px 0; }
-.band .wrap { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; }
-.band-copy { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-.band-copy h2 { font-family: var(--serif); font-weight: 400; font-size: 36px; line-height: 1.15; }
-.band-copy p { font-size: 17px; color: var(--green-tint); }
-.band .guide-form { flex: 1 1 420px; min-width: 0; }
-.band .guide-form input { border: 0; flex-basis: 220px; }
-.band .guide-form .form-error { color: #FFE3DF; }
-
 /* FAQ */
-.faq { padding-top: 72px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 48px; }
-.faq > h2 { flex: 1 1 300px; }
-.faq-list { flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; border-bottom: 1px solid var(--line-2); }
+.faq { padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.faq > h2 { text-align: center; }
+.faq-list { width: 100%; max-width: 800px; display: flex; flex-direction: column; border-bottom: 1px solid var(--line-2); }
 .faq-list details { border-top: 1px solid var(--line-2); padding: 20px 0; }
 .faq-list summary { list-style: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; font-weight: 700; font-size: 17px; cursor: pointer; }
 .faq-list summary::-webkit-details-marker { display: none; }
@@ -210,15 +214,20 @@ section[id] { scroll-margin-top: 84px; }
 .faq-list details[open] .plus { transform: rotate(45deg); }
 .faq-list p { margin-top: 6px; color: var(--muted); }
 
-/* Final CTA + footer */
+/* Free guide */
+.guide { padding: 72px 0; }
+.guide-card { background: #FFFFFF; border: 1px solid var(--line); border-radius: 20px; padding: 48px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.guide-copy { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.guide-copy h2 { font-family: var(--serif); font-weight: 400; font-size: 32px; line-height: 1.15; }
+.guide-copy p { font-size: 16px; color: var(--muted); }
+.guide-card .guide-form { flex: 1 1 440px; min-width: 0; }
+
+/* Final call to action + footer */
 .final { padding: 80px 0 48px; }
 .final .wrap { display: flex; flex-direction: column; gap: 48px; }
-.final-cta { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+.final-cta { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px; }
 .final-cta h2 { font-family: var(--serif); font-weight: 400; font-size: 48px; line-height: 1.1; max-width: 760px; }
-.final-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.final-actions .btn-cream { padding: 16px 26px; border-radius: 999px; font-weight: 700; font-size: 16px; }
-.btn-ghost-dark { background: transparent; border: 1px solid var(--muted-2); color: var(--bg); padding: 16px 26px; border-radius: 999px; font-size: 16px; }
-.btn-ghost-dark:hover { border-color: var(--bg); }
+.final-cta .btn-cream { padding: 16px 28px; border-radius: 999px; font-weight: 700; font-size: 16px; }
 .site-footer { border-top: 1px solid var(--dark-line); padding-top: 28px; display: flex; flex-direction: column; gap: 12px; font-size: 13px; color: var(--dark-muted); }
 .site-footer b { color: var(--bg); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
@@ -236,6 +245,26 @@ section[id] { scroll-margin-top: 84px; }
 .sheet .dialog-text { font-size: 14px; }
 .bar-buttons { padding: 12px 20px; display: flex; gap: 10px; }
 .bar-buttons .btn { flex: 1 1 0; padding: 13px 8px; border-radius: 12px; font-size: 15px; }
+.bar-buttons .btn-outline { border-color: var(--line-2); }
+.bar-buttons .btn-outline:hover { background: transparent; color: var(--ink); }
+
+/* Dark sections */
+.dark .eyebrow { color: #8FD3B1; }
+.dark .section-head p { color: var(--dark-text); }
+.dark .disclaimer { color: var(--dark-muted); }
+.dark .tp-link { color: #8FD3B1; }
+.dark .tp-link:hover { color: #B9E6CF; }
+.proof.dark figcaption { color: var(--dark-muted); }
+.proof.dark figcaption b { color: var(--bg); }
+.inside.dark .inside-item { background: transparent; border: 1px solid var(--dark-line); }
+.inside.dark .inside-item span { color: var(--dark-text); }
+.reviews.dark .review { background: transparent; border: 1px solid var(--dark-line); }
+.reviews.dark .review figcaption { color: var(--dark-muted); }
+.reviews.dark .review figcaption b { color: var(--bg); }
+#faq.dark .faq-list, #faq.dark .faq-list details { border-color: var(--dark-line); }
+#faq.dark .faq-list summary:hover { color: #8FD3B1; }
+#faq.dark .faq-list .plus { color: #8FD3B1; }
+#faq.dark .faq-list p { color: var(--dark-text); }
 
 /* Visibility helpers: desktop layout from 768px up, mobile below */
 @media (max-width: 767px) { .d-only { display: none !important; } }
@@ -247,92 +276,107 @@ section[id] { scroll-margin-top: 84px; }
   .wrap { padding: 0 20px; }
   .h2 { font-size: 30px; line-height: 1.12; }
   .eyebrow { font-size: 12px; }
+  .section-head { gap: 8px; }
+  .section-head p { font-size: 16px; }
   section[id] { scroll-margin-top: 16px; }
 
   .site-header { position: static; }
   .site-header .bar { padding-top: 14px; padding-bottom: 14px; }
   .logo img { height: 24px; }
 
-  .hero { padding-top: 28px; padding-bottom: 40px; gap: 18px; }
-  .hero-copy { gap: 18px; }
-  .badge { font-size: 13px; padding: 5px 12px; }
+  .hero { padding-top: 28px; padding-bottom: 44px; gap: 18px; }
+  .hero-copy { gap: 22px; }
+  .badge { font-size: 12px; padding: 5px 12px; }
   .badge::before { width: 7px; height: 7px; }
-  .hero h1 { font-size: 36px; line-height: 1.1; letter-spacing: 0; }
+  .hero h1 { font-size: 38px; line-height: 1.08; letter-spacing: 0; }
   .hero-lead { font-size: 16px; }
-  .hero .guide-form, .band .guide-form { flex-direction: column; }
-  .hero .guide-form input, .hero .guide-form .btn, .band .guide-form input, .band .guide-form .btn { flex: 0 0 auto; width: 100%; padding: 15px 16px; }
-  .hero-note { font-size: 13px; text-align: center; }
-  .hero .guide-form .consent { text-align: center; }
+  .george-chip { font-size: 14px; gap: 10px; }
+  .george-chip img { width: 44px; height: 44px; }
+  .hero-actions { flex-direction: column; gap: 12px; margin-top: 4px; }
+  .hero-actions .btn { width: 100%; padding: 15px 16px; }
+  .hero-meta { flex-direction: column; align-items: center; text-align: center; gap: 14px; font-size: 13px; margin-top: 0; }
 
-  .pain, .reviews { padding: 48px 0; }
-  .pain .wrap, .reviews .wrap { padding: 0; gap: 22px; }
-  .pain .section-head, .reviews .section-head { padding: 0 20px; gap: 8px; }
-  .reviews .disclaimer { font-size: 12px; }
-  .reviews .tp-link { font-size: 14px; }
-  .swipe { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px 8px; scroll-padding: 0 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .swipe::-webkit-scrollbar { display: none; }
-  .swipe > * { flex: 0 0 80%; scroll-snap-align: center; }
-  .pain-card { padding: 20px; gap: 10px; }
-  .review { border: 1px solid var(--line); padding: 20px; }
-  .review blockquote { font-size: 16px; }
-  .review figcaption { font-size: 13px; }
-
-  .inside, .fit { padding: 48px 0; }
-  .inside .wrap, .fit .wrap { gap: 20px; }
-  .section-head { gap: 8px; }
-  .inside-grid { display: flex; flex-direction: column; gap: 0; background: #FFFFFF; border-radius: 16px; padding: 4px 18px; }
-  .inside-item { padding: 14px 0; border-radius: 0; gap: 0; border-bottom: 1px solid var(--line-3); }
-  .inside-item:last-child { border-bottom: 0; }
-  .inside-item b { font-size: 15px; }
-  .inside-item span { font-size: 14px; }
-
-  .fit-list { display: flex; flex-direction: column; gap: 16px; }
-  .fit-step { flex-direction: row; gap: 14px; background: none; border: 0; padding: 0; border-radius: 0; }
-  .fit-step .num { font-size: 22px; flex: 0 0 30px; line-height: 1.3; }
-  .fit-step .body { gap: 0; }
-  .fit-step b { font-size: 15px; }
-  .fit-step .desc { font-size: 14px; }
+  .proof { padding: 52px 0; }
+  .proof .wrap { gap: 22px; }
+  .proof blockquote { font-size: 22px; line-height: 1.3; }
+  .proof figure { gap: 16px; }
+  .proof figcaption, .proof-meta { font-size: 14px; }
+  .proof-meta { flex-direction: column; gap: 10px; }
+  .proof .disclaimer { font-size: 12px; }
 
   .founder { padding-top: 48px; padding-bottom: 48px; gap: 24px; flex-direction: column; align-items: flex-start; }
   .founder-photo { flex: 0 0 auto; width: 140px; height: 140px; box-shadow: 0 0 0 6px var(--sand); }
-  .founder-copy { gap: 12px; flex-basis: auto; }
-  .founder-copy p { font-size: 16px; }
+  .founder-copy { gap: 14px; flex-basis: auto; }
+  .founder-copy > p { font-size: 16px; }
+  .founder-facts li { font-size: 13px; padding: 6px 12px; }
+  .founder-copy .btn { width: 100%; padding: 15px 16px; margin-top: 8px; }
+
+  .inside, .fit { padding: 48px 0; }
+  .inside .wrap, .fit .wrap { gap: 20px; }
+  .inside-grid { display: flex; flex-direction: column; gap: 0; background: #FFFFFF; border-radius: 16px; padding: 4px 18px; }
+  .inside-item { padding: 14px 0; border-radius: 0; gap: 2px; border-bottom: 1px solid var(--line-3); }
+  .inside-item:last-child { border-bottom: 0; }
+  .inside.dark .inside-grid { background: transparent; border: 1px solid var(--dark-line); }
+  .inside.dark .inside-item { border: 0; border-bottom: 1px solid var(--dark-line); }
+  .inside.dark .inside-item:last-child { border-bottom: 0; }
+  .inside-item b { font-size: 15px; }
+  .inside-item span { font-size: 14px; }
+  .fit-list { display: flex; flex-direction: column; gap: 18px; }
+  .fit-step { flex-direction: row; gap: 14px; background: none; border: 0; padding: 0; border-radius: 0; }
+  .fit-step .num { font-size: 22px; flex: 0 0 30px; line-height: 1.3; }
+  .fit-step .body { gap: 2px; }
+  .fit-step b { font-size: 15px; }
+  .fit-step .when { margin-top: 0; font-size: 12px; }
+  .fit-step .desc { font-size: 14px; }
+
+  .reviews { padding: 48px 0; }
+  .reviews .wrap { gap: 20px; }
+  .reviews .disclaimer { font-size: 12px; }
+  .reviews .tp-link { font-size: 14px; }
+  .review-grid { display: flex; flex-direction: column; gap: 12px; }
+  .review { margin-bottom: 0; }
+  .review:nth-child(n+4) { display: none; }
+  .review { padding: 20px; }
+  .review blockquote { font-size: 16px; }
+  .review figcaption { font-size: 13px; }
 
   .price { padding-top: 48px; padding-bottom: 48px; gap: 20px; flex-direction: column; }
-  .price-copy { gap: 8px; flex-basis: auto; }
+  .price-copy { gap: 10px; flex-basis: auto; }
+  .price-copy p { font-size: 16px; }
   .price-card { padding: 24px; gap: 16px; flex-basis: auto; }
   .price-amount .num { font-size: 48px; }
   .price-list { font-size: 15px; gap: 8px; }
+  .price-note { font-size: 13px; padding-top: 14px; }
   .price-card .btn { padding: 15px; font-size: 16px; }
   .price-small { font-size: 12px; }
 
-  .band { padding: 40px 0; }
-  .band .wrap { flex-direction: column; align-items: stretch; gap: 16px; }
-  .band-copy { flex-basis: auto; gap: 16px; }
-  .band-copy h2 { font-size: 26px; }
-  .band-copy p { font-size: 15px; }
-  .band .guide-form { flex-basis: auto; }
-
-  .faq { padding-top: 48px; padding-bottom: 48px; flex-direction: column; gap: 16px; }
-  .faq > h2 { flex-basis: auto; }
-  .faq-list { flex-basis: auto; }
+  .faq { padding-top: 48px; padding-bottom: 48px; gap: 20px; }
   .faq-list details { padding: 16px 0; }
   .faq-list summary { font-size: 15px; font-weight: 600; }
   .faq-list p { margin-top: 8px; font-size: 14px; }
 
-  .final { padding: 40px 0 32px; }
-  .final .wrap { gap: 12px; }
-  .final-cta { align-items: flex-start; text-align: left; gap: 0; }
-  .final-cta h2 { font-size: 28px; line-height: 1.15; margin-bottom: 12px; }
-  .site-footer { border-top: 0; padding-top: 0; font-size: 12px; }
+  .guide { padding: 40px 0; }
+  .guide-card { padding: 26px 22px; gap: 24px; flex-direction: column; align-items: stretch; }
+  .guide-copy, .guide-card .guide-form { flex-basis: auto; }
+  .guide-copy { gap: 12px; }
+  .guide-copy h2 { font-size: 24px; }
+  .guide-copy p { font-size: 15px; }
+  .guide-card .guide-form { flex-direction: column; }
+  .guide-card .guide-form input, .guide-card .guide-form .btn { flex: 0 0 auto; width: 100%; padding: 15px 16px; }
+
+  .final { padding: 44px 0 32px; }
+  .final .wrap { gap: 32px; }
+  .final-cta { align-items: stretch; text-align: left; gap: 18px; }
+  .final-cta h2 { font-size: 28px; line-height: 1.15; }
+  .final-cta .btn-cream { border-radius: 12px; padding: 15px 16px; }
+  .site-footer { padding-top: 24px; font-size: 12px; }
   .footer-links { gap: 16px; }
 }
 
 /* Narrow desktop/tablet: drop the section links so the header stays on one row */
-@media (min-width: 768px) and (max-width: 1079px) {
+@media (min-width: 768px) and (max-width: 1179px) {
   .main-nav { display: none !important; }
 }
-
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -351,15 +395,16 @@ section[id] { scroll-margin-top: 84px; }
   <div class="wrap bar">
     <a href="#top" class="logo"><img src="ftc-wordmark-white.png" alt="Flow Traders Collective" width="179" height="34"></a>
     <nav class="main-nav d-only" aria-label="Main">
+      <a href="#mentor">Meet George</a>
+      <a href="#inside">What’s included</a>
+      <a href="#fit">Your week</a>
       <a href="#reviews">Reviews</a>
-      <a href="#inside">What's inside</a>
-      <a href="#fit">How it fits your week</a>
       <a href="#price">Price</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="header-actions d-only">
       <button type="button" class="btn btn-outline" data-open-guide aria-controls="guidePopover" aria-expanded="false">Free guide</button>
-      <a href="#price" class="btn btn-ink">Join · €150/mo</a>
+      <a href="#price" class="btn btn-ink" data-ftc-mentorship aria-haspopup="dialog">Join · €150/mo</a>
     </div>
     <a href="#faq" class="mobile-faq m-only">FAQ</a>
   </div>
@@ -375,7 +420,7 @@ section[id] { scroll-margin-top: 84px; }
         <input id="popover-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
         <button type="submit" class="btn btn-green">Send me the guide</button>
         <p class="form-error" role="alert">Please enter a valid email address.</p>
-        <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+        <p class="consent">You’ll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
         <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       </form>
     </div>
@@ -386,177 +431,176 @@ section[id] { scroll-margin-top: 84px; }
 <!-- ─── Hero ─── -->
 <section id="top" class="wrap hero">
   <div class="hero-copy">
-    <div class="badge"><span class="d-only">Trading mentorship for people with full-time jobs</span><span class="m-only">For people with full-time jobs</span></div>
-    <h1>Learn to day trade around your <span class="nowrap">9-5.</span></h1>
-    <p class="hero-lead d-only">One simple strategy built on 4-hour levels, so you're not glued to the charts at work. Daily market prep, two live calls a week and a small Discord community that keeps you consistent.</p>
-    <p class="hero-lead m-only">One simple strategy on 4-hour levels, so you're not glued to the charts at work.</p>
-    <div class="pills m-only">
-      <div class="pills-row"><span class="pill">15-min daily prep</span><span class="pill">Recordings same night</span></div>
-      <span class="pill">Live calls Tue &amp; Thu, 6pm UK</span>
-      <span class="pill">Questions answered same day</span>
+    <div class="badge">Small-group trading mentorship</div>
+    <h1>Learn to trade around your <span class="nowrap">full-time</span> job.</h1>
+    <p class="hero-lead">Learn one rule-based price action strategy, get daily market preparation and review your trades with George twice a week.</p>
+    <a href="#mentor" class="george-chip">
+      <img src="george-sm.jpg" alt="" width="112" height="112">
+      <span><b>Learn directly from George</b> · Founder of FTC · 10+ years of trading experience</span>
+    </a>
+    <div class="hero-actions">
+      <a href="#price" class="btn btn-green btn-lg" data-ftc-mentorship aria-haspopup="dialog">Explore the mentorship</a>
+      <a href="/replay/" class="btn btn-outline btn-lg">Try a free interactive lesson</a>
     </div>
-    <form class="guide-form" data-guide-form="hero" novalidate>
-      <label for="hero-email" class="sr-only">Email address</label>
-      <input id="hero-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
-      <button type="submit" class="btn btn-green">Send me the free strategy guide</button>
-      <p class="form-error" role="alert">Please enter a valid email address.</p>
-      <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
-      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-    </form>
-    <p class="hero-note d-only">Free 15-page PDF: the FTC strategy, the rules and a weekly routine. Or <a href="#price">join the mentorship now →</a></p>
-    <p class="hero-note m-only">Free 15-page PDF<br><b>Under 20 members</b>, small on purpose</p>
-    <div class="hero-stats d-only">
-      <span><b>Under 20</b> members, small on purpose</span>
-      <span><b>2</b> live calls a week, recordings same night</span>
-      <span><b>Cancel</b> anytime</span>
+    <div class="hero-meta">
+      <span class="facts"><b>€150/month</b> · Cancel anytime · Small-group coaching</span>
+      <button type="button" class="text-link" data-open-guide aria-expanded="false">Get the free strategy guide</button>
     </div>
   </div>
   <div class="week-card d-only">
     <div class="label">Your week as a member</div>
-    <div class="week-row"><span><b>Daily market prep</b><small>NASDAQ · S&amp;P 500 · DAX, before work</small></span><span class="when">15 min / day</span></div>
-    <div class="week-row"><span><b>Live call on Zoom</b><small>Trade reviews and Q&amp;A, after work</small></span><span class="when">Tue 18:00 UK</span></div>
-    <div class="week-row"><span><b>Live call on Zoom</b><small>Trade reviews and Q&amp;A, after work</small></span><span class="when">Thu 18:00 UK</span></div>
+    <div class="week-row"><span><b>Daily market preparation</b><small>The levels George is watching and why, before work</small></span><span class="when">About 15 min</span></div>
+    <div class="week-row"><span><b>Two live calls on Zoom</b><small>Bring your chart for feedback, after work</small></span><span class="when">Tue &amp; Thu<br>6pm UK</span></div>
     <div class="week-row"><span><b>Missed a call?</b><small>Every call is recorded and posted the same night</small></span><span class="when">Watch anytime</span></div>
     <div class="week-row"><span><b>Got a question?</b><small>Ask in the Discord and get a reply</small></span><span class="when">Same day</span></div>
   </div>
 </section>
 
-<!-- ─── Pain points ─── -->
-<section class="dark pain" aria-labelledby="painTitle">
+<!-- ─── Early social proof ─── -->
+<section id="proof" class="dark proof" aria-label="A member review">
   <div class="wrap">
-    <div class="section-head">
-      <h2 class="h2" id="painTitle">Trading with a full-time job feels impossible. Sound familiar?</h2>
-      <p class="d-only">These are the problems we hear most from people who work 9-to-5, and what we do about each one.</p>
-      <p class="swipe-hint m-only" aria-hidden="true">Swipe →</p>
+    <figure>
+      <blockquote>“Keeping things simple allows me to trade while on job sites, removing that chart anxiety of too many unnecessary confluences.”</blockquote>
+      <figcaption><b>Alex</b> · Member · Trustpilot review</figcaption>
+    </figure>
+    <div class="proof-meta">
+      <a href="https://www.trustpilot.com/review/flowtraderscollective.com" class="tp-link" target="_blank" rel="noopener">Read the reviews on Trustpilot →</a>
     </div>
-    <div class="card-grid pain-grid swipe" tabindex="0" role="region" aria-label="Common problems and how we address them">
-      <div class="pain-card"><h3>"I'm checking charts on my phone at work."</h3><p>The strategy is built on 4-hour levels on three indices. You plan before work and know exactly when to look.</p></div>
-      <div class="pain-card"><h3>"I keep switching strategies."</h3><p>One set of rules, one checklist, every day. Less on the chart, so there's less to second-guess.</p></div>
-      <div class="pain-card"><h3>"One bad trade and I give it all back."</h3><p>Risk rules come first. We review losing trades on the calls too, so you learn to stop before revenge trading.</p></div>
-      <div class="pain-card"><h3>"My last mentor never answered my questions."</h3><p>The group is kept small on purpose, so everyone gets attention and every question gets answered.</p></div>
-    </div>
+    <p class="disclaimer">Individual experience. Results are not typical and not guaranteed. Trading involves risk of loss.</p>
   </div>
 </section>
 
-<!-- ─── Reviews ─── -->
-<section id="reviews" class="reviews" aria-labelledby="reviewsTitle">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="h2" id="reviewsTitle">From members who also work full time.</h2>
-      <p class="disclaimer">Individual experiences. Results are not typical and not guaranteed. Trading involves risk of loss.</p>
-      <a href="https://www.trustpilot.com/review/flowtraderscollective.com" class="tp-link m-only" target="_blank" rel="noopener">Read all our reviews on Trustpilot →</a>
-      <p class="swipe-hint m-only" aria-hidden="true">Swipe →</p>
-    </div>
-    <a href="https://www.trustpilot.com/review/flowtraderscollective.com" class="tp-link d-only" target="_blank" rel="noopener">Read all our reviews on Trustpilot →</a>
-    <div class="card-grid review-grid swipe" tabindex="0" role="region" aria-label="Member reviews">
-      <figure class="review"><blockquote>"The strategy allows me to work a full time job at the same time, which I appreciate a lot."</blockquote><figcaption><b>Nicolai</b> · Trustpilot review</figcaption></figure>
-      <figure class="review"><blockquote>"Keeping things simple allows me to trade while on job sites, removing that chart anxiety of too many unnecessary confluences."</blockquote><figcaption><b>Alex</b> · Trustpilot review</figcaption></figure>
-      <figure class="review"><blockquote>"It is not a signal group. You will learn how less is more, and how you can combine everyday life with trading."</blockquote><figcaption><b>Jovan</b> · Trustpilot review</figcaption></figure>
-      <figure class="review"><blockquote>"After trying several communities, I'm convinced this will be the last one."</blockquote><figcaption><b>Noah</b> · Trustpilot review</figcaption></figure>
-      <figure class="review"><blockquote>"Two live webinars per week without fail. George explains things with clear simplicity."</blockquote><figcaption><b>Minesh</b> · Trustpilot review</figcaption></figure>
-      <figure class="review"><blockquote>"A simple yet very effective strategy, with constant market updates and calls to stay accountable and sharp."</blockquote><figcaption><b>Thomas</b> · Trustpilot review</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ─── What's inside ─── -->
-<section id="inside" class="sand inside" aria-labelledby="insideTitle">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">What's inside the mentorship</div>
-      <h2 class="h2" id="insideTitle">A trading course, a mentor and a community, in one Discord.</h2>
-    </div>
-    <div class="card-grid inside-grid">
-      <div class="inside-item"><b>Strategy video course</b><span class="d-only">Market structure, entry criteria, risk and trade management, from the foundations. Learn at your own pace.</span><span class="m-only">From the foundations, at your own pace.</span></div>
-      <div class="inside-item"><b>Daily market prep</b><span class="d-only">How George reads the Nasdaq 100, S&amp;P 500 and DAX each morning. A worked example, not a trade call.</span><span class="m-only">How George reads the Nasdaq 100, S&amp;P 500 and DAX each morning.</span></div>
-      <div class="inside-item"><b>Two live calls a week</b><span class="d-only">Tuesday and Thursday at 6pm UK time on Zoom. Winners and losers reviewed, questions answered. Recordings posted the same night.</span><span class="m-only">Tue &amp; Thu, 6pm UK on Zoom. Recordings the same night.</span></div>
-      <div class="inside-item"><b>Recorded trade reviews</b><span>Real trades broken down using top-down analysis.</span></div>
-      <div class="inside-item"><b>Accountability community</b><span class="d-only">Daily analysis discussion, open Q&amp;A and regular check-ins with traders on the same path.</span><span class="m-only">Daily discussion, open Q&amp;A and regular check-ins.</span></div>
-      <div class="inside-item"><b>Quarterly 1-to-1 review</b><span class="d-only">A one-to-one review of your journal with George, earned through active participation.</span><span class="m-only">Your journal reviewed with George, earned through participation.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ─── Your mentor ─── -->
+<!-- ─── Meet George ─── -->
 <section id="mentor" class="wrap founder" aria-labelledby="mentorTitle">
   <img class="founder-photo" src="george.jpg" alt="George, founder of Flow Traders Collective" width="720" height="720" loading="lazy">
   <div class="founder-copy">
-    <div class="eyebrow">Your mentor</div>
-    <h2 class="h2" id="mentorTitle">Hi, I'm George.</h2>
-    <p>I'm the founder of Flow Traders Collective. I started trading forex at 19, while I was at university, and that was over 10 years ago. I've made plenty of mistakes along the way, and every one of them taught me something.</p>
-    <p>I started FTC so you don't have to learn all of those lessons the hard way. Inside, you'll get daily help to overcome the hurdles stopping you from reaching your potential.</p>
+    <div class="eyebrow">Meet George</div>
+    <h2 class="h2" id="mentorTitle">Hi, I’m George.</h2>
+    <p>I started trading forex at 19, while I was at university. That was over a decade ago. I’ve made plenty of mistakes along the way, and those are the trades I want us to learn from too.</p>
+    <p>I founded Flow Traders Collective to help people build a trading routine around work. Each morning I share the levels I’m watching and why. Twice a week, bring your own chart to a group call and we’ll look at your entry, your risk and what you could do differently next time.</p>
+    <p>When you join FTC, you’ll learn directly from me.</p>
+    <ul class="founder-facts">
+      <li><b>10+ years</b> trading</li>
+      <li><b>2</b> live sessions a week</li>
+      <li><b>Under 20</b> members</li>
+    </ul>
+    <a href="#price" class="btn btn-green btn-lg" data-ftc-mentorship aria-haspopup="dialog">Explore my mentorship</a>
   </div>
 </section>
 
-<!-- ─── How it fits your week ─── -->
-<section id="fit" class="sand fit" aria-labelledby="fitTitle">
+<!-- ─── What's included ─── -->
+<section id="inside" class="dark inside" aria-labelledby="insideTitle">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">How it fits your week</div>
-      <h2 class="h2" id="fitTitle">A routine that works around your job<span class="d-only">, not instead of it</span>.</h2>
+      <div class="eyebrow">What’s included</div>
+      <h2 class="h2" id="insideTitle">A trading course, a mentor and a community, in one Discord.</h2>
+    </div>
+    <div class="card-grid inside-grid">
+      <div class="inside-item"><b>Strategy video course</b><span>One rule-based price action strategy, from the foundations: market structure, entries, risk and trade management. Learn at your own pace.</span></div>
+      <div class="inside-item"><b>Daily market preparation</b><span>Each morning George shares the levels he’s watching on the Nasdaq 100, S&amp;P 500 and DAX, and why. A worked example, not a trade call.</span></div>
+      <div class="inside-item"><b>Two live Zoom calls a week</b><span>Tuesday and Thursday at 6pm UK time. Bring your chart for feedback. Recordings go up the same night.</span></div>
+      <div class="inside-item"><b>Recorded trade reviews</b><span>Real trades broken down using top-down analysis.</span></div>
+      <div class="inside-item"><b>Private Discord community</b><span>Daily discussion, open Q&amp;A and regular check-ins with traders on the same path.</span></div>
+      <div class="inside-item"><b>Quarterly journal review, by invitation</b><span>Active members may be invited to a one-to-one review of their trading journal with George, at FTC’s discretion.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Your weekly routine ─── -->
+<section id="fit" class="fit" aria-labelledby="fitTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Your weekly routine</div>
+      <h2 class="h2" id="fitTitle">A routine that works around your job, not instead of it.</h2>
+      <p>Checking charts on your phone at work, switching strategies, giving it all back after one bad trade? The routine is built to stop that.</p>
     </div>
     <ol class="card-grid fit-list">
-      <li class="fit-step"><span class="num">01</span><span class="body"><b>Before work</b><span class="desc">Read George's annotated market outlook: what he expects price to do and where the opportunities might be.</span></span></li>
-      <li class="fit-step"><span class="num">02</span><span class="body"><b>During the day</b><span class="desc">Focus on your job. Your plan, levels and alerts are set<span class="d-only">, so there's no need to stare at charts</span>.</span></span></li>
-      <li class="fit-step"><span class="num">03</span><span class="body"><b>Your trading window</b><span class="desc">Follow the checklist: structure, entry, risk, management. Journal every trade.</span></span></li>
-      <li class="fit-step"><span class="num">04</span><span class="body"><b>Tuesday &amp; Thursday, 6pm UK</b><span class="desc">Bring your trades to the live calls<span class="d-only"> and get feedback</span>. Can't make it? The recording is up the same night.</span></span></li>
+      <li class="fit-step"><span class="num">01</span><span class="body"><b>Before work</b><span class="when">About 15 minutes</span><span class="desc">Read George’s market preparation: the levels he’s watching and why. Set your alerts.</span></span></li>
+      <li class="fit-step"><span class="num">02</span><span class="body"><b>While you work</b><span class="when">Alerts on</span><span class="desc">Focus on your job. Your alerts do the watching, so there’s no need to check charts on your phone.</span></span></li>
+      <li class="fit-step"><span class="num">03</span><span class="body"><b>Your trading window</b><span class="when">One checklist</span><span class="desc">Structure, entry, risk, management. Risk rules come first, and one set of rules leaves less to second-guess. Journal every trade.</span></span></li>
+      <li class="fit-step"><span class="num">04</span><span class="body"><b>Tuesday &amp; Thursday</b><span class="when">6pm UK time</span><span class="desc">Bring your chart to the live call, losing trades included. Can’t make it? The recording is up the same night.</span></span></li>
     </ol>
+  </div>
+</section>
+
+<!-- ─── Member reviews ─── -->
+<section id="reviews" class="dark reviews" aria-labelledby="reviewsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Member reviews</div>
+      <h2 class="h2" id="reviewsTitle">In members’ own words.</h2>
+      <p class="disclaimer">Individual experiences. Results are not typical and not guaranteed. Trading involves risk of loss.</p>
+    </div>
+    <div class="card-grid review-grid">
+      <figure class="review"><blockquote>“The strategy allows me to work a full time job at the same time which I appreciate a lot.”</blockquote><figcaption><b>Nicolai</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>“George explains things with clear simplicity. Two live webinars per week without fail.”</blockquote><figcaption><b>Minesh</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>“It is not a signal group, but rather a group to help you elevate yourself and your trading towards the goal of consistency. You will learn how less is more, and how you can combine everyday life with trading.”</blockquote><figcaption><b>Jovan</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>“Most beneficial is how we are guided by morning outlooks knowing what to expect in the markets every day.”</blockquote><figcaption><b>Ian</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>“After trying several communities, I’m convinced this will be the last one.”</blockquote><figcaption><b>Noah</b> · Trustpilot review</figcaption></figure>
+      <figure class="review"><blockquote>“This is where you want to be if you want a simple yet very effective strategy with constant market updates and calls to stay accountable and sharp.”</blockquote><figcaption><b>Thomas</b> · Trustpilot review</figcaption></figure>
+    </div>
+    <a href="https://www.trustpilot.com/review/flowtraderscollective.com" class="tp-link" target="_blank" rel="noopener">Read all reviews on Trustpilot →</a>
   </div>
 </section>
 
 <!-- ─── Price ─── -->
 <section id="price" aria-labelledby="priceTitle">
   <div class="wrap price">
-  <div class="price-copy">
-    <div class="eyebrow">One plan, everything included</div>
-    <h2 class="h2" id="priceTitle">Less than a single bad trade a month.</h2>
-    <p class="d-only">No upsells, no signal tiers. Your price is locked in for as long as you stay, and you can cancel anytime.</p>
-  </div>
-  <div class="dark price-card">
-    <div class="price-amount"><span class="num">€150</span><span class="per">/ month</span></div>
-    <ul class="price-list">
-      <li>✓ Strategy video course</li>
-      <li>✓ Daily prep on NASDAQ, S&amp;P 500 &amp; DAX</li>
-      <li>✓ 2 live Zoom calls a week (Tue &amp; Thu, 6pm UK)</li>
-      <li>✓ Recorded trade reviews</li>
-      <li>✓ Private Discord community</li>
-      <li>✓ Quarterly 1-to-1 review (earned)</li>
-    </ul>
-    <a href="https://www.launchpass.com/flow-traders-collective/discord-b" class="btn btn-cream">Join Flow Traders Collective</a>
-    <span class="price-small">Secure checkout via LaunchPass &amp; Stripe · Cancel anytime · Price locked in</span>
-  </div>
-  </div>
-</section>
-
-<!-- ─── Free-guide band ─── -->
-<section class="band" aria-labelledby="bandTitle">
-  <div class="wrap">
-    <div class="band-copy">
-      <h2 id="bandTitle">Not ready to join? Start with the free guide.</h2>
-      <p><span class="d-only">The Basics of the FTC Strategy: 15</span><span class="m-only">15</span> pages on 4-hour liquidity sweeps, the rules, a weekly routine and two trades broken down step by step.</p>
+    <div class="price-copy">
+      <div class="eyebrow">Membership</div>
+      <h2 class="h2" id="priceTitle">One membership. Everything I teach.</h2>
+      <p>No upsells and no signal tiers. Your membership renews monthly through LaunchPass. Cancel anytime and you keep access until the end of the month you’ve paid for.</p>
     </div>
-    <form class="guide-form" data-guide-form="band" novalidate>
-      <label for="band-email" class="sr-only">Email address</label>
-      <input id="band-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
-      <button type="submit" class="btn btn-ink">Send me the guide</button>
-      <p class="form-error" role="alert">Please enter a valid email address.</p>
-      <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
-      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-    </form>
+    <div class="dark price-card">
+      <div class="price-amount"><span class="num">€150</span><span class="per">/ month</span></div>
+      <ul class="price-list">
+        <li>✓ Strategy video course</li>
+        <li>✓ Daily market preparation</li>
+        <li>✓ 2 live Zoom calls a week (Tue &amp; Thu, 6pm UK)</li>
+        <li>✓ Call recordings and recorded trade reviews</li>
+        <li>✓ Private Discord community and Q&amp;A</li>
+      </ul>
+      <p class="price-note">Active members may be invited to a quarterly one-to-one journal review at FTC’s discretion. It isn’t guaranteed or included as standard.</p>
+      <a href="https://www.launchpass.com/flow-traders-collective/discord-b" class="btn btn-cream">Join for €150/month</a>
+      <span class="price-small">Secure checkout via LaunchPass &amp; Stripe · Renews monthly · Cancel anytime</span>
+    </div>
   </div>
 </section>
 
 <!-- ─── FAQ ─── -->
-<section id="faq" class="wrap faq" aria-labelledby="faqTitle">
-  <h2 class="h2" id="faqTitle">Questions</h2>
-  <div class="faq-list">
-    <details><summary>How much time do I need?<span class="plus" aria-hidden="true">+</span></summary><p>About 15 minutes each morning for the prep, plus your trading window. The two calls are Tuesday and Thursday at 6pm UK time, and the recordings go up the same night if you can't make it.</p></details>
-    <details><summary>I'm a complete beginner. Is that OK?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. The video course starts from the foundations and the calls are open to questions at any level. Expect it to take time and practice.</p></details>
-    <details><summary>Is this a signal group?<span class="plus" aria-hidden="true">+</span></summary><p>No. We don't tell you what or when to trade. Everything is educational and every decision is yours.</p></details>
-    <details><summary>Will this help me pass a prop firm challenge?<span class="plus" aria-hidden="true">+</span></summary><p>Several members are working toward one. The risk rules and daily discipline we teach are what evaluations test. We're not affiliated with any prop firm, and we can't promise you'll pass.</p></details>
-    <details><summary>What markets do you cover?<span class="plus" aria-hidden="true">+</span></summary><p>Nasdaq 100, S&amp;P 500 and DAX. We don't recommend any broker, product or account type.</p></details>
-    <details><summary>Can I cancel?<span class="plus" aria-hidden="true">+</span></summary><p>Anytime, from LaunchPass. You keep access until the end of the month you've paid for.</p></details>
-    <details><summary>Is trading risky?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. Most retail traders lose money and you can lose all the capital you trade with. Never trade money you can't afford to lose.</p></details>
+<section id="faq" class="dark" aria-labelledby="faqTitle">
+  <div class="wrap faq">
+    <h2 class="h2" id="faqTitle">Questions</h2>
+    <div class="faq-list">
+      <details><summary>How much time do I need?<span class="plus" aria-hidden="true">+</span></summary><p>About 15 minutes each morning for the prep, plus your trading window. The two calls are Tuesday and Thursday at 6pm UK time, and the recordings go up the same night if you can’t make it.</p></details>
+      <details><summary>I’m a complete beginner. Is that OK?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. The video course starts from the foundations and the calls are open to questions at any level. Expect it to take time and practice.</p></details>
+      <details><summary>Can I use the strategy on forex, gold or other markets?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. The same price action principles can be applied across markets, including forex, gold and indices. My daily market preparation focuses on the Nasdaq 100, S&amp;P 500 and DAX. Test the rules against your chosen market’s trading hours, costs and volatility.</p></details>
+      <details><summary>Is this a signal group?<span class="plus" aria-hidden="true">+</span></summary><p>No. We don’t tell you what or when to trade. Everything is educational and every decision is yours.</p></details>
+      <details><summary>Will this help me pass a prop firm challenge?<span class="plus" aria-hidden="true">+</span></summary><p>Several members are working towards one. The risk rules and daily discipline we teach are what evaluations test. We’re not affiliated with any prop firm, and we can’t promise you’ll pass.</p></details>
+      <details><summary>Can I cancel?<span class="plus" aria-hidden="true">+</span></summary><p>Anytime, from LaunchPass. Your membership renews monthly, and you keep access until the end of the month you’ve paid for.</p></details>
+      <details><summary>Is trading risky?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. Most retail traders lose money and you can lose all the capital you trade with. Never trade money you can’t afford to lose.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Free guide ─── -->
+<section id="guide" class="guide" aria-labelledby="guideTitle">
+  <div class="wrap">
+    <div class="guide-card">
+      <div class="guide-copy">
+        <div class="eyebrow">Free guide</div>
+        <h2 id="guideTitle">Not ready to join? Start with the free guide.</h2>
+        <p>The Basics of the FTC Strategy: 15 pages on 4-hour liquidity sweeps, the rules, a weekly routine and two trades broken down step by step.</p>
+      </div>
+      <form class="guide-form" data-guide-form="band" novalidate>
+        <label for="band-email" class="sr-only">Email address</label>
+        <input id="band-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+        <button type="submit" class="btn btn-ink">Send me the guide</button>
+        <p class="form-error" role="alert">Please enter a valid email address.</p>
+        <p class="consent">You’ll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      </form>
+    </div>
   </div>
 </section>
 </main>
@@ -565,11 +609,8 @@ section[id] { scroll-margin-top: 84px; }
 <section class="dark final" aria-labelledby="finalTitle">
   <div class="wrap">
     <div class="final-cta">
-      <h2 id="finalTitle">Keep your job. Build the trading routine alongside it.</h2>
-      <div class="final-actions d-only">
-        <a href="#price" class="btn btn-cream">Join · €150/month</a>
-        <button type="button" class="btn btn-ghost-dark" data-open-guide aria-controls="guidePopover" aria-expanded="false">Get the free guide</button>
-      </div>
+      <h2 id="finalTitle">Keep your job. Build your trading routine alongside it.</h2>
+      <a href="#price" class="btn btn-cream" data-ftc-mentorship aria-haspopup="dialog">Explore the mentorship</a>
     </div>
     <footer class="site-footer">
       <p><b>Risk warning:</b> Trading carries a high risk of loss and is not suitable for everyone. Leveraged products can result in losses that exceed your expectations, and most retail traders lose money. Past performance does not indicate future results.</p>
@@ -600,13 +641,13 @@ section[id] { scroll-margin-top: 84px; }
       <input id="sheet-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
       <button type="submit" class="btn btn-green">Send me the guide</button>
       <p class="form-error" role="alert">Please enter a valid email address.</p>
-      <p class="consent">You'll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
+      <p class="consent">You’ll also get occasional emails from Flow Traders Collective. Unsubscribe anytime. See our <a href="/privacy">Privacy Policy</a>.</p>
       <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
     </form>
   </div>
   <div class="bar-buttons">
-    <button type="button" class="btn btn-green" data-open-guide aria-controls="guideSheet" aria-expanded="false">Free guide</button>
-    <a href="#price" class="btn btn-ink">Join · €150/mo</a>
+    <button type="button" class="btn btn-outline" data-open-guide aria-controls="guideSheet" aria-expanded="false">Free guide</button>
+    <a href="#price" class="btn btn-green" data-ftc-mentorship aria-haspopup="dialog">Join · €150/mo</a>
   </div>
 </div>
 
@@ -655,6 +696,11 @@ section[id] { scroll-margin-top: 84px; }
   });
 
   desktop.addEventListener('change', function () { closeGuide(false); });
+
+  // Opening the mentorship pop-up closes the guide panel first
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('[data-ftc-mentorship]')) closeGuide(false);
+  }, true);
 
   // Free-guide email forms: saved to Kit through /api/subscribe, then on to the thank-you page
   function saveGuideEmail(email, form) {

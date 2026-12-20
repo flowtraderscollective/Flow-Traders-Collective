@@ -1,0 +1,44 @@
+@font-face{font-family:FTCInter;src:url(inter.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:FTCNews;src:url(newsreader-italic.woff2);font-display:swap}
+@font-face{font-family:FTCMono;src:url(ibm-plex-mono-normal.woff2);font-display:swap}
+html:has(#ftc-membership[open]){overflow:hidden}
+#ftc-membership{
+ --accent:#ffae82;--detail:#e3dee8;--divider:#ffffff26;--button-text:#1a1021;
+ color:#fffbf6;background:linear-gradient(135deg,#231932,#100f20);
+ font:15px/1.55 FTCInter,Arial,sans-serif;box-sizing:border-box;text-align:left;
+ border:1px solid var(--divider);border-radius:26px;margin:auto;padding:40px;
+ width:min(94vw,600px);max-width:94vw;max-height:90vh;max-height:90dvh;
+ box-shadow:0 25px 100px #0007;overscroll-behavior:contain
+}
+html[data-ftc-theme="site"] #ftc-membership{
+ --accent:#1f6f50;--detail:#4a4740;--divider:#ded8ce;--button-text:white;
+ color:#1a1a17;background:#f6f3ee
+}
+#ftc-membership::backdrop{background:#07051199;backdrop-filter:blur(10px)}
+#ftc-membership .meta{font:12px/1.4 FTCMono,monospace;text-transform:uppercase;letter-spacing:.115em;color:var(--accent);max-width:85%}
+#ftc-membership h2{font:560 clamp(35px,4vw,56px)/1.04 FTCInter,sans-serif;letter-spacing:-.062em;margin:20px 0}
+#ftc-membership em{font:400 1.07em/1.03 FTCNews,Georgia,serif;color:var(--accent);letter-spacing:-.058em;position:relative;top:.065em}
+#ftc-membership p{font-size:16px;line-height:1.55;letter-spacing:-.02em;color:var(--detail);margin:0}
+#ftc-membership ul{padding:0;list-style:none;margin:18px 0}
+#ftc-membership li{padding:12px 0;border-bottom:1px solid var(--divider);display:flex;gap:14px}
+#ftc-membership li:before{content:'✓';color:var(--accent)}
+#ftc-membership .i{fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px}
+#ftc-membership .dismiss{position:absolute;right:17px;top:17px;width:42px;height:42px;border-radius:50%;border:1px solid var(--divider);color:inherit;background:transparent;cursor:pointer;display:grid;place-items:center}
+#ftc-membership .primary{display:inline-flex;align-items:center;text-decoration:none;background:var(--accent);color:var(--button-text);margin:10px 0 5px;padding:17px 24px;border-radius:44px;font-size:15px;line-height:20px;gap:11px;font-weight:610}
+#ftc-membership .note{font-size:13px;margin-top:10px}
+#ftc-membership .footlinks{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px;font-size:12px}
+#ftc-membership .footlinks a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+#ftc-membership .footlinks a:hover,#ftc-membership .dismiss:hover{color:var(--accent)}
+#ftc-membership :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px),(max-height:750px){
+ #ftc-membership{padding:30px 21px}
+ #ftc-membership li,#ftc-membership p{font-size:14px}
+ #ftc-membership li{padding:9px 0}
+ #ftc-membership .dismiss{top:12px;right:12px}
+ #ftc-membership .meta{font-size:10px;max-width:80%}
+ #ftc-membership .note{font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){
+ #ftc-membership[open]{animation:ftc-in .28s ease both}
+ @keyframes ftc-in{from{transform:translateY(12px);opacity:0}}
+}
