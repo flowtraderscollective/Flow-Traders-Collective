@@ -110,6 +110,13 @@ a{color:#E2C27D}a:hover{color:#FFFFFF}
   .founder{justify-content:center}
   .founder-photo{flex-basis:260px;width:260px;height:260px}
 }
+@media (max-width: 900px){
+  .reviews-row{flex-direction:column;align-items:stretch!important;gap:18px!important}
+  .reviews-copy{display:contents!important}
+  .reviews-deck{order:1;padding:12px 0 8px!important}
+  .reviews-next{order:2}
+  .reviews-tp{order:3}
+}
 @media (max-width: 640px){
   h1{font-size:40px!important}
   h2{font-size:32px!important;white-space:normal!important}
@@ -130,15 +137,27 @@ a{color:#E2C27D}a:hover{color:#FFFFFF}
   .final-cta h2{margin-bottom:12px!important}
   .final > svg{display:none}
   .top-bar{flex-wrap:nowrap!important;gap:12px!important}
+  .top-flake{display:none}
+  .sec{padding-top:48px!important;padding-bottom:48px!important}
+  .sec-proof{padding-top:16px!important;padding-bottom:44px!important}
+  .facts{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important}
+  .facts li{padding:9px 10px!important;font-size:13px!important;text-align:center;white-space:nowrap}
   .top-bar img{height:24px!important}
   #offer-label{font-size:11.5px!important;text-align:right;line-height:1.3}
-  .hero-row{flex-direction:column;align-items:stretch!important;gap:24px!important;padding-top:40px!important;padding-bottom:72px!important}
+  .hero-row{flex-direction:column;align-items:stretch!important;gap:24px!important;padding-top:12px!important;padding-bottom:20px!important}
   .hero-copy{display:contents!important}
-  .hero-eyebrow{order:1}
-  .hero-h1{order:2}
-  .hero-row > .gift{order:3;flex:none!important;margin:8px 0 12px}
+  .hero-row > .gift{order:1;flex:none!important;margin:0 0 16px}
+  .hero-eyebrow{display:none!important}
+  .hero-h1{order:3}
   .hero-lead{order:4}
-  .hero-chip{order:5;font-size:13.5px!important}
+  .hero-chip{order:5;font-size:13px!important;gap:10px!important}
+  .gift-box{padding:36px 18px 22px!important}
+}
+@media (max-width: 380px){
+  .facts li{font-size:12px!important;padding:8px 6px!important}
+}
+@media (max-width: 340px){
+  .facts li{white-space:normal!important}
 }
 </style>
 </head>
@@ -156,8 +175,8 @@ a{color:#E2C27D}a:hover{color:#FFFFFF}
 <div class="snow" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
 <i style="left: 4%; animation-duration: 11s; animation-delay: -2s"></i><i style="left: 11%; width: 4px; height: 4px; animation-duration: 14s; animation-delay: -7s"></i><i style="left: 19%; animation-duration: 9s; animation-delay: -4s"></i><i style="left: 27%; width: 8px; height: 8px; animation-duration: 13s; animation-delay: -1s"></i><i style="left: 36%; width: 4px; height: 4px; animation-duration: 10s; animation-delay: -6s"></i><i style="left: 44%; animation-duration: 15s; animation-delay: -3s"></i><i style="left: 53%; width: 5px; height: 5px; animation-duration: 12s; animation-delay: -9s"></i><i style="left: 61%; animation-duration: 10s; animation-delay: -5s"></i><i style="left: 70%; width: 8px; height: 8px; animation-duration: 14s; animation-delay: -8s"></i><i style="left: 78%; width: 4px; height: 4px; animation-duration: 9s; animation-delay: -2s"></i><i style="left: 86%; animation-duration: 13s; animation-delay: -10s"></i><i style="left: 94%; width: 5px; height: 5px; animation-duration: 11s; animation-delay: -6s"></i>
 </div>
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" style="position: absolute; left: 3%; top: 120px; width: 44px; height: 44px; opacity: 0.35"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#E2C27D" stroke-width="1.4" stroke-linecap="round" style="position: absolute; left: 47%; top: 40px; width: 28px; height: 28px; opacity: 0.6"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
+<svg class="top-flake" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" style="position: absolute; left: 3%; top: 120px; width: 44px; height: 44px; opacity: 0.35"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
+<svg class="top-flake" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#E2C27D" stroke-width="1.4" stroke-linecap="round" style="position: absolute; left: 47%; top: 40px; width: 28px; height: 28px; opacity: 0.6"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" style="position: absolute; right: 4%; top: 560px; width: 56px; height: 56px; opacity: 0.25"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
 
 <div class="wrap top-bar" style="padding-top: 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
@@ -205,7 +224,7 @@ Merry Christmas from FTC
 </section>
 
 <!-- EARLY SOCIAL PROOF -->
-<section style="background: #F6F3EE; color: #1A1A17; padding: 32px 0 88px" aria-label="A member review">
+<section class="sec-proof" style="background: #F6F3EE; color: #1A1A17; padding: 32px 0 88px" aria-label="A member review">
 <div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px; max-width: 900px">
 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#B3322A" stroke-width="1.4" stroke-linecap="round" style="width: 30px; height: 30px"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 20px">
@@ -217,11 +236,10 @@ Merry Christmas from FTC
 </section>
 
 <!-- MEET GEORGE -->
-<section id="mentor" style="background: #0E2A20; padding: 96px 0" aria-labelledby="mentorTitle">
+<section class="sec" id="mentor" style="background: #0E2A20; padding: 96px 0" aria-labelledby="mentorTitle">
 <div class="wrap founder">
 <img class="founder-photo" src="/george.jpg" alt="George, founder of Flow Traders Collective" width="720" height="720" loading="lazy">
 <div class="founder-copy">
-<span class="eyebrow" style="color: #E2C27D">Meet George</span>
 <h2 class="serif" id="mentorTitle" style="margin: 0; font-size: 46px; line-height: 1.1">Hi, I’m George.</h2>
 <p>I started trading forex at 19, while I was at university. That was over a decade ago. I’ve made plenty of mistakes along the way, and those are the trades I want us to learn from too.</p>
 <p>I founded Flow Traders Collective to help people build a trading routine around work. Each morning I share the levels I’m watching and why. Twice a week, bring your own chart to a group call and we’ll look at your entry, your risk and what you could do differently next time.</p>
@@ -229,6 +247,7 @@ Merry Christmas from FTC
 <ul class="facts">
 <li><b>10+ years</b> trading</li>
 <li><b>2</b> live sessions a week</li>
+<li><b>Daily</b> outlooks</li>
 <li><b>Under 20</b> members</li>
 </ul>
 </div>
@@ -236,7 +255,7 @@ Merry Christmas from FTC
 </section>
 
 <!-- WHAT'S INSIDE: BENTO GRID -->
-<section style="background: #F6F3EE; color: #1A1A17; padding: 96px 0">
+<section class="sec" style="background: #F6F3EE; color: #1A1A17; padding: 96px 0">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
 <span class="eyebrow" style="color: #B3322A">What’s included</span>
@@ -336,12 +355,12 @@ Merry Christmas from FTC
 </section>
 
 <!-- YOUR WEEKLY ROUTINE -->
-<section style="background: #0E2A20; padding: 96px 0" aria-labelledby="routineTitle">
+<section class="sec" style="background: #0E2A20; padding: 96px 0" aria-labelledby="routineTitle">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 760px; margin: 0 auto">
+<div style="display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 14px; max-width: 760px">
 <span class="eyebrow" style="color: #E2C27D">Your weekly routine</span>
 <h2 class="serif" id="routineTitle" style="margin: 0; font-size: 44px; line-height: 1.1">A routine that works around your job, not instead of it.</h2>
-<p style="margin: 0; font-size: 17px; color: #CFE0D6">Checking charts on your phone at work, switching strategies, giving it all back after one bad trade? The routine is built to stop that.</p>
+<p style="margin: 10px 0 0; font-size: 17px; color: #CFE0D6">Checking charts on your phone at work, switching strategies, giving it all back after one bad trade? The routine is built to stop that.</p>
 </div>
 <ol class="routine">
 <li><span class="num">01</span><b>Before work</b><span class="when">About 15 minutes</span><p>Read George’s market preparation: the levels he’s watching and why. Set your alerts.</p></li>
@@ -353,28 +372,28 @@ Merry Christmas from FTC
 </section>
 
 <!-- REVIEWS: CARD DECK -->
-<section style="background: #F6F3EE; color: #1A1A17; padding: 96px 0" aria-labelledby="reviewsTitle">
-<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<section class="sec" style="background: #F6F3EE; color: #1A1A17; padding: 96px 0" aria-labelledby="reviewsTitle">
+<div class="wrap reviews-row" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<div class="reviews-copy" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
 <span class="eyebrow" style="color: #B3322A">Member reviews</span>
 <h2 class="serif" id="reviewsTitle" style="margin: 0; font-size: 44px; line-height: 1.1">Reviews from members who also work full time.</h2>
 <p style="margin: 0; font-size: 13px; color: #5E5A52">Individual experiences. Results are not typical and not guaranteed. Trading involves risk of loss.</p>
-<div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
+<div class="reviews-next" style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap">
 <button type="button" id="next-card" style="background: #0E2A20; color: #FFFFFF; border: 0; border-radius: 999px; padding: 13px 22px; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Next card →</button>
 <span id="card-count" aria-live="polite" style="font-size: 14px; color: #5E5A52">1 / 6</span>
 </div>
-<a href="https://www.trustpilot.com/review/flowtraderscollective.com" target="_blank" rel="noopener" style="font-weight: 600; font-size: 15px; color: #1F6F50">Read all our reviews on Trustpilot →</a>
+<a class="reviews-tp" href="https://www.trustpilot.com/review/flowtraderscollective.com" target="_blank" rel="noopener" style="font-weight: 600; font-size: 15px; color: #1F6F50">Read all our reviews on Trustpilot →</a>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center; padding: 24px 0">
+<div class="reviews-deck" style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center; padding: 24px 0">
 <div id="deck" class="deck" style="position: relative; width: 420px; max-width: 100%; height: 320px"></div>
 </div>
 </div>
 </section>
 
 <!-- HOW THE TRIAL WORKS -->
-<section style="background: #8E2A23; padding: 88px 0" aria-labelledby="howTitle">
-<div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 48px">
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
+<section class="sec" style="background: #8E2A23; padding: 88px 0" aria-labelledby="howTitle">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: flex-start; gap: 48px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 12px">
 <span class="eyebrow" style="color: #E2C27D">Simple as 1, 2, 3</span>
 <h2 class="serif" id="howTitle" style="margin: 0; font-size: 44px; line-height: 1.1; white-space: nowrap">How the free trial works.</h2>
 </div>
@@ -406,10 +425,10 @@ Merry Christmas from FTC
 </section>
 
 <!-- TRIAL FAQ -->
-<section style="background: #F6F3EE; color: #1A1A17; padding: 96px 0" aria-labelledby="faqTitle">
-<div class="wrap" style="display: flex; flex-direction: column; align-items: center; gap: 56px">
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; max-width: 960px">
-<span style="background: #B3322A; color: #FFFFFF; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600">Trial FAQ</span>
+<section class="sec" style="background: #F6F3EE; color: #1A1A17; padding: 96px 0" aria-labelledby="faqTitle">
+<div class="wrap" style="display: flex; flex-direction: column; align-items: flex-start; gap: 56px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 14px; max-width: 960px">
+<span class="eyebrow" style="color: #B3322A">Trial FAQ</span>
 <h2 class="serif" id="faqTitle" style="margin: 0; font-size: 44px; line-height: 1.1">Common questions about the trial.</h2>
 <p style="margin: 0; font-size: 17px; color: #5E5A52; font-weight: 500">Everything you need to know before you unwrap your two weeks.</p>
 </div>
