@@ -170,6 +170,12 @@ section[id] { scroll-margin-top: 84px; }
 .fit-step b { font-size: 18px; }
 .fit-step .desc { color: var(--muted); font-size: 15px; }
 
+/* Your mentor */
+.founder { padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
+.founder-photo { flex: 0 0 300px; width: 300px; height: 300px; border-radius: 50%; object-fit: cover; display: block; box-shadow: 0 0 0 8px var(--sand); }
+.founder-copy { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.founder-copy p { font-size: 18px; color: var(--muted); max-width: 640px; }
+
 /* Price */
 .price { padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch; }
 .price-copy { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; justify-content: center; }
@@ -286,6 +292,11 @@ section[id] { scroll-margin-top: 84px; }
   .fit-step .body { gap: 0; }
   .fit-step b { font-size: 15px; }
   .fit-step .desc { font-size: 14px; }
+
+  .founder { padding-top: 48px; padding-bottom: 48px; gap: 24px; flex-direction: column; align-items: flex-start; }
+  .founder-photo { flex: 0 0 auto; width: 140px; height: 140px; box-shadow: 0 0 0 6px var(--sand); }
+  .founder-copy { gap: 12px; flex-basis: auto; }
+  .founder-copy p { font-size: 16px; }
 
   .price { padding-top: 48px; padding-bottom: 48px; gap: 20px; flex-direction: column; }
   .price-copy { gap: 8px; flex-basis: auto; }
@@ -466,8 +477,19 @@ section[id] { scroll-margin-top: 84px; }
   </div>
 </section>
 
+<!-- ─── Your mentor ─── -->
+<section id="mentor" class="wrap founder" aria-labelledby="mentorTitle">
+  <img class="founder-photo" src="george.jpg" alt="George, founder of Flow Traders Collective" width="720" height="720" loading="lazy">
+  <div class="founder-copy">
+    <div class="eyebrow">Your mentor</div>
+    <h2 class="h2" id="mentorTitle">Hi, I'm George.</h2>
+    <p>I'm the founder of Flow Traders Collective. I started trading forex at 19, while I was at university, and that was over 10 years ago. I've made plenty of mistakes along the way, and every one of them taught me something.</p>
+    <p>I started FTC so you don't have to learn all of those lessons the hard way. Inside, you'll get daily help to overcome the hurdles stopping you from reaching your potential.</p>
+  </div>
+</section>
+
 <!-- ─── How it fits your week ─── -->
-<section id="fit" class="fit" aria-labelledby="fitTitle">
+<section id="fit" class="sand fit" aria-labelledby="fitTitle">
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">How it fits your week</div>
@@ -483,7 +505,7 @@ section[id] { scroll-margin-top: 84px; }
 </section>
 
 <!-- ─── Price ─── -->
-<section id="price" class="sand" aria-labelledby="priceTitle">
+<section id="price" aria-labelledby="priceTitle">
   <div class="wrap price">
   <div class="price-copy">
     <div class="eyebrow">One plan, everything included</div>
