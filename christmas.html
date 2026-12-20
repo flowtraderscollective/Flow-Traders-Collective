@@ -46,6 +46,8 @@ a{color:#E2C27D}a:hover{color:#FFFFFF}
 .george-chip:hover{color:#FFFFFF}
 .george-chip img{width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #E2C27D}
 .george-chip b{color:#FFFFFF;font-weight:600}
+.hero-chip{margin-top:14px}
+.top-bar img{height:44px!important;margin:-8px -18px -8px -19px}
 .founder{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
 .founder-photo{flex:0 0 340px;width:340px;height:340px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 8px #13372A,0 0 0 10px #E2C27D}
 .founder-copy{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:16px}
@@ -142,15 +144,14 @@ a{color:#E2C27D}a:hover{color:#FFFFFF}
   .sec-proof{padding-top:16px!important;padding-bottom:44px!important}
   .facts{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important}
   .facts li{padding:9px 10px!important;font-size:13px!important;text-align:center;white-space:nowrap}
-  .top-bar img{height:24px!important}
+  .top-bar img{height:30px!important;margin:-5px -12px -5px -13px}
   #offer-label{font-size:11.5px!important;text-align:right;line-height:1.3}
   .hero-row{flex-direction:column;align-items:stretch!important;gap:24px!important;padding-top:12px!important;padding-bottom:20px!important}
   .hero-copy{display:contents!important}
   .hero-row > .gift{order:1;flex:none!important;margin:0 0 16px}
-  .hero-eyebrow{display:none!important}
   .hero-h1{order:3}
   .hero-lead{order:4}
-  .hero-chip{order:5;font-size:13px!important;gap:10px!important}
+  .hero-chip{order:5;font-size:13px!important;gap:10px!important;margin-top:0}
   .gift-box{padding:36px 18px 22px!important}
 }
 @media (max-width: 380px){
@@ -175,7 +176,6 @@ a{color:#E2C27D}a:hover{color:#FFFFFF}
 <div class="snow" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
 <i style="left: 4%; animation-duration: 11s; animation-delay: -2s"></i><i style="left: 11%; width: 4px; height: 4px; animation-duration: 14s; animation-delay: -7s"></i><i style="left: 19%; animation-duration: 9s; animation-delay: -4s"></i><i style="left: 27%; width: 8px; height: 8px; animation-duration: 13s; animation-delay: -1s"></i><i style="left: 36%; width: 4px; height: 4px; animation-duration: 10s; animation-delay: -6s"></i><i style="left: 44%; animation-duration: 15s; animation-delay: -3s"></i><i style="left: 53%; width: 5px; height: 5px; animation-duration: 12s; animation-delay: -9s"></i><i style="left: 61%; animation-duration: 10s; animation-delay: -5s"></i><i style="left: 70%; width: 8px; height: 8px; animation-duration: 14s; animation-delay: -8s"></i><i style="left: 78%; width: 4px; height: 4px; animation-duration: 9s; animation-delay: -2s"></i><i style="left: 86%; animation-duration: 13s; animation-delay: -10s"></i><i style="left: 94%; width: 5px; height: 5px; animation-duration: 11s; animation-delay: -6s"></i>
 </div>
-<svg class="top-flake" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" style="position: absolute; left: 3%; top: 120px; width: 44px; height: 44px; opacity: 0.35"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
 <svg class="top-flake" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#E2C27D" stroke-width="1.4" stroke-linecap="round" style="position: absolute; left: 47%; top: 40px; width: 28px; height: 28px; opacity: 0.6"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" style="position: absolute; right: 4%; top: 560px; width: 56px; height: 56px; opacity: 0.25"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
 
@@ -186,10 +186,6 @@ a{color:#E2C27D}a:hover{color:#FFFFFF}
 
 <div class="wrap hero-row" style="padding-top: 64px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div class="hero-copy" style="flex: 1 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<div class="eyebrow hero-eyebrow" style="align-self: flex-start; display: flex; align-items: center; gap: 8px; color: #E2C27D">
-<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" style="width: 18px; height: 18px"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10"/></svg>
-Merry Christmas from FTC
-</div>
 <h1 class="serif hero-h1" style="margin: 0; font-size: 62px; line-height: 1.04">This Christmas, unwrap two weeks inside <span style="color: #E2C27D">Flow Traders Collective.</span></h1>
 <p class="hero-lead" style="margin: 0; font-size: 19px; color: #CFE0D6; max-width: 560px">A trading mentorship for people with full-time jobs. Learn one rule-based price action strategy, get daily market preparation and review your trades with George twice a week.</p>
 <a href="#mentor" class="george-chip hero-chip"><img src="/george-sm.jpg" alt="" width="112" height="112"><span><b>Learn directly from George</b> · Founder of FTC<br>10+ years of trading experience</span></a>
@@ -224,7 +220,7 @@ Merry Christmas from FTC
 </section>
 
 <!-- EARLY SOCIAL PROOF -->
-<section class="sec-proof" style="background: #F6F3EE; color: #1A1A17; padding: 32px 0 88px" aria-label="A member review">
+<section class="sec-proof" style="position: relative; margin-top: -2px; background: #F6F3EE; color: #1A1A17; padding: 32px 0 88px" aria-label="A member review">
 <div class="wrap" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px; max-width: 900px">
 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#B3322A" stroke-width="1.4" stroke-linecap="round" style="width: 30px; height: 30px"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.5l3.2-1.2L5.6 6M18.4 18l-.6-3.3L21 13.5M3 13.5l3.2 1.2L5.6 18M18.4 6l-.6 3.3L21 10.5"/></svg>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 20px">
