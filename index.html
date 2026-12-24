@@ -26,6 +26,73 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Learn to trade around your full-time job">
 <meta name="twitter:description" content="Trading mentorship for people with full-time jobs: one rule-based strategy, daily market preparation and two live calls a week with George.">
 <meta name="twitter:image" content="https://www.flowtraderscollective.com/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.flowtraderscollective.com/#organization",
+      "name": "Flow Traders Collective",
+      "legalName": "Toskov Capital EOOD",
+      "url": "https://www.flowtraderscollective.com/",
+      "logo": "https://www.flowtraderscollective.com/logo-blue.png",
+      "description": "An independent trading-education community for people learning to day trade the Nasdaq 100, S&P 500 and DAX around a full-time job. Education only, no signals. Not affiliated with Flow Traders B.V.",
+      "email": "toskovcapital@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "19 Velcho Atanasov",
+        "addressLocality": "Sofia",
+        "addressCountry": "BG"
+      },
+      "founder": {
+        "@id": "https://www.flowtraderscollective.com/about#george"
+      },
+      "sameAs": [
+        "https://flowtraderscollective.substack.com/",
+        "https://www.trustpilot.com/review/flowtraderscollective.com"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.flowtraderscollective.com/about#george",
+      "name": "Georgi Toskov",
+      "alternateName": "George Toskov",
+      "jobTitle": "Founder",
+      "url": "https://www.flowtraderscollective.com/about",
+      "image": "https://www.flowtraderscollective.com/george.jpg",
+      "sameAs": [
+        "https://www.instagram.com/georgetoskov/"
+      ],
+      "worksFor": {
+        "@id": "https://www.flowtraderscollective.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.flowtraderscollective.com/#membership",
+      "name": "Flow Traders Collective membership",
+      "serviceType": "Trading education community",
+      "provider": {
+        "@id": "https://www.flowtraderscollective.com/#organization"
+      },
+      "areaServed": "Europe",
+      "offers": {
+        "@type": "Offer",
+        "price": "150.00",
+        "priceCurrency": "EUR",
+        "url": "https://www.flowtraderscollective.com/",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "150.00",
+          "priceCurrency": "EUR",
+          "unitText": "MONTH"
+        }
+      }
+    }
+  ]
+}
+</script>
 <link rel="icon" type="image/png" href="logo-blue.png">
 <link rel="apple-touch-icon" href="logo-blue.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,6 +175,19 @@ section[id] { scroll-margin-top: 84px; }
 .header-actions { display: flex; gap: 10px; }
 .header-actions .btn-ink { padding: 12px 20px; border-radius: 999px; font-size: 15px; }
 .mobile-faq { font-size: 14px; font-weight: 600; text-decoration: none; padding: 10px 4px; }
+/* Mobile drop-down menu */
+.mnav-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid var(--line-2); border-radius: 999px; background: transparent; color: var(--ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+.mnav-btn svg { width: 16px; height: 16px; }
+.mnav-btn .x { display: none; }
+.mnav-btn[aria-expanded="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.mnav-btn[aria-expanded="true"] .bars { display: none; }
+.mnav-btn[aria-expanded="true"] .x { display: block; }
+.mnav-list { position: absolute; left: 12px; right: 12px; top: calc(100% + 8px); z-index: 60; display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid var(--line); border-radius: 16px; padding: 8px; box-shadow: 0 20px 48px rgba(26,26,23,0.18); }
+.mnav-list[hidden] { display: none; }
+.mnav-list a { display: flex; align-items: center; justify-content: space-between; padding: 14px 14px; border-radius: 10px; font-size: 17px; font-weight: 600; text-decoration: none; color: var(--ink); }
+.mnav-list a::after { content: "→"; color: var(--muted-2); font-weight: 400; }
+.mnav-list a:hover, .mnav-list a:focus-visible { background: var(--bg); color: var(--ink); }
+.mnav-list a + a { border-top: 1px solid var(--line-3, #EEE9E0); }
 
 /* Desktop guide pop-up */
 .popover-anchor { position: relative; }
@@ -281,7 +361,7 @@ section[id] { scroll-margin-top: 84px; }
   .section-head p { font-size: 16px; }
   section[id] { scroll-margin-top: 16px; }
 
-  .site-header { position: static; }
+  .site-header { position: relative; }
   .site-header .bar { padding-top: 14px; padding-bottom: 14px; }
   .logo img { height: 24px; }
 
@@ -396,18 +476,20 @@ section[id] { scroll-margin-top: 84px; }
   <div class="wrap bar">
     <a href="#top" class="logo"><img src="ftc-wordmark-white.png" alt="Flow Traders Collective" width="179" height="34"></a>
     <nav class="main-nav d-only" aria-label="Main">
-      <a href="#mentor">Meet George</a>
+      <a href="/about">About</a>
       <a href="#inside">What’s included</a>
       <a href="#fit">Your week</a>
       <a href="#reviews">Reviews</a>
       <a href="#price">Price</a>
       <a href="#faq">FAQ</a>
+      <a href="/blog">Blog</a>
     </nav>
     <div class="header-actions d-only">
       <button type="button" class="btn btn-outline" data-open-guide aria-controls="guidePopover" aria-expanded="false">Free guide</button>
       <a href="#price" class="btn btn-ink" data-ftc-mentorship data-cta="header" aria-haspopup="dialog">Join · €150/mo</a>
     </div>
-    <a href="#faq" class="mobile-faq m-only">FAQ</a>
+    <button type="button" class="mnav-btn m-only" aria-expanded="false" aria-controls="mobileMenu" data-mnav>Menu <svg class="bars" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <nav class="mnav-list m-only" id="mobileMenu" aria-label="Menu" hidden><a href="#top">Home</a><a href="/about">About</a><a href="/blog">Blog</a><a href="#faq">FAQ</a></nav>
   </div>
   <div class="wrap popover-anchor d-only">
     <div class="guide-popover" id="guidePopover" role="dialog" aria-labelledby="guidePopoverTitle" hidden>
@@ -475,10 +557,9 @@ section[id] { scroll-margin-top: 84px; }
 <section id="mentor" class="wrap founder" aria-labelledby="mentorTitle">
   <img class="founder-photo" src="george.jpg" alt="George, founder of Flow Traders Collective" width="720" height="720" loading="lazy">
   <div class="founder-copy">
-    <div class="eyebrow">Meet George</div>
     <h2 class="h2" id="mentorTitle">Hi, I’m George.</h2>
     <p>I started trading forex at 19, while I was at university. That was over a decade ago. I’ve made plenty of mistakes along the way, and those are the trades I want us to learn from too.</p>
-    <p>I founded Flow Traders Collective to help people build a trading routine around work. Each morning I share the levels I’m watching and why. Twice a week, bring your own chart to a group call and we’ll look at your entry, your risk and what you could do differently next time.</p>
+    <p>I founded Flow Traders Collective to help people build consistency in trading around work. Each morning I share the levels I’m watching and why. Twice a week, bring your own chart to a group call and we’ll look at your entry, your risk and what you could do differently next time.</p>
     <p>When you join FTC, you’ll learn directly from me.</p>
     <ul class="founder-facts">
       <li><b>10+ years</b> trading</li>
@@ -615,8 +696,10 @@ section[id] { scroll-margin-top: 84px; }
     </div>
     <footer class="site-footer">
       <p><b>Risk warning:</b> Trading carries a high risk of loss and is not suitable for everyone. Leveraged products can result in losses that exceed your expectations, and most retail traders lose money. Past performance does not indicate future results.</p>
-      <p><b>Education only:</b> no investment advice, signals or brokerage services. Not affiliated with any broker or prop firm. Operated by Toskov Capital EOOD, EIK 208361702, Sofia, Bulgaria.</p>
+      <p><b>Education only:</b> no investment advice, signals or brokerage services. Not affiliated with any broker or prop firm, or with Flow Traders B.V. Operated by Toskov Capital EOOD, EIK 208361702, Sofia, Bulgaria.</p>
       <div class="footer-links">
+        <a href="/blog">Blog</a>
+        <a href="/about">About</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
         <a href="/risk-disclosure">Risk disclosure</a>
@@ -697,6 +780,21 @@ section[id] { scroll-margin-top: 84px; }
   });
 
   desktop.addEventListener('change', function () { closeGuide(false); });
+
+  // Mobile drop-down menu
+  (function () {
+    var btn = document.querySelector('[data-mnav]');
+    var list = document.getElementById('mobileMenu');
+    if (!btn || !list) return;
+    function set(open) {
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      list.hidden = !open;
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(list.hidden); });
+    list.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('click', function (e) { if (!list.hidden && !list.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !list.hidden) { set(false); btn.focus(); } });
+  })();
 
   // Tag Manager events: Join pop-up opened, lesson link clicked, checkout clicked
   document.addEventListener('click', function (e) {
