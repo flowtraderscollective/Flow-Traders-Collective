@@ -164,7 +164,7 @@ img { max-width: 100%; height: auto; }
   .lead { font-size: 17px; }
   .page-head { padding-top: 44px; }
   .about-founder { grid-template-columns: 1fr; gap: 24px; padding-top: 44px; }
-  .about-founder img { width: 160px; height: 160px; }
+  .about-founder img { display: none; }
   .about-block { padding-top: 44px; }
   .about-small { padding-top: 36px; }
   .about-small + .about-small { padding-top: 24px; }
