@@ -1,0 +1,32 @@
+/* Flow Traders Collective: moves the Cookiebot box to the bottom so it doesn't cover the headline.
+   Add to the <head> of every page:  <link rel="stylesheet" href="/cookie-banner.css">
+   Only size and position change. The text, switches, Deny button and Cookiebot logo all stay. */
+
+#CybotCookiebotDialog.CybotCookiebotDialogActive{top:auto!important;left:auto!important;right:16px!important;bottom:16px!important;transform:none!important;width:400px!important;max-width:calc(100vw - 32px)!important;max-height:calc(100vh - 32px)!important;border-radius:16px!important}
+#CybotCookiebotDialog #CybotCookiebotDialogHeader{padding:10px 16px!important}
+#CybotCookiebotDialog #CybotCookiebotDialogPoweredbyCybot svg{height:22px!important}
+#CybotCookiebotDialog .CybotCookiebotDialogNavItemLink{padding:8px 4px!important;font-size:14px!important}
+#CybotCookiebotDialog #CybotCookiebotDialogBodyContent{padding:12px 16px!important;font-size:13px!important;line-height:1.45!important;letter-spacing:0!important}
+#CybotCookiebotDialog #CybotCookiebotDialogBodyContentText{line-height:1.45!important;letter-spacing:0!important}
+#CybotCookiebotDialog #CybotCookiebotDialogBodyContentTitle{margin-bottom:4px!important;font-size:14px!important}
+#CybotCookiebotDialog #CybotCookiebotDialogFooter .CybotCookiebotScrollArea{padding:10px 12px 12px!important}
+#CybotCookiebotDialog #CybotCookiebotDialogBodyButtonsWrapper{display:flex!important;flex-direction:row!important;gap:8px!important}
+#CybotCookiebotDialog .CybotCookiebotDialogBodyButton{flex:1 1 0!important;width:auto!important;min-width:0!important;margin:0!important;padding:11px 4px!important;font-size:14px!important}
+
+/* Phones */
+@media (max-width:600px){
+  #CybotCookiebotDialog.CybotCookiebotDialogActive{left:8px!important;right:8px!important;bottom:8px!important;width:auto!important;min-width:0!important;max-width:none!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogHeader{padding:6px 12px!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogPoweredbyCybot svg{height:18px!important}
+  #CybotCookiebotDialog .CybotCookiebotDialogNavItemLink{padding:6px 4px!important;font-size:13px!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogBodyContent{padding:8px 12px!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogBodyContentText{font-size:12px!important;line-height:1.4!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogBodyFieldsetInnerContainer{display:flex!important;flex-direction:row!important}
+  #CybotCookiebotDialogBodyFieldsetInnerContainer .CybotCookiebotDialogBodyLevelButtonWrapper{flex:1 1 0!important;width:25%!important;min-width:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:6px!important;padding:8px 2px!important;margin:0!important}
+  #CybotCookiebotDialogBodyFieldsetInnerContainer .CybotCookiebotDialogBodyLevelButtonLabel{margin:0!important;padding:0!important}
+  #CybotCookiebotDialogBodyFieldsetInnerContainer .CybotCookiebotDialogBodyLevelButtonDescription{font-size:12px!important;margin:0!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogBodyLevelButtonsSelectPane{padding:0!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogFooter .CybotCookiebotScrollArea{padding:8px!important}
+  #CybotCookiebotDialog #CybotCookiebotDialogBodyButtonsWrapper{gap:6px!important}
+  #CybotCookiebotDialog .CybotCookiebotDialogBodyButton{font-size:13px!important}
+}
